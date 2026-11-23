@@ -1,0 +1,84 @@
+
+===== page 1 =====
+Halogen
+Halogen-free
+TAI-TECH P1
+SMD Power Inductor
+TMPC0402HP-Series(G)-Z02
+1. Features
+1. Magnetic metal powder inductor.
+2. Compact design.
+3. High current，low DCR，high efficiency.
+4. Very low acoustic noise and very low leakage flux noise.
+5. High reliability.
+6. 100% Lead(Pb)-Free and RoHS compliant.
+7. Operating temperature -40+125℃(Including self - temperature rise)
+2. Applications
+Note PC power system，incl. IMVP-6
+DC/DC converter .
+3. Dimensions
+A
+C
+Recommend PC Board Pattern
+A`
+D
+L
+B
+1R0
+E
+H
+G
+Series A(mm) A`(mm) B(mm) C(mm) D(mm) E(mm)
+L(mm) G(mm) H(mm)
+TMPC0402HP 4.45±0.25 3.95±0.20 4.06±0.25 1.8±0.2 0.76±0.30 2.0±0.20
+5.2 2.2 2.4
+Note: 1. The above PCB layout reference only.
+2. Recommend solder paste thickness at
+0.12mm and above.
+4. Part Numbering
+TMPC 0402 HP - 1R0 MG- Z02
+A B C D E F
+A: Series
+B: Dimension BxC
+C: Type H: Carbonyl powder；P: PAD broaden
+D: Inductance 1R0=1.00uH
+E: Inductance Tolerance M=±20% ，Y=±30%
+F: Control S/N One-way Black marking
+===== page 2 =====
+TAI-TECH P2
+5. Specification
+Part Number
+Inductance
+L0 (uH)±20% I rms ( A ) I sat ( A ) DCR(mΩ)
+Typ.@25℃
+DCR(mΩ)
+Max.@25℃
+TMPC0402HP-R10YG-Z02 0.10±30% 14.0 35.0 3.2 4.0
+TMPC0402HP-R22YG-Z02 0.22±30% 13.0 24.0 6.6 7.3
+TMPC0402HP-R33MG-Z02 0.33 10.0 18.0 7.8 8.6
+TMPC0402HP-R47MG-Z02 0.47 8.00 12.0 11.2 14
+TMPC0402HP-R56MG-Z02 0.56 7.30 10.0 13.5 16
+TMPC0402HP-R68MG-Z02 0.68 7.00 10.0 16 19
+TMPC0402HP-1R0MG-Z02 1.00 5.00 8.50 22 27
+TMPC0402HP-1R5MG-Z02 1.50 4.50 7.00 34.8 42
+TMPC0402HP-2R2MG-Z02 2.20 4.00 6.00 51 61
+TMPC0402HP-3R3MG-Z02 3.30 3.50 4.00 69 76
+TMPC0402HP-4R7MG-Z02 4.70 2.60 3.50 95 105
+TMPC0402HP-5R6MG-Z02 5.60 2.20 3.00 112 125
+TMPC0402HP-6R8MG-Z02 6.80 2.10 2.80 150 172
+TMPC0402HP-8R2MG-Z02 8.20 2.00 2.50 158 180
+TMPC0402HP-100MG-Z02 10.0 1.80 2.30 215 243
+TMPC0402HP-150MG-Z02 15.0 1.50 1.90 325 374
+TMPC0402HP-220MG-Z02 22.0 1.20 1.40 470 500
+Note:
+1. Test frequency : L : 100KHz /1.0V;
+2. All test data referenced to 25℃ ambient.
+3. 4. 5. 6. Testing Instrument : L: HP4284A,CH11025,CH3302,CH1320 ,CH1320S LCR METER / Rdc:CH16502,Agilent33420A MICRO OHMMETER.
+Heat Rated Current (Irms) will cause the coil temperature rise approximately Δt of 40℃.
+Saturation Current (Isat) will cause L0 to drop approximately 30%;
+The part temperature (ambient + temp rise) should not exceed 125℃under worst case operating conditions.Circuit design,component,PCB trace size and
+thickness,airflow and other cooling provisions all affect the part temperature. Part temperature should be verified in the end application.
+7. Special inquiries besides the above common used types can be met on your requirement.
+===== page 3 =====
+TAI-TECH P3
+6. Typical Performance Curves

@@ -1,0 +1,4 @@
+Designator,Value,Footprint,Manufacturer,MPN,Supplier,Supplier PN,Reason
+J1,OBD-II J1962,J1_Bench_PinHeader_1x05_P2.54mm,SparkFun,09911,DigiKey,1568-09911-ND,through-hole
+J2,JTAG 10p 1.27mm THT,PinHeader_2x05_P1.27mm_Vertical,Samtec,FTSH-105-01-L-D-K,Mouser,200-FTSH10501LDK,through-hole
+J3,UART0 / PROG,PinHeader_1x05_P1.27mm_Vertical,Harwin,M52-040023V0545,DigiKey,952-3510-ND,through-hole

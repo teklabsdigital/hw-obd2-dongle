@@ -1,0 +1,564 @@
+
+===== page 1 =====
+I
+SinglFuse™ SF-1206SxxxW Series Features
+n Single blow fuse for overcurrent protection
+n 3216 (EIA 1206) footprint
+n Slow blow fuse
+n UL 248-14 listed
+n RoHS compliant* and halogen free**
+n Wire core SMD design
+n Surface mount packaging for automated assembly
+SF-1206SxxxW Series - Slow Blow Wire Core Surface Mount Fuses
+Electrical Characteristics
+Model Rated Current
+(Amps) Fusing Time Resistance
+(Ω) Typ.***
+Rated
+Voltage
+Interrupting
+Rating
+Typical
+I2t (A2s) ****
+0.374
+0.525
+0.889
+1.11
+1.92
+2.22
+SF-1206S150W-2 1.50
+0.0498
+SF-1206S160W-2 1.60 0.0428 SF-1206S200W-2 2.00 0.0318 SF-1206S250W-2 2.50 0.0279 DC 65 V SF-1206S300W-2 3.00 0.0219 DC 65 V
+50 A
+SF-1206S315W-2 3.15 0.0199 SF-1206S350W-2 3.50 0.0179 2.63
+Open within 5
+SF-1206S400W-2 4.00 0.0159 3.33
+sec. at 250 %
+rated current
+SF-1206S500W-2 5.00 0.0129
+SF-1206S630W-2 6.30 0.0100 SF-1206S700W-2 7.00 0.0092 SF-1206S800W-2 8.00 0.0084 DC 32 V DC 32 V
+50 A
+SF-1206S1000W-2 10.00 0.0050 SF-1206S1200W-2 12.00 0.0041 SF-1206S1500W-2 15.00 0.0035 24.75
+5.45
+8.99
+10.50
+13.64
+11.31
+15.2
+*** ****
+Resistance value measured with ≤10 % rated current at 25 °C ambient. Tolerance ±25 %.
+Melting I2t calculated at 0.001 second pre-arcing time.
+Reliability Testing
+No. Test Requirement Test Condition Test Reference
+1 Reflow and bend DCR change ≤ 20 % (≤ 10 % for ≤1 A)
+No mechanical damage
+3 reflows at 245 °C followed by a
+2 mm bend
+Refer to STP
+document
+2 Solderability Minimum 90 % coverage One dip at 245 °C for 5 seconds MIL-STD-202
+Method 208
+3 Soldering heat
+resistance
+New solder coverage ≤ 75 % DCR change ≤ 20 % (≤ 10 % for ≤1 A)
+One dip at 260 °C for 10 seconds MIL-STD-202
+Method 210
+4 Moisture resistance DCR change ≤ ±15 %
+No excessive corrosion 10 cycles MIL-STD-202
+Method 106
+5 Salt spray
+DCR change ≤ ±10 %
+No excessive corrosion 48 hour exposure, 5 % salt solution MIL-STD-202
+Method 101
+6 Mechanical vibration DCR change ≤ ±10 %
+No mechanical damage
+0.4 inch D.A. or 30 G between
+5-3000 Hz
+MIL-STD-202
+Method 204
+7 Mechanical shock DCR change ≤ ±10 %
+No mechanical damage 1500 G, 0.5 ms, half-sine shocks MIL-STD-202
+Method 213
+8 Thermal Shock DCR change ≤ ±10 %
+No mechanical damage 100 cycles between -65 °C and +125 °C MIL-STD-202
+Method 107
+9 Life
+No electrical “opens” during testing
+Voltage drop change shall be less
+than ±20 % of initial value
+80 % rated current (75 % for < 1 A fuses)
+for 2000 hours at ambient temperature
++25 °C
+Refer to STP
+document
+Agency Recognition UL File Number..................................................................E198545
+WARNING Cancer and Reproductive Harm
+www.P65Warnings.ca.gov
+* RoHS Directive 2015/863, Mar 31, 2015 and Annex.
+** Bourns considers a product to be “halogen free” if (a) the Bromine (Br) content is 900 ppm or
+less; (b) the Chlorine (Cl) content is 900 ppm or less; and (c) the total Bromine (Br) and
+Chlorine (Cl) content is 1500 ppm or less.
+“SinglFuse” is a trademark of Bourns, Inc.
+Specifications are subject to change without notice.
+Users should verify actual device performance in their specific applications.
+The products described herein and this document are subject to specific legal disclaimers as set forth
+on the last page of this document, and at www.bourns.com/docs/legal/disclaimer.pdf.
+===== page 2 =====
+SinglFuse™ SF-1206SxxxW Series Applications
+n LCD monitors
+n Low voltage lighting power
+n Backlight drivers
+n Industrial controllers
+n Set top boxes
+n DC/DC converters
+n Notebooks / ultrabooks
+SF-1206SxxxW Series - Slow Blow Wire Core Surface Mount Fuses
+Environmental Characteristics
+Operating Temperature. ................................................................................................................................................................-55 °C to +125 °C
+Storage Conditions
+Temperature...............................................................................................................................................................................+5 °C to +35 °C
+Humidity.........................................................................................................................................................................................40 % to 75 %
+Shelf Life..........................................................................................................................................................2 years from manufacturing date
+Moisture Sensitivity Level. ...................................................................................................................................................................................... 1
+ESD Classification (HBM)............................................................................................................................................................................ Class 6
+Typical Part Marking
+How to Order
+Construction
+Represents total content. Layout may
+SF - 1206 S 150 W - 2
+vary.
+SinglFuse™
+Product Designator
+SMD Footprint
+1206
+=
+3216 (EIA1206) size
+Fuse Blow Type
+S
+=
+Slow Blow
+Rated Current
+150
+~
+1500 (1.50 A
+~
+15.00 A)
+Structure Type
+W
+=
+Wire Core
+Packaging Type
+- 2
+=
+Tape & Reel
+FR4 PCB
+Cu/Ni/Sn
+TERMINATION
+G
+RATED CURRENT (A)
+G = 1.50
+N = 5.00
+T = 1.60
+O = 6.30
+I = 2.00
+P = 7.00
+J = 2.50
+R = 8.00
+K = 3.00
+Q = 10.00
+V = 3.15
+X = 12.00
+L = 3.50
+Y = 15.00
+M = 4.00
+Product Dimensions 3.20 ± 0.20
+3.20 ± 0.20
+(.126 ± .008)
+(.126 ± .008)
+DIMENSIONS: MM
+(INCHES)
+1.08 ± 0.15
+1.08 ± 0.15
+(.042 ± .006)
+(.042 ± .006)
+FUSE ELEMENT
+(Cu or Cu alloy)
+Packaging Quantity
+3,500 pieces per 7-inch reel
+Recommended Pad Layout
+1.50
+1.50
+(.059)
+(.059)
+1.60 + 0.30 / - 0.20
+1.60 + 0.30 / - 0.20
+(.063 + .012 / - .004)
+(.063 + .012 / - .004)
+1.80
+1.80
+(.071)
+(.071)
+4.40
+4.40
+(.173)
+(.173)
+0.85 ± 0.30
+0.85 ± 0.30
+0.85 ± 0.30
+0.85 ± 0.30
+(.033 ± .012)
+(.033 ± .012)
+(.033 ± .012)
+(.033 ± .012)
+DERATING (%)
+0.85 ± 0.30
+0.85 ± 0.30
+(.033 ± .012)
+(.033 ± .012)
+0.85 ± 0.30
+0.85 ± 0.30
+(.033 ± .012)
+(.033 ± .012)
+Current Rating Thermal Derating Curve
+105
+100
+95
+90
+85
+80
+75
+70
+65
+60
+55
+50
+-55 -35 -15 5
+25 45 65 85 105 125
+MAXIMUM OPERATING TEMPERATURE (°C)
+Specifications are subject to change without notice.
+Users should verify actual device performance in their specific applications.
+The products described herein and this document are subject to specific legal disclaimers as set forth on the last page of this document, and at www.bourns.com/docs/legal/disclaimer.pdf.
+===== page 3 =====
+SF-1206SxxxW Series - Slow Blow Wire Core Surface Mount Fuses
+Solder Reflow Recommendations
+Tp
+MAX. RAMP UP RATE = 3 °C/s
+MAX. RAMP DOWN RATE = 6 °C/s
+TP
+TL
+TEMPERATURE (°C)
+TEMPERATURE (°C)
+TL
+25
+25
+Profile Feature Pb-Free Assembly
+tp
+Tc -5 °C
+TC -5 °C
+Preheat / Soak:
+Temperature Min. (Tsmin)
+Temperature Max. (Tsmax)
+Time (ts) from (Tsmin to Tsmax)
+150 °C
+200 °C
+60~120 seconds
+Tsmax
+Tsmax
+Tsmin
+Tsmin
+MAX. RAMP UP RATE = 3 °C/s
+PREHEAT AREA
+MAX. RAMP DOWN RATE = 6 °C/s
+PREHEAT AREA
+ts
+tL
+tp
+tL
+Ramp Up Rate (TL to Tp) 3 °C / second max.
+Liquidous Temperature (TL)
+Time (tL) maintained above TL
+217 °C
+60~150 seconds
+Peak Package Body
+Temperature (Tp) 260 °C
+Ts
+TIME 25 °C TO PEAK
+TIME
+TIME 25 °C TO PEAK
+TIME
+10 sec. max.
+Recommended Temperature Profile for Wave Soldering
+260
+10 sec. max.
+TEMPERATURE (°C)
+260
+TEMPERATURE (°C)
+150
+150
+Time (tp)* within 5 °C of the
+specified classification temperature
+(Tc)
+30 seconds*
+Ramp Down Rate (Tp to TL) 6 °C / second max.
+Time 25 °C to Peak Temperature 8 minutes max.
+* Tolerance for peak profile temperature (Tp ) is defined as a
+supplier minimum and a user maximum.
+Wave soldering is suitable for 1206 size models.
+PREHEATING
+PREHEATING
+120 seconds TIME
+120 seconds TIME
+Specifications are subject to change without notice.
+Users should verify actual device performance in their specific applications.
+The products described herein and this document are subject to specific legal disclaimers as set forth on the last page of this document, and at www.bourns.com/docs/legal/disclaimer.pdf.
+===== page 4 =====
+3312 - 2 mm SMD Trimming Potentiometer SF-1206SxxxW Series - Slow Blow Wire Core Surface Mount Fuses
+Average Pre-Arcing Time vs. Current Curves Average I2t vs. t Curves
+4.00 A
+4.00 A
+3.50 A
+5.00 A
+3.50 A
+5.00 A
+3.15 A 6.30 A
+3.15 A 6.30 A
+3.00 A
+7.00 A
+3.00 A
+7.00 A
+2.50 A
+8.00 A
+2.50 A
+8.00 A
+2.00 A
+10.00 A
+2.00 A
+10.00 A
+1.60 A
+12.00 A
+1.60 A
+12.00 A
+1.50 A
+15.00 A
+1.50 A
+15.00 A
+10
+10
+1
+1
+0.1
+0.1
+0.01
+0.01
+10000
+10000
+1000
+1000
+PRE-ARCING TIME (SECONDS)
+PRE-ARCING TIME (SECONDS)
+0.001
+0.001
+I2t (A2s)
+0.0001
+0.0001
+100
+I2t (A2s)
+10
+1
+0.1
+100
+15.00 A
+15.00 A
+12.00 A
+12.00 A
+10.00 A
+10.00 A
+8.00 A
+8.00 A
+7.00 A
+7.00 A
+6.30 A
+6.30 A
+5.00 A
+5.00 A
+4.00 A
+4.00 A
+3.50 A
+3.50 A
+3.15 A
+3.15 A
+3.00 A
+3.00 A
+2.50 A
+2.50 A
+2.00 A
+2.00 A
+1.60 A
+1.60 A
+1.50 A
+1.50 A
+10
+1
+0.1
+1 10 100 1000
+1 10 100 1000
+CURRENT (A)
+CURRENT (A)
+0.001
+0.0001 1 10
+0.001
+0.01
+0.01
+0.1
+0.1
+0.0001 1 10
+TIME (SECONDS)
+TIME (SECONDS)
+Asia-Pacific: Tel: +886-2 2562-4117 • Email: asiacus@bourns.com
+EMEA: Tel: +36 88 885 877 • Email: eurocus@bourns.com
+The Americas: Tel: +1-951 781-5500 • Email: americus@bourns.com
+www.bourns.com
+REV. C 09/20
+Specifications are subject to change without notice.
+Users should verify actual device performance in their specific applications.
+The products described herein and this document are subject to specific legal disclaimers as set forth on the last page of this document, and at www.bourns.com/docs/legal/disclaimer.pdf.
+===== page 5 =====
+3312 - 2 mm SMD Trimming Potentiometer SF-1206SxxxW Series Tape and Reel Packaging Specifications
+SF-1206SxxxW Series
+Tape Dimensions per EIA 481-2
+W 8.10 ± 0.20
+(.319 ± .008)
+4.0 ± 0.10
+P0
+(.157 ± .004)
+4.0 ± 0.10
+P1
+(.157 ± .004)
+2.0 ± 0.05
+P2
+(.079 ± .002)
+2.05 ± 0.10
+A0
+(.081 ± .004)
+3.50 ± 0.10
+B0
+(.138 ± .004)
+3.50 ± 0.05
+F
+(.138 ± .002)
+1.75 ± 0.10
+E1
+(.069 ± .004)
+1.50 + 0.10
+D0
+(.059 + .004)
+1.30 ± 0.10
+K0
+(.051 ± .004)
+T 0.22 ± 0.05
+(.009 ± .002)
+PACKAGING: Plastic tape, 3,500 pcs. per reel
+0.8
+0.6
+0.4
+0.2
+13.40 ± 0.50
+(.539 ± .020)
+60.20 ± 0.50
+178.00 ± 1.00
+(7.008 ± .039)
+DIA.
+(2.370 ± .020)
+DIA.
+2.20 ± 0.30
+(.087 ± .012)
+13.20 +0.3/-0.2
+(.520 +.012/-.008)
+DIA.
+0.8
+0.6
+0.4
+0.2
+1.40 ± 0.20
+1.20 ± 0.20
+(.047 ± .008)
+E1
+D0 P0
+(.055 ± .008)
+P2
+T
+W
+F
+B0
+AO
+KO
+DIMENSIONS: MM
+(INCHES)
+P1
+DIRECTION OF UNREELING
+Specifications are subject to change without notice.
+Users should verify actual device performance in their specific applications.
+The products described herein and this document are subject to specific legal disclaimers as set forth on the last page of this document, and at www.bourns.com/docs/legal/disclaimer.pdf.
+===== page 6 =====
+Legal Disclaimer Notice
+This legal disclaimer applies to purchasers and users of Bourns® products manufactured by or on behalf of Bourns, Inc. and its
+affiliates (collectively, “Bourns”).
+Unless otherwise expressly indicated in writing, Bourns® products and data sheets relating thereto are subject to change
+without notice. Users should check for and obtain the latest relevant information and verify that such information is current and
+complete before placing orders for Bourns® products.
+The characteristics and parameters of a Bourns® product set forth in its data sheet are based on laboratory conditions, and
+statements regarding the suitability of products for certain types of applications are based on Bourns’ knowledge of typical
+requirements in generic applications. The characteristics and parameters of a Bourns® product in a user application may vary
+from the data sheet characteristics and parameters due to (i) the combination of the Bourns® product with other components
+in the user’s application, or (ii) the environment of the user application itself. The characteristics and parameters of a Bourns®
+product also can and do vary in different applications and actual performance may vary over time. Users should always verify
+the actual performance of the Bourns® product in their specific devices and applications, and make their own independent
+judgments regarding the amount of additional test margin to design into their device or application to compensate for
+differences between laboratory and real world conditions.
+Unless Bourns has explicitly designated an individual Bourns® product as meeting the requirements of a particular industry
+standard (e.g., ISO/TS 16949) or a particular qualification (e.g., UL listed or recognized), Bourns is not responsible for any
+failure of an individual Bourns® product to meet the requirements of such industry standard or particular qualification. Users of
+Bourns® products are responsible for ensuring compliance with safety-related requirements and standards applicable to their
+devices or applications.
+Bourns® products are not recommended, authorized or intended for use in nuclear, lifesaving, life-critical or life-sustaining ap-
+plications, nor in any other applications where failure or malfunction may result in personal injury, death, or severe property or
+environmental damage. Unless expressly and specifically approved in writing by two authorized Bourns representatives on a
+case-by-case basis, use of any Bourns® products in such unauthorized applications might not be safe and thus is at the user’s
+sole risk. Life-critical applications include devices identified by the U.S. Food and Drug Administration as Class III devices and
+generally equivalent classifications outside of the United States.
+Bourns expressly identifies those Bourns® standard products that are suitable for use in automotive applications on such
+products’ data sheets in the section entitled “Applications.” Unless expressly and specifically approved in writing by two
+authorized Bourns representatives on a case-by-case basis, use of any other Bourns® standard products in an automotive
+application might not be safe and thus is not recommended, authorized or intended and is at the user’s sole risk. If Bourns
+expressly identifies a sub-category of automotive application in the data sheet for its standard products (such as infotainment
+or lighting), such identification means that Bourns has reviewed its standard product and has determined that if such Bourns®
+standard product is considered for potential use in automotive applications, it should only be used in such sub-category of
+automotive applications. Any reference to Bourns® standard product in the data sheet as compliant with the AEC-Q standard
+or “automotive grade” does not by itself mean that Bourns has approved such product for use in an automotive application.
+Bourns® standard products are not tested to comply with United States Federal Aviation Administration standards generally
+or any other generally equivalent governmental organization standard applicable to products designed or manufactured for
+use in aircraft or space applications. Bourns expressly identifies Bourns® standard products that are suitable for use in aircraft
+or space applications on such products’ data sheets in the section entitled “Applications.” Unless expressly and specifically
+approved in writing by two authorized Bourns representatives on a case-by-case basis, use of any other Bourns® standard
+product in an aircraft or space application might not be safe and thus is not recommended, authorized or intended and is at the
+user’s sole risk.
+The use and level of testing applicable to Bourns® custom products shall be negotiated on a case-by-case basis by Bourns and
+the user for which such Bourns® custom products are specially designed. Absent a written agreement between Bourns and the
+user regarding the use and level of such testing, the above provisions applicable to Bourns® standard products shall also apply
+to such Bourns® custom products.
+Users shall not sell, transfer, export or re-export any Bourns® products or technology for use in activities which involve the
+design, development, production, use or stockpiling of nuclear, chemical or biological weapons or missiles, nor shall they use
+Bourns® products or technology in any facility which engages in activities relating to such devices. The foregoing restrictions
+apply to all uses and applications that violate national or international prohibitions, including embargos or international
+regulations. Further, Bourns® products and Bourns technology and technical data may not under any circumstance be
+exported or re-exported to countries subject to international sanctions or embargoes. Bourns® products may not, without prior
+authorization from Bourns and/or the U.S. Government, be resold, transferred, or re-exported to any party not eligible
+to receive U.S. commodities, software, and technical data.
+To the maximum extent permitted by applicable law, Bourns disclaims (i) any and all liability for special, punitive, consequential,
+incidental or indirect damages or lost revenues or lost profits, and (ii) any and all implied warranties, including implied warranties
+of fitness for particular purpose, non-infringement and merchantability.
+For your convenience, copies of this Legal Disclaimer Notice with German, Spanish, Japanese, Traditional Chinese and Simplified Chinese
+bilingual versions are available at:
+Web Page: http://www.bourns.com/legal/disclaimers-terms-and-policies
+PDF: http://www.bourns.com/docs/Legal/disclaimer.pdf
+C1753 05/17/18R

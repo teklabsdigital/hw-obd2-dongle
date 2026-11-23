@@ -1,0 +1,206 @@
+
+===== page 1 =====
+APT1608LVBC/D
+1.6 x 0.8 mm SMD Chip LED Lamp
+DESCRIPTIONS
+The Blue source color devices are made with InGaN
+Light Emitting Diode
+Electrostatic discharge and power surge could
+damage the LEDs
+It is recommended to use a wrist band or
+anti-electrostatic glove when handling the LEDs
+All devices, equipments and machineries must be
+electrically grounded
+FEATURES
+1.6 mm x 0.8 mm SMD LED, 0.75 mm thickness
+Low power consumption
+Wide viewing angle
+Ideal for backlight and indicator
+Package: 2000 pcs / reel
+Moisture sensitivity level : 3
+Halogen-free
+RoHS compliant
+APPLICATIONS
+Backlight
+Status indicator
+Home and smart appliances
+Wearable and portable devices
+Healthcare applications
+ATTENTION
+Observe precautions for handling
+electrostatic discharge sensitive devices
+PACKAGE DIMENSIONS
+RECOMMENDED SOLDERING PATTERN
+(units : mm; tolerance : ± 0.1)
+Notes:
+1. All dimensions are in millimeters (inches).
+2. Tolerance is ±0.1(0.004") unless otherwise noted.
+3. The specifications, characteristics and technical data described in the datasheet are subject to
+change without prior notice.
+4. The device has a single mounting surface. The device must be mounted according to the specifications.
+SELECTION GUIDE
+Iv (mcd) @ 2mA [2] Viewing Angle [1]
+Part Number Emitting Color
+(Material) Lens Type
+Min. Typ. 2θ1/2
+APT1608LVBC/D ■ Blue (InGaN) Water Clear 15 24 130°
+Notes:
+1. θ1/2 is the angle from optical centerline where the luminous intensity is 1/2 of the optical peak value.
+2. Luminous intensity / luminous flux: +/-15%.
+3. Luminous intensity value is traceable to CIE127-2007 standards.
+© 2021 Kingbright. All Rights Reserved. Spec No: DSAN8390 / 1203014458 Rev No: V.7B Date: 01/06/2021 Page 1 / 4
+===== page 2 =====
+APT1608LVBC/D
+ELECTRICAL / OPTICAL CHARACTERISTICS at TA=25°C
+Value
+Parameter Symbol Emitting Color
+Unit
+Min.
+Typ. Max.
+Wavelength at Peak Emission IF = 2mA λpeak Blue -
+465 - nm
+Dominant Wavelength IF = 2mA λdom
+[1] Blue -
+470 - nm
+Spectral Bandwidth at 50% Φ REL MAX
+IF = 2mA ∆λ Blue -
+22 - nm
+Capacitance C Blue -
+100 - pF
+Forward Voltage IF = 2mA VF
+[2] Blue 2.2
+2.65 3.0 V
+Reverse Current (VR = 5V) IR Blue -
+- 50 µA
+Temperature Coefficient of λpeak
+IF = 2mA, -10°C ≤ T ≤ 85°C TCλpeak Blue - 0.04 - nm/°C
+Temperature Coefficient of λdom
+IF = 2mA, -10°C ≤ T ≤ 85°C TCλdom Blue - 0.03 - nm/°C
+Temperature Coefficient of VF
+IF = 2mA, -10°C ≤ T ≤ 85°C TCV Blue - -2.9 - mV/°C
+Notes:
+1. The dominant wavelength (λd) above is the setup value of the sorting machine. (Tolerance λd : ±1nm. )
+2. Forward voltage: ±0.1V.
+3. Wavelength value is traceable to CIE127-2007 standards.
+4. Excess driving current and / or operating temperature higher than recommended conditions may result in severe light degradation or premature failure.
+ABSOLUTE MAXIMUM RATINGS at TA=25°C
+Parameter Symbol Value Unit
+Power Dissipation PD 120 mW
+Reverse Voltage VR 5 V
+Junction Temperature Tj 115 °C
+Operating Temperature Top -40 to +85 °C
+Storage Temperature Tstg -40 to +85 °C
+DC Forward Current IF 30 mA
+Peak Forward Current IFM
+[1] 100 mA
+Electrostatic Discharge Threshold (HBM) - 250 V
+Thermal Resistance (Junction / Ambient) Rth JA
+[2] 510 °C/W
+Thermal Resistance (Junction / Solder point) Rth JS
+[2] 350 °C/W
+Notes:
+1. 1/10 Duty Cycle, 0.1ms Pulse Width.
+2. Rth JA ,Rth JS Results from mounting on PC board FR4 (pad size ≥ 16 mm2 per pad).
+3. Relative humidity levels maintained between 40% and 60% in production area are recommended to avoid the build-up of static electricity – Ref JEDEC/JESD625-A and JEDEC/J-STD-033.
+© 2021 Kingbright. All Rights Reserved. Spec No: DSAN8390 / 1203014458 Rev No: V.7B Date: 01/06/2021 Page 2 / 4
+===== page 3 =====
+Blue
+Ta = 25 °C
+TECHNICAL DATA
+RELATIVE INTENSITY vs. WAVELENGTH
+100%
+Relative Intensity (a. u.)
+80%
+60%
+40%
+20%
+0%
+350 400 450 500 550 600 650 700 750 800
+Wavelength (nm)
+BLUE
+Forward Current vs.
+Forward Voltage
+Luminous Intensity vs.
+Forward Current
+Forward current (mA)
+10
+8
+6
+4
+2
+0
+Ta = 25 °C
+Luminous intensity normalised
+at 2 mA
+5.0
+4.0
+3.0
+2.0
+1.0
+0.0
+Ta = 25 °C
+Permissible forward current (mA)
+2.0 2.2 2.4 2.6 2.8 3.0 3.2
+Forward voltage (V)
+0 2 4 6 8 10
+Forward current (mA)
+REFLOW SOLDERING PROFILE for LEAD-FREE SMD PROCESS
+Notes:
+1. Don't cause stress to the LEDs while it is exposed to high temperature.
+2. The maximum number of reflow soldering passes is 2 times.
+3. Reflow soldering is recommended. Other soldering methods are not recommended as they might
+cause damage to the product.
+© 2021 Kingbright. All Rights Reserved. Spec No: DSAN8390 / 1203014458 Rev No: V.7B Date: 01/06/2021 APT1608LVBC/D
+SPATIAL DISTRIBUTION
+-30°
+-15°
+0° 15°
+30°
+45°
+60°
+Ta = 25 °C
+-45°
+-60°
+-75°
+-90°
+1.0 1.0
+0.5 0.5 0.0
+75°
+90°
+Forward Current Derating Curve Luminous Intensity vs.
+Ambient Temperature
+50
+40
+30
+20
+10
+0
+Luminous intensity normalised
+at T a = 25 °C
+2.5
+2.0
+1.5
+1.0
+0.5
+0.0
+-40 -20 0 20 40 60 80 100
+Ambient temperature (°C)
+-40 -20 0 20 40 60 80 100
+Ambient temperature (°C)
+TAPE SPECIFICATIONS (units : mm)
+REEL DIMENSION (units : mm)
+Page 3 / 4
+===== page 4 =====
+APT1608LVBC/D
+PACKING & LABEL SPECIFICATIONS
+PRECAUTIONARY NOTES
+1. 2. The information included in this document reflects representative usage scenarios and is intended for technical reference only.
+The part number, type, and specifications mentioned in this document are subject to future change and improvement without notice. Before production usage customer should refer to
+the latest datasheet for the updated specifications.
+3. When using the products referenced in this document, please make sure the product is being operated within the environmental and electrical limits specified in the datasheet. If
+customer usage exceeds the specified limits, Kingbright will not be responsible for any subsequent issues.
+4. The information in this document applies to typical usage in consumer electronics applications. If customer's application has special reliability requirements or have life-threatening
+liabilities, such as automotive or medical usage, please consult with Kingbright representative for further assistance.
+5. 6. The contents and information of this document may not be reproduced or re-transmitted without permission by Kingbright.
+All design applications should refer to Kingbright application notes available at https://www.KingbrightUSA.com/ApplicationNotes
+© 2021 Kingbright. All Rights Reserved. Spec No: DSAN8390 / 1203014458 Rev No: V.7B Date: 01/06/2021 Page 4 / 4

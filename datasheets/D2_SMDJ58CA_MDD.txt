@@ -1,0 +1,433 @@
+
+===== page 1 =====
+SMDJ5.0(C)A THRU SMDJ170(C)A
+Stand-off Voltage - 5.0 to 170 Volts Peak Pulse Power: 3000 Watts
+SURFACE MOUNT TRANSIENT VOLTAGE SUPPRESSOR
+Features
+
+
+
+
+
+
+
+
+
+
+
+
+For surface mounted applications in order to optimize board
+space Low profile package
+Built-in strain relief
+Glass passivated junction
+Low inductance
+Excellent clamping capability
+3000W peak pulse power capability at 10/1000μs waveform,
+repetition rate (duty cycle): 0.01%
+Fast response time
+Typical IR less than 1μA above 10V
+High Temperature soldering: 260℃/10 seconds at terminals
+Plastic package has underwriters laboratory flammability 94V-0
+Mechanical Data
+DO-214AB/SMC
+0.128 (3.25)
+0.246(6.25
+)
+0.108 (2.75
+) 0.220(5.60
+)
+0.280(7.10)
+0.256(6.50)
+0.012(0.305)
+0.006(0.152)
+0.104(2.65)
+0.077(2.00
+)
+0.063(1.60)
+0.030(0.76)
+0.010(0.25)MAX.
+0.321(8.15)
+0.299(7.60
+)
+Case : JEDEC SMC molded plastic body
+Terminals : Solderable per MIL-STD-750,Method 2026
+Polarity : Polarity symbol marking on body
+Mounting Position : Any
+Weight : 0.003 ounce, 0.095 grams
+Standard Packaging: 16mm tape (EIA STD RS-481)
+Unipolar Bipolar
+Dimensions in inches and (millimeters)
+Applications
+I/O interface AC/DC power supply
+Low frequency signal transmission line (RS232, RS485, etc.)
+MAXIMUM RATINGS AND CHARACTERISTICS
+Ratings at 25℃ ambient temperature unless otherwise specified.
+Peak pulse power dissipation at 10/1000μs waveform
+(Note1, Note2 ) PPPM 3000 W
+Maximum Instantaneous Forward Voltage at
+100A for Unidirectional only VF 3.5 V
+Steady state power dissipation at TA=50℃ PM(AV) 6.5 W
+Peak forward surge current, 8.3ms single half sine-wave
+superimposed on rated load, (JEDEC Method) IFSM 300 A
+Operating junction and Storage Temperature Range. TJ,TSTG -65 to +150 ℃
+Typical thermal resistance junction to lead RθJL 15 ℃/W
+Typical thermal resistance junction to ambient RθJA 75 ℃/W
+Notes: 1. Non-repetitive current pulse , per Fig. 3 and derated above T = 25OC p e r F i g . 2 .
+A
+2. Measured on 8.3ms single half sine wave or equivalent square wave for unidirectional
+device only,duty cycle=4 per minute maximum.
+http://www.microdiode.com Rev:2025A4 Page :1
+===== page 2 =====
+SMDJ5.0(C)A THRU SMDJ170(C)A
+Stand-off Voltage - 5.0 to 170 Volts Peak Pulse Power: 3000 Watts
+Electrical Characteristics (TA =25℃ )
+Part
+Number
+(Uni)
+Part
+Number
+(Bi)
+Marking
+UNI BI RDE DDE Reverse
+Stand off
+Voltage
+VR
+(Volts)
+5.0 SMDJ5.0A SMDJ5.0CA Breakdown
+Voltage VBR
+(Volts) @ IT
+MIN MAX
+6.40 7.00 Test
+Current
+IT
+(mA)
+10 Maximum
+Clamping
+Voltage VC
+@ I
+pp (V)
+9.2 Maximum
+Peak
+Pulse
+Current I
+pp
+(A)
+326.1 Maximum
+Reverse
+Leakage IR
+@ VR
+(μA)
+800 X
+Agency
+Approval
+SMDJ6.0A SMDJ6.0CA RDG DDG 6.0 6.67 7.37 10 10.3 291.3 800 X
+SMDJ6.5A SMDJ6.5CA RDK DDK 6.5 7.22 7.98 10 11.2 267.9 500 X
+SMDJ7.0A SMDJ7.0CA PDM DDM 7.0 7.78 8.60 10 12.0 250.0 200 X
+SMDJ7.5A SMDJ7.5CA PDP DDP 7.5 8.33 9.21 1 12.9 232.6 100 X
+SMDJ8.0A SMDJ8.0CA PDR DDR 8.0 8.89 9.83 1 13.6 220.6 50 X
+SMDJ8.5A SMDJ8.5CA PDT DDT 8.5 9.44 10.40 1 14.4 208.3 20 X
+SMDJ9.0A SMDJ9.0CA PDV DDV 9.0 10.00 11.10 1 15.4 194.8 10 X
+SMDJ10A SMDJ10CA PDX DDX 10.0 11.10 12.30 1 17.0 176.5 5 X
+SMDJ11A SMDJ11CA PDZ DDZ 11.0 12.20 13.50 1 18.2 164.8 2 X
+SMDJ12A SMDJ12CA PEE DEE 12.0 13.30 14.70 1 19.9 150.8 2 X
+SMDJ13A SMDJ13CA PEG DEG 13.0 14.40 15.90 1 21.5 139.5 2 X
+SMDJ14A SMDJ14CA PEK DEK 14.0 15.60 17.20 1 23.2 129.3 2 X
+SMDJ15A SMDJ15CA PEM DEM 15.0 16.70 18.50 1 24.4 123.0 1 X
+SMDJ16A SMDJ16CA PEP DEP 16.0 17.80 19.70 1 26.0 115.4 1 X
+SMDJ17A SMDJ17CA PER DER 17.0 18.90 20.90 1 27.6 108.7 1 X
+SMDJ18A SMDJ18CA PET DET 18.0 20.00 22.10 1 29.2 102.7 1 X
+SMDJ20A SMDJ20CA PEV DEV 20.0 22.20 24.50 1 32.4 92.6 1 X
+SMDJ22A SMDJ22CA PEX DEX 22.0 24.40 26.90 1 35.5 84.5 1 X
+SMDJ24A SMDJ24CA PEZ DEZ 24.0 26.70 29.50 1 38.9 77.1 1 X
+SMDJ26A SMDJ26CA PFE DFE 26.0 28.90 31.90 1 42.1 71.3 1 X
+SMDJ28A SMDJ28CA PFG DFG 28.0 31.10 34.40 1 45.4 66.1 1 X
+SMDJ30A SMDJ30CA PFK DFK 30.0 33.30 36.80 1 48.4 62.0 1 X
+SMDJ33A SMDJ33CA PFM DFM 33.0 36.70 40.60 1 53.3 56.3 1 X
+SMDJ36A SMDJ36CA PFP DFP 36.0 40.00 44.20 1 58.1 51.6 1 X
+SMDJ40A SMDJ40CA PFR DFR 40.0 44.40 49.10 1 64.5 46.5 1 X
+SMDJ43A SMDJ43CA PFT DFT 43.0 47.80 52.80 1 69.4 43.2 1 X
+SMDJ45A SMDJ45CA PFV DFV 45.0 50.00 55.30 1 72.7 41.3 1 X
+SMDJ48A SMDJ48CA PFX DFX 48.0 53.30 58.90 1 77.4 38.8 1 X
+SMDJ51A SMDJ51CA PFZ DFZ 51.0 56.70 62.70 1 82.4 36.4 1 X
+SMDJ54A SMDJ54CA RGE DGE 54.0 60.00 66.30 1 87.1 34.4 1 X
+SMDJ58A SMDJ58CA PGG DGG 58.0 64.40 71.20 1 93.6 32.1 1 X
+SMDJ60A SMDJ60CA PGK DGK 60.0 66.70 73.70 1 96.8 31.0 1 X
+SMDJ64A SMDJ64CA PGM DGM 64.0 71.10 78.60 1 103.0 29.1 1 X
+SMDJ70A SMDJ70CA PGP DGP 70.0 77.80 86.00 1 113.0 26.5 1 X
+SMDJ75A SMDJ75CA PGR DGR 75.0 83.30 92.10 1 121.0 24.8 1 X
+SMDJ78A SMDJ78CA PGT DGT 78.0 86.70 95.80 1 126.0 23.8 1 X
+SMDJ85A SMDJ85CA PGV DGV 85.0 94.40 104.00 1 137.0 21.9 1 X
+SMDJ90A SMDJ90CA PGX DGX 90.0 100.00 111.00 1 146.0 20.5 1 X
+SMDJ100A SMDJ100CA PGZ DGZ 100.0 111.00 123.00 1 162.0 18.5 1 X
+SMDJ110A SMDJ110CA PHE DHE 110.0 122.00 135.00 1 177.0 16.9 1 X
+SMDJ120A SMDJ120CA PHG DHG 120.0 133.00 147.00 1 193.0 15.5 1 X
+SMDJ130A SMDJ130CA PHK DHK 130.0 144.00 159.00 1 209.0 14.4 1 X
+SMDJ150A SMDJ150CA PHM DHM 150.0 167.00 185.00 1 243.0 12.3 1 X
+SMDJ160A SMDJ160CA PHP DHP 160.0 178.00 197.00 1 259.0 11.6 1 X
+SMDJ170A SMDJ170CA PHR DHR 170.0 189.00 209.00 1 275.0 10.9 1 X
+For bidirectional type having VR of 10 volts and less, the IR limit is double.
+http://www.microdiode.com
+Rev:2025A4 2
+Page :
+===== page 3 =====
+SMDJ5.0(C)A THRU SMDJ170(C)A
+Stand-off Voltage - 5.0 to 170 Volts Peak Pulse Power: 3000 Watts
+Figure 1 - Peak Pulse Power Rating Curve Figure 2 - Pulse Derating Curve
+PPPM-Peak Pulse Power (KW)
+1000
+100
+10
+1
+0.1
+0.0000001
+0.000001 0.00001 0.0001 0.001
+td-Pulse Width (Sec.)
+Peak Pulse Power (PPP) or
+Current (IPP) Derating in
+Percentage %
+0.31x0.31" (8.0x8.0mm)
+Copper Pad Area
+100
+80
+60
+40
+20
+0
+0 25 50 75 100 125 150 175
+TA - Ambient temperature (ºC)
+Figure 3 - Pulse Waveform Figure 4 - Typical Junction Capacitance
+150
+tr=10μsec
+IPPM- Peak Pulse Current, % IRSM
+TJ=25°C
+Pulse Width(td) is defined
+peak as the point where the
+current decays to 50% of IPPM
+Peak Value
+100
+50
+0
+IPPM
+Half Value
+IPPM
+IPPM ( )
+2
+Cj (pF)
+10/1000μsec. Waveform
+as defined by R.E.A
+td
+100000
+10000
+1000
+100
+10
+1
+Bi-directional V= OV
+Uni-directional V= OV
+Uni-directional @ VR
+Bi-directional @ VR
+0
+1.0 2.0 3.0 4.0
+t-Time (ms)
+1.0 10.0 100.0 1000.0
+VBR - Reverse Breakdown Voltage (V)
+Figure 5 - Steady State Power Derating Curve
+Figure 6 - Maximum Non-Repetitive Peak Forward
+Surge Current Uni-Directional only
+PM(AV), Steady Sate Power
+Dissipation (W)
+6.5
+6
+5.5
+5
+4.5
+4
+3.5
+3
+2.5
+2
+1.5
+1
+0.5
+0
+IFSM - Peak Forward Surge Current
+(A)
+350
+300
+250
+200
+150
+100
+50
+0
+0 25 50 75 100 125 150 175
+TA - Ambient Temperature(ºC)
+1 100
+10
+Number of Cycles at 60 Hz
+http://www.microdiode.com
+Rev:2025A4 3
+Page :
+===== page 4 =====
+SMDJ5.0(C)A THRU SMDJ170(C)A
+Stand-off Voltage - 5.0 to 170 Volts Peak Pulse Power: 3000 Watts
+Reflow Soldering
+Recommended Conditions
+Profile Feature Pb-Free Assembly
+Average ramp-up rate (TL to TP) 3℃/second max.
+Preheat
+-Temperature Min (TS min)
+-Temperature Max (TS max)
+-Time (min to max) (tS)
+150℃
+200℃
+60-180 seconds
+TS max to TL
+-Ramp-up Rate 3℃/second max.
+Time maintained above:
+-Temperature (TL)
+-Time (tL)
+217℃
+60-150 seconds
+Peak Temperature (TP) 260℃
+Time within 5℃ of actual Peak Temperature (tP) 20-40 seconds
+Ramp-down Rate 6℃/second max.
+Time 25℃ to Peak Temperature
+8 minutes max.
+http://www.microdiode.com
+Rev:2025A4 4
+Page :
+===== page 5 =====
+SMDJ5.0(C)A THRU SMDJ170(C)A
+Stand-off Voltage - 5.0 to 170 Volts Peak Pulse Power: 3000 Watts
+Packing information
+unit:mm
+P0
+P1
+d
+Item Symbol
+Tolerance SMC
+E
+F
+Carrier width
+A
+0.1
+6.15
+W
+B
+Carrier length
+B
+0.1
+8.41
+Carrier depth
+Sprocket hole
+C
+0.1
+2.42
+d
+0.05
+1.50
+13" Reel outside diameter
+D
+2.0
+330.00
+A
+P
+13" Reel inner diameter
+D1
+min
+50.00
+Feed hole diameter
+D2
+0.5
+13.00
+Sprocket hole position
+E
+0.1
+1.75
+Punch hole position
+F
+0.1
+7.50
+D2
+D1
+T
+Punch hole pitch
+P
+0.1
+8.00
+Sprocket hole pitch
+P0
+0.1
+4.00
+C
+Embossment center
+P1
+0.1
+2.00
+W1
+Overall tape thickness
+T
+0.1
+0.25
+D
+Tape width
+W
+0.3
+16.00
+Reel width
+W1
+1.0
+16.50
+Note:Devices are packed in accor dance with EIA standar RS-481-A and specifications listed above.
+Reel packing
+PACKAGE REEL SIZE REEL
+(pcs)
+COMPONENT
+SPACING (mm)
+BOX
+(pcs)
+INNER
+BOX
+(mm)
+REEL
+DIA,
+(mm)
+CARTON
+SIZE (mm)
+CARTON
+(pcs)
+APPROX.
+GROSS WEIGHT
+(kg)
+SMC 13" 3,000 4.0 6000 340*350*47 330 370*370*370 42000 14.0
+Suggested Pad Layout
+Symbol Unit (mm)
+Unit (inch)
+A
+4.3
+0.170
+B
+4.1
+0.160
+C
+7.9
+0.311
+D
+3.8
+0.150
+E
+12
+0.472
+Important Notice and Disclaimer
+Microdiode semiconductor (Shenzhen) reserves the right to make changes to this document and its products and
+specificationsat any timewithoutnotice. Customers should obtain and confirm the latest product information and
+specifications before finaldesign,purchase or use.
+Microdiode semiconductor (Shenzhen) makes no warranty, representation or guarantee regarding the suitability of its products
+for any particular purpose, not does Microdiode semiconductor (Shenzhen) assume any liabilityfor application assistance or
+customerproduct design. Microdiode semiconductor (Shenzhen) does not warrant or accept any liability with products which
+arepurchased or used for any unintended or unauthorized application.
+No license is granted by implication or otherwiseunder any intellectual property rights of Microdiode semiconductor (Shenzhen).
+Microdiode semiconductor (Shenzhen) products are not authorized for use as critical components in life support devices or
+systems without express written approval of Microdiode semiconductor (Shenzhen).
+Rev:2025A4http://www.microdiode.com Page :5

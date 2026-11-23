@@ -1,0 +1,12 @@
+# Text files are stored and checked out with LF line ends on every OS.
+* text=auto eol=lf
+# Generated files are committed exactly as the build writes them (the build is checked to be
+# byte-repeatable), so git must not convert anything in hardware/.  The three
+# hardware/jlcpcb/*.csv files have CRLF line ends because that is the default of Python's
+# csv module (RFC 4180, the same as a spreadsheet export).  Not checked against JLCPCB's upload.
+hardware/** -text
+# Manufacturers' documents and their text extracts, as downloaded.
+datasheets/** -text
+*.pdf binary
+*.png binary
+*.zip binary

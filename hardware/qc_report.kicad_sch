@@ -1,0 +1,984 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c1b7a3de-52f4-4f0a-8b7e-3e9a4d6c2f55")
+	(paper "A3")
+	(title_block
+		(title "Bluetooth OBD-II dongle (CAN / CAN FD)")
+		(date "2026-11-22")
+		(rev "A (not built)")
+		(company "Teklabs Digital")
+		(comment 1 "Circuit design copyright 2026 Trevor Attema, Teklabs Digital")
+	)
+	(lib_symbols)
+	(text "Quality control report: Bluetooth OBD-II dongle schematic"
+		(exclude_from_sim no)
+		(at 15 17 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left bottom)
+		)
+		(uuid "51341a39-ed81-5d84-8539-0f11ba675c68")
+	)
+	(text "Review of 2026-11-22. This is a paper review: nothing in this design has been simulated, built or bench-tested. Every number below is a hand calculation from datasheet values."
+		(exclude_from_sim no)
+		(at 15 22.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f371be34-1ea6-5e6e-a68e-07a840935cc1")
+	)
+	(text "1. What was reviewed, and the result"
+		(exclude_from_sim no)
+		(at 15 31.5 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "3b61beb8-c10d-5cb6-88c8-a423ce530b74")
+	)
+	(text "1. Pin assignments. Every pin of every IC and connector was checked against the datasheet pin table, including the ESP32 strapping, flash, input-only,"
+		(exclude_from_sim no)
+		(at 15 35.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b97e0e89-5677-58f0-b33e-9ceaf53a35b8")
+	)
+	(text "   ADC and wake pins. All correct; every unconnected pin is meant to be."
+		(exclude_from_sim no)
+		(at 15 38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9415394f-fb6e-5025-85a0-f1e728c82468")
+	)
+	(text "2. Start-up, reset and removal. Followed step by step from plug-in to unplug. Every control line has a resistor that fixes its level while the ESP32"
+		(exclude_from_sim no)
+		(at 15 43.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db827922-88dc-50a2-9255-0ef088b1b344")
+	)
+	(text "   is in reset, booting or asleep. No load sits on a strapping pin."
+		(exclude_from_sim no)
+		(at 15 46.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b5706c6-1585-5bf3-92bc-0383cda61054")
+	)
+	(text "3. Vehicle bus safety. No state was found in which the dongle can hold the bus, other than a firmware fault, and the transceiver cuts that off after"
+		(exclude_from_sim no)
+		(at 15 51.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cb1e5e4f-34b1-5bb1-b3e5-a3782b58993b")
+	)
+	(text "   1.2 to 4 ms. A reset in mid-frame costs one error frame."
+		(exclude_from_sim no)
+		(at 15 54.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87d52fd2-bbb2-57fe-b055-185658f13d1d")
+	)
+	(text "4. Supply faults. Reverse battery (-14 / -28 V): blocked by D1. Positive and negative spikes: clamped by D2. Hot-plug ringing: damped by R3 (about 37"
+		(exclude_from_sim no)
+		(at 15 60 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "62eb20a0-2bd1-50a7-b077-d5da3bf3dab9")
+	)
+	(text "   % overshoot). Lost ground: bus pins stay within ratings."
+		(exclude_from_sim no)
+		(at 15 62.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "88396116-ebdd-5bd4-b3bd-9649b9fdee4b")
+	)
+	(text "5. Brown-out and cold crank. Under-voltage lockout turns on at 7.5 to 8.2 V and off at 6.2 to 7.0 V (worst case), always above the 6 V the regulator"
+		(exclude_from_sim no)
+		(at 15 68.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1c6ff6e-7b59-56ad-9e1f-fec889ecbe69")
+	)
+	(text "   needs. Slow ramps and repeated dips restart cleanly."
+		(exclude_from_sim no)
+		(at 15 71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4132d109-3bc6-5d0d-967a-8c16fe4497d4")
+	)
+	(text "6. Noise and EMI. Input filter gives about 45 dB at the 700 kHz switching frequency. CAN lines have ESD protection at the connector (4.3 pF per line)."
+		(exclude_from_sim no)
+		(at 15 76.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6e63b009-8cf0-571d-8668-5351ef895bc7")
+	)
+	(text "   Clock edge slowed by a series resistor."
+		(exclude_from_sim no)
+		(at 15 79.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c28e0852-252b-56ad-81c3-eef43e974f6c")
+	)
+	(text "7. Regulator design. 3.30 V out (3.20 to 3.42 V worst case). On-time, inductor ripple, peak current, feedback ripple and bootstrap capacitor are all"
+		(exclude_from_sim no)
+		(at 15 84.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8671718-f192-578f-88b3-da5445e463bc")
+	)
+	(text "   inside the LM5163 datasheet limits from 8 V to the clamp voltage."
+		(exclude_from_sim no)
+		(at 15 87.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4de07cc1-645d-5e39-a7be-1d83e6bdd386")
+	)
+	(text "8. Voltage ratings and heat. Every part on the battery side is rated above the 93.6 V clamp. U1 runs at about 0.22 W (junction about 95 to 105 C at 85"
+		(exclude_from_sim no)
+		(at 15 93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "156a5402-288d-57ba-b2ae-84af67ef8ba7")
+	)
+	(text "   C ambient); L1 and R3 run cool."
+		(exclude_from_sim no)
+		(at 15 95.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c2e6601-6be3-5783-9d81-cdfa1014a3ab")
+	)
+	(text "9. Logic levels. Everything is 3.3 V with threshold margin. No floating inputs. Decoupling follows each datasheet. LED currents 1.5 to 4.5 mA."
+		(exclude_from_sim no)
+		(at 15 101.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bbc970a1-82ff-5170-93ad-ee26c9f0f1ad")
+	)
+	(text "10. Debug and programming. Headers checked against the tools that drive them: reset level, auto-program timing, and protection against a probe back-"
+		(exclude_from_sim no)
+		(at 15 106.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c9e05970-fbac-5805-be95-21a8ac24128a")
+	)
+	(text "   feeding the 3.3 V rail."
+		(exclude_from_sim no)
+		(at 15 109.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ec58195a-4043-5a0f-af99-61e8926b3886")
+	)
+	(text "11. Battery sense and sleep current. ADC input stays in range up to the clamp voltage. Sleep drain is about 55 to 60 microamps typical, up to about"
+		(exclude_from_sim no)
+		(at 15 115 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b9f86238-8724-523f-93f4-eff471f4b531")
+	)
+	(text "   100."
+		(exclude_from_sim no)
+		(at 15 117.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1413ec89-1059-59b4-a9b8-0d1fffb26c0d")
+	)
+	(text "12. Parts and sourcing. Every part has a manufacturer, part number and supplier number. Prices and stock were checked at LCSC on the review date."
+		(exclude_from_sim no)
+		(at 15 123.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e818b28a-8983-54f8-93f4-0da1a2178525")
+	)
+	(text "2. How it was checked"
+		(exclude_from_sim no)
+		(at 15 130.25 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "df2c8f40-1bb5-5a60-8f54-3b69564665a8")
+	)
+	(text "- After every change: KiCad ERC (now 0 errors and 0 warnings), netlist read back net by net, drawing inspected, BOM exported."
+		(exclude_from_sim no)
+		(at 15 134 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "508359bb-496a-5692-8d90-dc05fd8ad62d")
+	)
+	(text "- Four rounds of independent review against the netlist and the manufacturer datasheets. The input filter and the oscillator were added afterwards and"
+		(exclude_from_sim no)
+		(at 15 139.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8cdf6abb-abaf-5428-8028-619923f0f47f")
+	)
+	(text "   have had a single check only, not a second review."
+		(exclude_from_sim no)
+		(at 15 142.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6e3be8b0-8cd5-539e-94ea-15aec77600cf")
+	)
+	(text "- Limits: datasheets were read as extracted text, so graphs (derating, pulse, DC-bias) were not read. ISO 7637-2 and ISO 16750-2 pulse levels are from"
+		(exclude_from_sim no)
+		(at 15 147.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "76d9a595-e933-5bb5-be6f-1bf97d553fa5")
+	)
+	(text "   memory. No datasheet was read for C9 / C10, D7 or the resistors."
+		(exclude_from_sim no)
+		(at 15 150.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "787d870d-2373-567a-9761-51b0d4c3f02c")
+	)
+	(text "3. Changes the reviews led to"
+		(exclude_from_sim no)
+		(at 15 157.5 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "90775ca1-eff0-594c-bce9-c9a562b44259")
+	)
+	(text "- Regulator changed to LM5163 and TVS to 58 V, so one build covers 12 V and 24 V vehicles."
+		(exclude_from_sim no)
+		(at 15 161.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "162cc1e1-e3d7-5039-b86f-89f41e9c96e1")
+	)
+	(text "- Under-voltage lockout: hysteresis and a filter added; R5 changed to 249k so turn-off stays above 6 V."
+		(exclude_from_sim no)
+		(at 15 166.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1311d3d-7013-5edb-948c-544635753ef3")
+	)
+	(text "- R10 to 140k (feedback ripple was too small near turn-off). C3 to a soft-termination part. C6 to C0G."
+		(exclude_from_sim no)
+		(at 15 172.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a148bb0-1321-5dd6-a274-ae54592b7da4")
+	)
+	(text "- Transmit lock moved to IO33 and shutdown to IO10. Pull resistors added on SPI, CAN_TX, CAN_RX and CAN_INT1 so that no input floats."
+		(exclude_from_sim no)
+		(at 15 177.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c07219da-ebf0-5dc9-b3fa-cfebcfb4679b")
+	)
+	(text "- Series resistors in the EN, UART, IO0 and JTAG lines; 1k between U3 and EN; VTREF through a diode and 1k, so a debug probe cannot overload U3 or"
+		(exclude_from_sim no)
+		(at 15 183.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8e1ec88-8609-56ca-8283-89200184e9a2")
+	)
+	(text "   back-feed the rail."
+		(exclude_from_sim no)
+		(at 15 186 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "978f8e35-e354-54e2-ba0c-86e13403d17b")
+	)
+	(text "- Input EMI filter added (L2, C2). Crystal replaced by a 40 MHz oscillator that is off by default."
+		(exclude_from_sim no)
+		(at 15 191.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e2c253c9-02d6-5893-817f-3c7d0d9ff007")
+	)
+	(text "- Bus termination removed. Several wrong notes corrected."
+		(exclude_from_sim no)
+		(at 15 197 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f05fccc-e5ef-5d92-8964-eb5c3dca6cd4")
+	)
+	(text "4. Known limits and accepted risks"
+		(exclude_from_sim no)
+		(at 15 204 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ad892a5-6aec-5a23-b14e-28986e88873a")
+	)
+	(text "- Load dump: built for vehicles with central load-dump suppression (about 35 V on 12 V systems, 58 V on 24 V). An unsuppressed load dump destroys D2."
+		(exclude_from_sim no)
+		(at 15 207.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7a17c48-72fd-5daf-867a-efe5840666ec")
+	)
+	(text "- TVS margin: D2 clamps at 93.6 V (more when hot) and U1 is rated 100 V, so only a few volts to spare. D2 is not a name-brand part; Littelfuse"
+		(exclude_from_sim no)
+		(at 15 213.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "200409c5-169d-53fb-8a47-6efefc7a0129")
+	)
+	(text "   3.0SMCJ58CA is a drop-in alternate."
+		(exclude_from_sim no)
+		(at 15 216 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ee713982-2855-59fa-bf1b-4e650454dc18")
+	)
+	(text "- Fuse F1: rated to interrupt 50 A at 65 V. If F1 cannot break the current, the vehicle's own fuse for pin 16 will."
+		(exclude_from_sim no)
+		(at 15 221.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0a335afd-7233-5369-9cd5-32d45a1c232c")
+	)
+	(text "- Current: 0.5 A regulator. Bluetooth plus CAN peaks at about 0.25 to 0.33 A. Wi-Fi does not fit and must stay off."
+		(exclude_from_sim no)
+		(at 15 227 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56461193-5703-53a3-9235-31583d37d90e")
+	)
+	(text "- No ride-through: the dongle resets on cold crank and on any supply gap."
+		(exclude_from_sim no)
+		(at 15 232.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "81d5d00f-ff10-5789-abb2-3bf8002b114e")
+	)
+	(text "- U3 trips at 2.87 to 2.99 V, just under the 3.0 V module minimum. Enable the ESP32 brown-out detector."
+		(exclude_from_sim no)
+		(at 15 238 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a2ca2f7c-a2b0-5c8f-92fc-c249ec860088")
+	)
+	(text "- 700 kHz is inside the AM broadcast band. The filter is sized by calculation; needs an EMC pre-scan."
+		(exclude_from_sim no)
+		(at 15 243.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "32a4e2fb-452b-5336-a2da-827f018fb015")
+	)
+	(text "- Temperature: treat as -40 to 85 C. The module is rated 105 C but the chip inside it, Y1 and the LEDs are 85 C parts, and a sealed dongle runs above"
+		(exclude_from_sim no)
+		(at 15 249 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae1ae52a-91a8-574d-aab9-32a42715990b")
+	)
+	(text "   ambient."
+		(exclude_from_sim no)
+		(at 15 251.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fba3b30c-23bb-5d7b-8ad6-c6c75d9e28b9")
+	)
+	(text "- Y1 (Abracon ASE-40.000MHZ-L-C-T) is in short supply. A 4 MHz oscillator fits the same pads and gives the same 40 MHz through the PLL in U4; its"
+		(exclude_from_sim no)
+		(at 15 257.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2c927d1-82bd-56a4-b79f-08dc341d3dff")
+	)
+	(text "   standby current is not known."
+		(exclude_from_sim no)
+		(at 15 260 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "29d2d40d-90e1-5e18-979f-db8aea59f8cb")
+	)
+	(text "- Commercial-grade parts (U1, D2, F1, most passives): not AEC-Q qualified."
+		(exclude_from_sim no)
+		(at 15 265.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8175c861-13a2-550a-8c4c-dfab65c60f29")
+	)
+	(text "- A CAN wire shorted to 24 V during a 48 V jump start would make D8 conduct continuously."
+		(exclude_from_sim no)
+		(at 15 271 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed5f1e72-d955-5094-8f9c-904cda97926e")
+	)
+	(text "- Battery reading is about +/-1 V without calibration."
+		(exclude_from_sim no)
+		(at 15 276.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbee7855-3fd4-52c4-b113-ae93a01aa3ca")
+	)
+	(text "5. Not verified: check on the first boards"
+		(exclude_from_sim no)
+		(at 215 31.5 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "58b3c4d8-3420-5036-a8e6-30de3e33ca3d")
+	)
+	(text "- Regulator stability, ripple, start-up, lockout thresholds, heat, EMC and transient immunity (ISO 7637-2 pulses if this is sold)."
+		(exclude_from_sim no)
+		(at 215 35.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b7580a0-4999-5c55-ae1c-e37584168600")
+	)
+	(text "- Y1 is running within 5 ms after OSC_EN goes high, both hot and cold. U4 power-up with no clock present."
+		(exclude_from_sim no)
+		(at 215 40.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6314081-8be0-54c5-a0fa-d3dd5147e235")
+	)
+	(text "- OSC_EN idle level at Y1 pin 1: must stay below 1 V against the pull-up inside Y1 (value not published)."
+		(exclude_from_sim no)
+		(at 215 46.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "755169fb-8771-561b-8f86-e46747f45822")
+	)
+	(text "- TX_INH high after every kind of reset: power-on, brown-out, watchdog, panic, software restart."
+		(exclude_from_sim no)
+		(at 215 51.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "88148fd9-8bc0-527b-be72-835aac29a5ab")
+	)
+	(text "- Capacitance of C3 under DC bias (estimated 2.4 to 2.8 uF at 28 V) and the pulse rating of R3."
+		(exclude_from_sim no)
+		(at 215 57.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "12b71354-d75e-54f9-8496-acaac1ee72de")
+	)
+	(text "- The board is a 50 x 36 mm bench version: J1 is a 5-pin header, not the J1962 plug. It passes the layout rule check but has not been built."
+		(exclude_from_sim no)
+		(at 215 62.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8ee25a12-7f14-5a4b-8ed2-9dcd6399de44")
+	)
+	(text "   Footprints for U2, L1 and L2 were drawn from the datasheets and need checking against real parts, as do the Y1 pads."
+		(exclude_from_sim no)
+		(at 215 65.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9a91af8-7ed3-5052-9b6c-dd371c957f7d")
+	)
+	(text "- Stock: LCSC showed none of the 100 nF 0603 (C14663) or the 10 uF 0805 (C95841). JLCPCB assembly stock was not confirmed."
+		(exclude_from_sim no)
+		(at 215 71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7dd122ed-9839-5b51-9e35-90632b600215")
+	)
+	(text "- J2 / J3 with the real tools (J3 needs an adapter cable to an ESP-Prog)."
+		(exclude_from_sim no)
+		(at 215 76.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd8edb5f-2f3c-55df-a634-005c1c101dc9")
+	)
+	(text "- SPI_SCK at U4 on a scope: overshoot and ringing with the chosen drive strength (tracks are 17 to 29 mm, unterminated)."
+		(exclude_from_sim no)
+		(at 215 82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a289adf0-19fb-53f8-906b-e3bf2e15d0a2")
+	)
+	(text "- Board rules: battery-side copper and the CANH / CANL wires keep 0.4 mm from everything else. The 0.4 mm figure was chosen for this design and has"
+		(exclude_from_sim no)
+		(at 215 87.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b94e9ef0-7988-5134-b7e5-a2dc3a37bd52")
+	)
+	(text "   not been checked against a named standard (IPC-2221 or a vehicle maker's rule). CAN path has no vias. D8 has its ground via in the pad."
+		(exclude_from_sim no)
+		(at 215 90.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "20b602cb-f8c0-514e-b172-072c5971b162")
+	)
+	(text "- Converter grounding follows LM5163 datasheet 7.4.1: input and output capacitors, GND pin and thermal pad share one top-layer ground island that"
+		(exclude_from_sim no)
+		(at 215 95.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c1d7142-e993-51d5-b8c6-57e8e6d2aa7a")
+	)
+	(text "   meets the ground plane only at the eight vias under U1; feedback, on-time and enable grounds go to the plane on their own vias. Checked by rule,"
+		(exclude_from_sim no)
+		(at 215 98.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a5d976d-de5e-5953-83f5-5e440e975a57")
+	)
+	(text "   not measured."
+		(exclude_from_sim no)
+		(at 215 101.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f52e1d53-46c5-5254-9633-9b666a857a9e")
+	)
+	(text "6. What firmware must do"
+		(exclude_from_sim no)
+		(at 215 108.25 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb61a364-fa4a-5cfa-852d-9ad06b10a4da")
+	)
+	(text "- Keep Wi-Fi off. Enable the brown-out detector at its highest level."
+		(exclude_from_sim no)
+		(at 215 112 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f06c2113-db65-5804-b24c-592aef429c8f")
+	)
+	(text "- CAN start-up with TX_INH still high: OSC_EN high, wait 5 ms, wake U4, wait for OSCRDY, abort (ABAT), request Configuration mode (with a time-out),"
+		(exclude_from_sim no)
+		(at 215 117.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "80893215-ab5c-5410-a0a0-1afbf18067e3")
+	)
+	(text "   SPI RESET, configure, STB low, wait 30 us, then TX_INH low and Normal mode."
+		(exclude_from_sim no)
+		(at 215 120.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6376f2c1-535c-576b-aa93-c11e3a9d2655")
+	)
+	(text "- Drive TX_INH high before any deliberate restart. Never apply GPIO hold to IO33 while it is low."
+		(exclude_from_sim no)
+		(at 215 125.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56aa28c6-8498-5948-b932-1d3b2a975cda")
+	)
+	(text "- Burn the flash-voltage eFuse once (espefuse.py set_flash_voltage 3.3V) so IO12 stops being a strap."
+		(exclude_from_sim no)
+		(at 215 131.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6d069225-d298-5995-9c32-135ce1801be4")
+	)
+	(text "- Sleep on bus silence and on low battery. For the lowest drain: U4 in Low Power Mode, OSC_EN low, internal pulls on IO4 and IO10 off."
+		(exclude_from_sim no)
+		(at 215 136.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "127419ec-6935-5fa2-9115-627cb349d1f3")
+	)
+	(text "- Battery sense: 6 dB ADC attenuation; add the D1 drop."
+		(exclude_from_sim no)
+		(at 215 142.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ee11ca55-24bb-54f2-97ed-9c5dff83c576")
+	)
+	(text "- SPI: slow until the U4 clock runs, then 10 to 16 MHz with a 20 ns input delay."
+		(exclude_from_sim no)
+		(at 215 147.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5aa810f9-6bd5-5f0d-ae8d-fb8abae121d8")
+	)
+	(text "- SPI edges: there are no series resistors, so set the drive strength of IO18 (SCK) and IO23 (MOSI) to the lowest setting that still works (default is"
+		(exclude_from_sim no)
+		(at 215 153.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "13f895c6-fa41-563c-a2ae-479d156c707e")
+	)
+	(text "   20 mA)."
+		(exclude_from_sim no)
+		(at 215 156 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "479576ae-41ba-55b6-b311-c16a9ccea7dd")
+	)
+	(text "7. Decisions"
+		(exclude_from_sim no)
+		(at 215 163 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc6dd9d8-3968-5860-90ac-5b37a1a7ef25")
+	)
+	(text "Decided: Bluetooth Classic SPP (BLE also available); fuse F1 stays; TVS stays the MDD part; input EMI filter fitted; 40 MHz oscillator (Abracon ASE)"
+		(exclude_from_sim no)
+		(at 215 166.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2892ced6-1b95-5b07-ad48-d1fe133d099b")
+	)
+	(text "   in place of the crystal; 4-layer board with inner ground plane; no series resistors in the SPI lines (17 MHz, tracks under 30 mm; drive strength"
+		(exclude_from_sim no)
+		(at 215 169.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b604510b-e1dc-54b4-b730-f009dd798ea2")
+	)
+	(text "   set in firmware); SPI pull resistors stay."
+		(exclude_from_sim no)
+		(at 215 172.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "70866e1e-bd26-5e14-b3f2-4e821ec064a5")
+	)
+	(text "Still open: the J1962 plug; sleep and wake strategy; automotive-grade parts; K-line support (not fitted)."
+		(exclude_from_sim no)
+		(at 215 177.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7e830427-2ceb-5ac2-8304-2e03c121aa1f")
+	)
+	(embedded_fonts no)
+)

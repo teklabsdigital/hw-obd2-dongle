@@ -1,0 +1,22 @@
+# KiCad per-user and temporary files (the project is in hardware/)
+# (anywhere, not only in hardware/: kicad-cli and the editors write them beside whatever
+# file they are given)
+*.kicad_prl
+~*.lck
+.history/
+*-backups/
+fp-info-cache
+*.rpt
+
+# reports written by scripts/gen_pcb.py and scripts/gen_fab.py
+hardware/DRC.json
+hardware/jlcpcb/drc.json
+
+# Python and macOS
+__pycache__/
+.DS_Store
+
+# grid router library, built on first use (if the router is copied in here)
+libgridrouter.dylib
+libgridrouter.so
+gridrouter.dll

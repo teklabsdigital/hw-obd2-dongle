@@ -1,0 +1,15969 @@
+
+===== page 1 =====
+MLCC(02A104M) 1piece
+C
+a
+r
+b
+o
+n
+November 2015
+E
+m
+i
+s
+s
+i
+o
+n
+1.86g
+===== page 2 =====
+MLCC(02A104M) 1piece
+C
+a
+r
+b
+o
+n
+E
+m
+i
+s
+s
+i
+o
+n
+1.86g
+1.86g
+We declare that all our MLCCs are produced in accordance
+with EU ROHS and REACH Directive.
+1.RoHS Compliance and restriction of Br
+The following restricted materials are not used in packaging materials as well as products in - Cd, Pb, Hg, Cr6+, As, Br and the compounds, PCB, asbestos
+compliance with the law and restriction.
+2.No use of materials breaking Ozone layer
+The following ODS materials are not used in our fabrication process.
+- ODS material : Freon, Haron, 1-1-1 TCE, CCl4, HCFC
+If you want more detailed Information,Please Visit Samsung Electro-mechanics Website
+[http://www.semlcr.com]
+Please, see the last page of this catalog for our environ mental certification list.
+===== page 3 =====
+CONTENTS
+Part Numbering System
+4
+Part Numbering
+System
+Standard & High Capacitors
+6 Standard &
+High Capacitors
+Super Small Size Capacitors 30 Super Small Size
+Capacitors
+High-Q Capacitors 35 High-Q
+Capacitors
+Medium-High Voltage Capacitors
+36 Medium-High
+Voltage Capacitors
+Array Type Capacitors
+47 Array Type
+Capacitors
+Low ESL Capacitors
+50 Low ESL
+Capacitors
+Reliability Test Condition
+Premium Capacitors for Automotive Applications
+Packaging Specification
+Application Manual for Surface Mounting
+53 Reliability Test
+Condition
+60 Premium Capacitors
+for Automotive
+Applications
+72 Packaging
+Specification
+76 Application Manual
+for Surface Mounting
+===== page 4 =====
+Part Numbering System
+CL 10 A 106 M P 8 N N N C
+1 2 3 4 5 6 7 8 9 10 11
+1. SERIES CODE
+CL = Multi layer Ceramic Capacitors
+2. SIZE CODE
+inch(㎜)
+02 = 01005(0402) 21 = 0805(2012) 43 = 1812(4532)
+03 = 0201(0603) 31 = 1206(3216) 55 = 2220(5750)
+05 = 0402(1005) 32 = 1210(3225)
+10 = 0603(1608) 42 = 1808(4520)
+★
+3. DIELECTRIC CODE
+ClassⅠ ClassⅡ
+C = C0G A = X5R F = Y5V
+B = X7R X = X6S
+Y = X7S Z = X7T
+★★
+4. CAPACITANCE CODE
+Capacitance expressed in ㎊
+. 2 significant digits plus number of zeros.
+example) 106 = 10 106=10000000
+㎊
+For Values 10 , Letter R denotes decimal point
+㎊
+example) 1R5 =1.5
+㎊
+5. TOLERANCE CODE
+B = 0.1 F = 1 , 1% K = 10%
+C = 0.25 G= 2% M = 20%
+㎊ ㎊
+D = 0.5 J = 5% Z = 80/ 20%
+㎊
+㎊
+Values 10 , F =
+*For Values ≤ 10 , F = 1
+㎊ ㎊
+㎊ 1%
+6. RATED VOL TAGE CODE
+Q = 6.3V A = 25V C = 100V F = 350V I = 1000V
+P = 10V L = 35V D = 200V G = 500V J = 2000V
+★★★
+7. THICKNESS CODE
+2 = 0.20
+㎜
+A = 0.65 F = 1.25 L = 3.20 S = 1.35
+3 = 0.30
+㎜
+C = 0.85 H = 1.60 M = 1.15 U = 1.80
+㎜ ㎜ ㎜
+5 = 0.50
+㎜
+D = 1.00 I = 2.00 P = 1.15 V = 2.50
+8 = 0.80
+㎜
+E = 1.10 J = 2.50 Q = 1.25 Y = 1.25
+9 = 0.90
+㎜
+A = Normal Product Pd / Ag / Ni barrier / Sn 100%
+N = Normal Product Ni / Cu / Ni barrier / Sn 100%
+G = Normal Product Cu / Cu / Ni barrier / Sn 100%
+L = Low profile Ni / Cu / Ni barrier / Sn 100%
+S = Nomal Product Ni / Cu / Soft termination / Ni barrier / Sn100%
+9. PRODUCT CODE
+N = Normal
+*Size tolerance
+A = Array(4-element)
+Size
+01005(0402)
+Code
+B = Array(4-element)
+S
+0.03
+L = LICC
+Q
+0.05
+J = SLIC
+R
+0.07
+U
+0.09
+Z
+9
+10. CONTROL CODE
+N= Reserved for future use
+11. PACKAGING CODE
+B = Bulk P = Bulk Case C= Cardboard Tape, 7”Reel H = Cardboard Tape, 7”Reel (15,000ea) 8 = Cardboard Tape, 7”Reel ㎜ ㎜ ㎜ ㎜R = 4V O = 16V B = 50V E = 250V H = 630V K = 3000V
+㎜ ㎜ ㎜ ㎜
+㎜ ㎜ ㎜ ㎜
+8. INNER ELECTRODE/TERMINATION/PLATING CODE
+0201(0603)
+0402(1005)
+0603(1608)
+0805(2012)
+0.05
+0.07
+0.07
+0.30
+0.07
+0.10
+0.15
+0.15
+1206(3216)
+0.09
+0.15
+0.20
+0.20
+0.20
+0.25
+0.30
+0.40
+0.30
+0.30
+O = Cardboard Tape, 10”Reel E = Embossed Type, 7”Reel
+D = Cardboard Tape, 13”Reel (10,000ea) G = Embossed Type, 7”Reel (3,000ea)
+L = Cardboard Tape, 13”Reel (15,000ea) F = Embossed Type, 13”Reel
+S = Embossed Type, 10”Reel
+Z = Cardboard Type, 7”Reel (Chip aligned for horizontal SMT)
+Y = Cardboard Type, 7”Reel (Chip aligned for vertical SMT)
+===== page 5 =====
+Class I (Temperature Compensation)
+Symbol EIA Code Operation Temperature Range(℃) Temperature Coefficient Range(ppm/℃)
+C
+C0G
+55 125 0 30
+★
+Class ll (High Dielectric Constant)
+Symbol EIA Code Operation Temperature Range(℃) Capacitance Change(△℃%)
+A
+X5R
+B
+X7R
+X
+X6S
+Y
+Z
+F
+Y5V
+X7S
+X7T
+C0G
+55 85
+55 125
+55 105
+30 85
+55 125
+55 125
+15
+15
+22
+82 22
+22
+33 22
+TC
+Capacitance Step
+Y5V
+1.0
+2.2 4.7
+X5R
+X7R
+X6S
+1.0 1.5
+2.2 3.3 4.7 6.8
+X7S
+X7T
+1.0 1.2 1.5 1.8 2.2 2.7 3.3 3.9 4.7 5.6 6.8 8.2
+★★
+Series
+E-3
+E-6
+E-12
+★★★
+Size 01005(0402)
+Code 2
+Spec(mm) Size Code
+Thickness(mm)
+Spec(mm)
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+0201(0603)
+3
+3
+0402(1005)
+5
+5
+0603(1608)
+8
+0.10
+A
+0.10
+C
+0.10
+C
+0.10*
+0805(2012)
+M
+0.10
+F
+Q
+Y
+C
+C
+E
+E
+1206(3216)
+P
+M
+F
+H
+Thickness(mm) 0.20
+0.30
+0.30
+0.50
+0.50
+0.80
+0.65
+0.85
+0.85
+1.15
+1.25
+0.85
+0.85
+1.60
+0.02
+0.03
+0.03*
+0.05
+0.0/ 0.1*
+1.25
+1.25
+C
+0.85
+9
+0.90
+F
+1.25
+S
+1.35
+1210(3225)
+H
+1.60
+U
+1.80
+0.10
+1808(4520)
+0.15
+0.20
+0.15
+0.10*
+1812(4532)
+1.10
+0.15
+1.10
+0.10*
+1.15
+0.10*
+1.15
+0.15
+2220(5750)
+1.25
+0.15
+0.20
+I
+2.00
+J
+2.50
+V
+2.50
+F
+1.25
+H
+1.60
+F
+H
+J
+H
+J
+L
+I
+2.00
+1.25
+1.60
+I
+2.00
+2.50
+L
+3.20
+1.60
+I
+0.10*
+0.10*
+0.20
+0.15
+0.20
+0.20*
+0.20
+0.20
+0.30
+0.20
+0.20
+0.20
+0.20
+0.20
+0.20
+0.20
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+0.30
+0.20
+2.00
+0.20
+2.50
+0.20
+3.00
+0.30
+■ *Mark is only applicable to “L”code, 12 code in part number. th
+■ Please discuss with sales person with regard to Pd products.
+4
+5
+===== page 6 =====
+Standard & High Capacitors
+Feature
+Application
+Tape & reel for surface mount assembly
+HHP, DSC, DVC, LCD, TV, Memory Module, PDA, Game Machine Desktop PC, Note PC, HHP, DC-DC Converter, DSC
+Tuner (Product code C is suitable.)
+Structure and Dimensions
+L
+T
+W
+BW
+Size Code EIA Code
+05
+0402
+10
+0603
+21
+0805
+31
+1206
+32
+42
+43
+55
+1.00 0.05
+1.60 0.10
+2.00 0.10
+2.00 0.10
+2.00 0.10
+2.00 0.15
+2.00 0.20
+3.20 0.20
+3.20 0.15
+3.20 0.20
+3.20 0.20
+3.20 0.15
+3.20 0.20
+2220
+3.20 0.30
+3.20 0.30
+3.20 0.30
+1210
+3.20 0.30
+3.20 0.30
+3.20 0.30
+3.20 0.40
+4.50 0.40
+1808
+4.50 0.40
+4.50 0.40
+4.50 0.40
+1812
+4.50 0.40
+4.50 0.40
+5.70 0.40
+Wide selection of size : from 0402 to 2220
+Highly reliable tolerance and high speed automatic chip placement on PCBs
+Wide capacitance range
+Wide temperature compensation and voltage range
+: from C0G to Y5V and from 6.3V to 50V
+Highly reliable performance
+Highly resistant termination metal
+L W T Thickness Code BW
+0.50 0.05
+0.50 0.05
+0.80 0.10
+1.60 0.10
+0.80 0.10
+0.80 0.10
+1.25 0.10
+0.85 0.10
+1.25 0.10
+1.15 0.10
+1.25 0.10
+1.25 0.10
+1.25 0.15
+1.25 0.15
+1.25 0.20
+1.25 0.20
+1.60 0.20
+0.60 0.10(*)
+1.60 0.15
+0.85 0.15
+1.60 0.20
+1.60 0.20
+1.60 0.15
+1.25 0.15
+1.60 0.20
+2.50 0.20
+2.50 0.20
+2.50 0.20
+2.50 0.20
+2.50 0.20
+2.50 0.20
+2.50 0.30
+2.00 0.20
+2.00 0.20
+2.00 0.20
+3.20 0.30
+3.20 0.30
+3.20 0.30
+5.70 0.40
+5.00 0.40
+5.00 0.40
+Dimension(mm)
+5
+0.25 0.10
+0.50 0.0/ 0.1(*)
+5
+0.30 0.20
+8
+C
+M
+F
+0.5 0.2/ 0.3
+Q
+Y
+6
+C
+0.85 0.10(*)
+C
+0.50 0.30
+1.15 0.10(*)
+P
+F
+1.60 0.20
+H
+0.85 0.10(*)
+C
+0.90 0.10(*)
+9
+1.60 0.20
+H
+1.80 0.20(*)
+U
+0.60 0.30
+2.00 0.20
+I
+2.50 0.20
+J
+2.50 0.30
+V
+1.25 0.20
+F
+1.40 0.20
+G
+0.80 0.30
+2.00 0.20
+I
+1.25 0.20
+F
+2.50 0.20
+J
+0.80 0.30
+3.20 0.30
+L
+2.50 0.20
+J
+1.00 0.30
+3.20 0.30
+L
+■ * Mark is only applicable to “L”code, 12 code in part number. th
+===== page 7 =====
+Standard & High Capacitance (C0G)
+Capacitance
+Size(mm)
+Vr(V)
+㎊
+㎋
+0.5 1 10 22 47 100 220 330 470 560 1 2.2 3.3 4.7 6.8 10 22 27 33 47 68 100 120 150
+0402(1005)
+25
+50
+25
+0603(1608)
+50
+25
+0805(2012)
+50
+1206(3216)
+1210(3225)
+16
+25
+50
+50
+25
+1812(4532)
+2220(5750)
+50
+50
+43nF 130nF
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+6
+7
+===== page 8 =====
+Standard & High Capacitance (X5R)
+Size(mm)
+Vr(V)
+Capacitance (㎌)
+0.1 0.22 0.47 1 2.2 4.7 10 22 47 100 220
+4
+15
+6.3
+0402(1005)
+10
+16
+25
+4
+6.3
+10
+0603(1608)
+16
+25
+50
+4
+6.3
+10
+0805(2012)
+16
+25
+50
+6.3
+150
+10
+1206(3216)
+16
+25
+50
+6.3
+10
+1210(3225)
+16
+25
+===== page 9 =====
+Standard & High Capacitance-Low Profile (X5R)
+Size(mm) Tmax
+(mm) Vr(V)
+Capacitance (㎌)
+1 2.2 4.7 10 22 47
+0402(1005)
+0.33
+6.3
+10
+16
+X6S
+(Tmax=0.35)
+0603(1608)
+0.5
+6.3
+10
+16
+25
+0.7
+10
+16
+25
+0.85
+25
+0805(2012)
+4
+(Tmax=1.0)
+6.3
+(Tmax=1.0)
+0.95
+0.7
+10
+16
+25
+10
+X6S
+1206(3216)
+0.95
+1210(3225)
+0.95
+2.0
+6.3
+10
+16
+25
+50
+100
+16
+25
+35
+50
+X6S
+(Tmax=1.0)
+(Tmax=1.0)
+(Tmax=1.0)
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+8
+9
+===== page 10 =====
+Standard & High Capacitance (X6S)
+Size(mm) Vr(V)
+Capacitance (㎌)
+0.1 0.22 0.47 1 2.2 4.7 10 22 47 100
+4
+0402(1005)
+6.3
+10
+4
+6.3
+0603(1608)
+10
+16
+25
+4
+6.3
+0805(2012)
+10
+16
+25
+6.3
+10
+1206(3216)
+16
+25
+6.3
+10
+1210(3225)
+16
+25
+===== page 11 =====
+Standard & High Capacitance (X7R)
+Size(mm) Vr(V)
+Capacitance (㎌)
+0.1 0.22 0.47 1 2.2 4.7 10 22 47 100
+0402(1005)
+6.3
+10
+16
+X7S
+0603(1608)
+6.3
+10
+16
+25
+50
+0805(2012)
+6.3
+10
+16
+25
+35
+X7S
+50
+1206(3216)
+6.3
+10
+16
+25
+35
+50
+1210(3225)
+6.3
+10
+16
+25
+50
+X7T
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+10
+11
+===== page 12 =====
+High Capacitance Table (Y5V) Standard & High capacitance (Y5V)
+Size(mm) Vr(V)
+Capacitance (㎌)
+0.1 0.22 0.47 1 2.2 4.7 10 22 47
+0402(1005)
+6.3
+10
+16
+25
+0603(1608)
+6.3
+10
+16
+25
+50
+0805(2012)
+6.3
+10
+16
+25
+50
+1206(3216)
+10
+16
+25
+50
+(Tmax=1.35)
+6.3
+(Tmax=2.7)
+10
+(Tmax=2.0)
+16
+(Tmax=1.2)
+1210(3225)
+25
+(Tmax=1.8)
+(Tmax=1.5)
+(Tmax=1.4)
+35
+(Tmax=1.6)
+50
+(Tmax=1.45)
+Standard & High capacitance - Low Profile (Y5V)
+Capacitance (㎌)
+Size(mm) Vr(V)
+1 2.2 4.7 10 22 47
+6.3
+(Tmax=0.95)
+0805(2012)
+10
+(Tmax=0.95)
+===== page 13 =====
+Rated
+Size L x W
+Capacitance
+Voltage
+(mm)
+(Vdc)
+1
+CL05C0R5CB5NNN
+0.5㎊
+50
+2
+CL05CR75CB5NNN
+0.75
+㎊
+50
+3
+CL05C010CB5NNN
+1.0
+㎊
+50
+4
+CL05C1R2CB5NNN
+1.2
+㎊
+50
+5
+CL05C1R5CB5NNN
+1.5
+㎊
+50
+6
+CL05C1R8CB5NNN
+1.8
+㎊
+50
+7
+CL05C020CB5NNN
+2.0
+㎊
+50
+8
+CL05C2R2CB5NNN
+2.2
+㎊
+50
+9
+CL05C2R4CB5NNN
+2.4
+㎊
+50
+10
+CL05C2R5CB5NNN
+2.5
+㎊
+50
+11
+CL05C2R7CB5NNN
+2.7
+㎊
+50
+12
+CL05C030CB5NNN
+3.0
+㎊
+50
+13
+CL05C3R3CB5NNN
+3.3
+㎊
+50
+14
+CL05C3R5CB5NNN
+3.5
+㎊
+50
+15
+CL05C3R6CB5NNN
+3.6
+㎊
+50
+16
+CL05C3R9CB5NNN
+3.9
+㎊
+50
+17
+CL05C040CB5NNN
+4.0
+㎊
+50
+18
+CL05C4R3CB5NNN
+4.3
+㎊
+50
+19
+CL05C4R7CB5NNN
+4.7
+㎊
+50
+20
+CL05C050DB5NNN
+5.0
+㎊
+50
+21
+CL05C5R6DB5NNN
+5.6
+㎊
+50
+22
+CL05C060DB5NNN
+6.0
+㎊
+50
+23
+CL05C6R2DB5NNN
+6.2
+㎊
+50
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+Product Lineup (Standard & High Capacitors-C0G)
+Capacitance
+Part Number Thickness
+Tolerance
+Max.(mm)
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.5
+0.5
+0.5
+0.5
+CL05C6R8DB5NNN
+6.8
+㎊
+50
+0.5
+CL05C070DB5NNN
+7.0
+㎊
+50
+0.5
+1.00 0.50
+CL05C080DB5NNN
+8.0
+㎊
+50
+0.5
+CL05C8R2DB5NNN
+8.2
+㎊
+50
+0.5
+CL05C090DB5NNN
+9.0
+㎊
+50
+0.5
+CL05C9R1DB5NNN
+9.1
+㎊
+50
+0.5
+CL05C100 JB5NNN
+10
+㎊
+50
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+5%
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+CL05C110 JB5NNN
+11
+㎊
+50
+5%
+0.55
+CL05C120 J B5NNN
+12
+㎊
+50
+5%
+0.55
+CL05C130 J B5NNN
+13
+㎊
+50
+5%
+0.55
+CL05C150 J B5NNN
+15
+㎊
+50
+5%
+0.55
+CL05C160 J B5NNN
+16
+㎊
+50
+5%
+0.55
+CL05C180 J B5NNN
+18
+㎊
+50
+5%
+0.55
+CL05C200 J B5NNN
+20
+㎊
+50
+5%
+0.55
+CL05C220 J A5NNN
+22
+㎊
+25
+5%
+0.55
+CL05C220 J B 5NNN
+22
+㎊
+50
+5%
+0.55
+CL05C240 J B 5NNN
+24
+㎊
+50
+5%
+0.55
+CL05C270 J B 5NNN
+27
+㎊
+50
+5%
+0.55
+CL05C270 J A5NNN
+27
+㎊
+25
+5%
+0.55
+CL05C300 J B 5NNN
+30
+㎊
+50
+5%
+0.55
+CL05C330 J B 5NNN
+33
+㎊
+50
+5%
+0.55
+CL05C360 J B 5NNN
+36
+㎊
+50
+5%
+0.55
+CL05C390 J B 5NNN
+39
+㎊
+50
+5%
+0.55
+CL05C430 J B 5NNN
+43
+㎊
+50
+5%
+0.55
+CL05C470 J B 5NNN
+47
+㎊
+50
+5%
+0.55
+CL05C510 J B 5NNN
+51
+㎊
+50
+5%
+0.55
+CL05C560 J B 5NNN
+56
+㎊
+50
+5%
+0.55
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+12
+13
+===== page 14 =====
+Product Lineup (Standard & High Capacitors-C0G)
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL05C620 J B5NNN
+CL05C680 J B5NNN
+CL05C750 J B5NNN
+CL05C820 J B5NNN
+CL05C910 J B5NNN
+CL05C101 J B5NNN
+CL05C121 J B5NNN
+CL05C151 J B5NNN
+CL05C181 J B5NNN
+CL05C201 J B5NNN
+CL05C221 J B5NNN
+CL05C271 J B5NNN
+CL05C331 J B5NNN
+CL05C391 J B5NNN
+CL05C471 J B5NNN
+CL05C471JO5NNN
+CL05C681 J B5NNN
+CL05C821 J B5NNN
+CL05C102 J B5NNN
+CL05C102 J A5NNN
+CL05C102 J O5NNN
+1.00 0.50
+62㎊
+68㎊
+75㎊
+82㎊
+91㎊
+100㎊
+120㎊
+150㎊
+180㎊
+200㎊
+220㎊
+270㎊
+330㎊
+390㎊
+470㎊
+470㎊
+680㎊
+820㎊
+1㎋
+1㎋
+1㎋
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+16
+50
+50
+50
+25
+16
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+CL10C0R3CB8NNN
+CL10C0R5CB8NNN
+CL10CR75CB8NNN
+CL10C010CB8NNN
+CL10C1R2CB8NNN
+CL10C1R5CB8NNN
+CL10C1R8CB8NNN
+CL10C020CB8NNN
+CL10C2R2CB8NNN
+CL10C2R4CB8NNN
+CL10C2R5CB8NNN
+CL10C2R7CB8NNN
+CL10C030CB8NNN
+CL10C3R3CB8NNN
+CL10C3R5CB8NNN
+CL10C3R6CB8NNN
+CL10C3R9CB8NNN
+CL10C040CB8NNN
+CL10C4R3CB8NNN
+CL10C4R7CB8NNN
+CL10C050DB8NNN
+CL10C5R6DB8NNN
+CL10C060DB8NNN
+CL10C6R2DB8NNN
+CL10C6R8DB8NNN
+CL10C070DB8NNN
+CL10C7R5DB8NNN
+CL10C080DB8NNN
+CL10C8R2DB8NNN
+1.60 0.80
+0.3㎊
+50
+0.5㎊
+50
+0.75㎊
+50
+1.0㎊
+50
+4.0㎊
+4.3㎊
+4.7㎊
+8.2㎊
+0.25㎊
+0.25㎊
+0.25㎊
+0.25㎊
+1.2㎊
+50
+0.25㎊
+1.5㎊
+50
+0.25㎊
+1.8㎊
+50
+0.25㎊
+2.0㎊
+50
+0.25㎊
+2.2㎊
+50
+0.25㎊
+2.4㎊
+50
+0.25㎊
+2.5㎊
+50
+0.25㎊
+2.7㎊
+50
+0.25㎊
+3.0㎊
+50
+0.25㎊
+3.3㎊
+50
+0.25㎊
+3.5㎊
+50
+0.25㎊
+3.6㎊
+50
+0.25㎊
+3.9㎊
+50
+0.25㎊
+50
+0.25㎊
+50
+0.25㎊
+50
+0.25㎊
+5.0㎊
+50
+0.5㎊
+5.6㎊
+50
+0.5㎊
+6.0㎊
+50
+0.5㎊
+6.2㎊
+50
+0.5㎊
+6.8㎊
+50
+0.5㎊
+7.0㎊
+50
+0.5㎊
+7.5㎊
+50
+0.5㎊
+8.0㎊
+50
+0.5㎊
+50
+0.5㎊
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 15 =====
+Product Lineup (Standard & High Capacitors-C0G)
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL10C090DB8NNN
+CL10C9R1DB8NNN
+CL10C100JB8NNN
+CL10C110JB8NNN
+CL10C120JB8NNN
+CL10C130JB8NNN
+CL10C140JB8NNN
+CL10C150JB8NNN
+CL10C160JB8NNN
+CL10C180JB8NNN
+CL10C200JB8NNN
+CL10C220JB8NNN
+CL10C240JB8NNN
+CL10C250JB8NNN
+CL10C270JB8NNN
+CL10C300JB8NNN
+CL10C330JB8NNN
+CL10C360JB8NNN
+CL10C390JB8NNN
+CL10C430JB8NNN
+CL10C470JB8NNN
+CL10C510JB8NNN
+CL10C560JB8NNN
+CL10C620JB8NNN
+CL10C680JB8NNN
+CL10C750JB8NNN
+CL10C820JB8NNN
+CL10C910JB8NNN
+CL10C101JB8NNN
+CL10C111JB8NNN
+CL10C121JB8NNN
+CL10C131JB8NNN
+CL10C151JB8NNN
+CL10C161JB8NNN
+CL10C181JB8NNN
+CL10C201JB8NNN
+CL10C221JB8NNN
+CL10C241JB8NNN
+CL10C271JB8NNN
+CL10C301JB8NNN
+CL10C331JB8NNN
+CL10C361JB8NNN
+CL10C391JB8NNN
+CL10C431JB8NNN
+CL10C471JB8NNN
+CL10C511JB8NNN
+CL10C561JB8NNN
+CL10C621JB8NNN
+CL10C681JB8NNN
+CL10C751JB8NNN
+1.60 0.80
+9.0
+9.1
+10
+11
+12
+13
+14
+15
+16
+18
+20
+22
+24
+25
+27
+30
+33
+36
+39
+43
+47
+51
+56
+62
+68
+75
+82
+91
+100
+110
+120
+130
+150
+160
+180
+200
+220
+240
+270
+300
+330
+360
+390
+430
+470
+510
+560
+620
+680
+750
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+㎊
+㎊
+㎊
+0.5㎊
+0.5㎊
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+50
+5%
+50
+5%
+50
+5%
+㎊
+50
+5%
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+㎊
+50
+50
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+14
+15
+===== page 16 =====
+Product Lineup (Standard & High Capacitors-C0G)
+80
+81
+82
+83
+84
+85
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL10C821 J B 8NNN
+CL10C102 J B 8NNN
+CL10C182 J B 8NNN
+CL10C222 J B 8NNN
+CL10C562 J B 8NNN
+CL10C103J A 8NNN
+1.60 0.80
+820
+㎊
+1
+㎋
+1.8
+㎋
+2.2
+㎋
+5.6
+10
+㎋
+㎋
+50
+50
+50
+50
+50
+25
+5%
+5%
+5%
+5%
+5%
+0.90
+0.90
+0.90
+0.90
+0.90
+5%
+1
+CL21CR47CBANNN
+0.47
+㎊
+50
+2
+CL21C0R5CBANNN
+0.5
+㎊
+50
+3
+CL21C010CBANNN
+1.0
+㎊
+50
+4
+CL21C1R2CBANNN
+1.2
+㎊
+50
+5
+CL21C1R5CBANNN
+1.5
+㎊
+50
+6
+CL21C1R8CBANNN
+1.8
+㎊
+50
+7
+CL21C020CBANNN
+2.0
+㎊
+50
+8
+CL21C2R2CBANNN
+2.2
+㎊
+50
+9
+CL21C2R4CBANNN
+2.4
+㎊
+50
+10
+CL21C2R5CBANNN
+2.5
+㎊
+50
+11
+CL21C2R7CBANNN
+2.7
+㎊
+50
+12
+CL21C030CBANNN
+3.0
+㎊
+50
+13
+CL21C3R2CBANNN
+3.2
+㎊
+50
+14
+CL21C3R3CBANNN
+3.3
+㎊
+50
+15
+CL21C3R6CBANNN
+3.6
+㎊
+50
+16
+CL21C3R9CBANNN
+3.9
+㎊
+50
+17
+CL21C040CBANNN
+4.0
+㎊
+50
+18
+CL21C4R7CBANNN
+4.7
+㎊
+50
+19
+CL21C5R6DBANNN
+5.6
+㎊
+50
+20
+CL21C060DBANNN
+6.0
+㎊
+50
+45
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.25
+㎊
+0.5
+㎊
+0.5
+㎊
+21
+CL21C6R8DBANNN
+6.8
+㎊
+50
+0.5
+㎊
+22
+CL21C070DBANNN
+2.00 1.25
+7.0
+㎊
+50
+0.5
+㎊
+23
+CL21C7R5DBANNN
+7.5
+㎊
+50
+0.5
+㎊
+24
+CL21C080DBANNN
+8.0
+㎊
+50
+0.5
+㎊
+25
+CL21C8R2DBANNN
+8.2
+㎊
+50
+0.5
+㎊
+26
+CL21C090DBANNN
+9.0
+㎊
+50
+0.5
+㎊
+27
+CL21C100JBANNN
+10
+㎊
+50
+5%
+28
+CL21C120JBANNN
+12
+㎊
+50
+5%
+29
+CL21C130JBANNN
+13
+㎊
+50
+5%
+30
+CL21C140JBANNN
+14
+㎊
+50
+5%
+31
+CL21C150JBANNN
+15
+㎊
+50
+5%
+32
+CL21C160JBANNN
+16
+㎊
+50
+5%
+33
+CL21C180JBANNN
+18
+㎊
+50
+5%
+34
+CL21C200JBANNN
+20
+㎊
+50
+5%
+35
+CL21C220JBANNN
+22
+㎊
+50
+5%
+36
+CL21C240JBANNN
+24
+㎊
+50
+5%
+37
+CL21C250JBANNN
+25
+㎊
+50
+5%
+38
+CL21C270JBANNN
+27
+㎊
+50
+5%
+39
+CL21C300JBANNN
+30
+㎊
+50
+5%
+40
+CL21C330JBANNN
+33
+㎊
+50
+5%
+41
+CL21C360JBANNN
+36
+㎊
+50
+5%
+42
+CL21C390JBANNN
+39
+㎊
+50
+5%
+43
+CL21C430JBANNN
+43
+㎊
+50
+5%
+44
+CL21C470JBANNN
+47
+㎊
+50
+5%
+CL21C510JBANNN
+51
+㎊
+50
+5%
+0.90
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 17 =====
+Product Lineup (Standard & High Capacitors-C0G)
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+CL21C560JBANNN
+CL21C620JBANNN
+CL21C680JBANNN
+CL21C750JBANNN
+CL21C820JBANNN
+CL21C910JBANNN
+CL21C101JBANNN
+CL21C111JBANNN
+CL21C121JBANNN
+CL21C131JBANNN
+CL21C151JBANNN
+CL21C161JBANNN
+CL21C181JBANNN
+CL21C201JBANNN
+CL21C221JBANNN
+CL21C241JBANNN
+CL21C271JBANNN
+CL21C301JBANNN
+CL21C331JBANNN
+CL21C361JBANNN
+CL21C391JBANNN
+CL21C431JBANNN
+CL21C471JBANNN
+CL21C511JBANNN
+CL21C561JBANNN
+CL21C621JBCNNN
+CL21C681JBCNNN
+CL21C751JBCNNN
+CL21C821JBCNNN
+CL21C102JBCNNN
+CL21C122JBFNNN
+CL21C152JBFNNN
+CL21C182JBFNNN
+CL21C222JBFNNN
+CL21C332JAFNNN
+CL21C332JBFNNN
+CL21C392JAANNN
+CL21C392JBFNNN
+CL21C472JBFNNN
+CL21C562JBFNNN
+CL21C822JAFNNN
+CL21C103JBFNNN
+CL21C333JAFNNN
+2.00 1.25
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.95
+0.95
+0.95
+0.95
+0.95
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+0.75
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1
+2
+3
+4
+5
+6
+7
+CL31C0R5CBCNNN
+CL31C010CBCNNN
+CL31C1R5CBCNNN
+CL31C1R8CBCNNN
+CL31C020CBCNNN
+CL31C2R2CBCNNN
+CL31C2R7CBCNNN
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+56
+㎊
+50
+62
+㎊
+50
+68
+㎊
+50
+75
+㎊
+50
+82
+㎊
+50
+91
+㎊
+50
+100
+㎊
+50
+110
+㎊
+50
+120
+㎊
+50
+130
+㎊
+50
+150
+㎊
+50
+160
+㎊
+50
+180
+㎊
+50
+200
+㎊
+50
+220
+㎊
+50
+240
+㎊
+50
+270
+㎊
+50
+300
+㎊
+50
+330
+㎊
+50
+360
+㎊
+50
+390
+㎊
+50
+430
+㎊
+50
+470
+㎊
+50
+510
+㎊
+50
+560
+㎊
+50
+620
+680
+750
+820
+1
+㎋
+1.2
+1.5
+1.8
+2.2
+3.3
+3.3
+3.9
+3.9
+4.7
+5.6
+8.2
+10
+㎋
+33
+㎋
+0.5
+1.0
+1.5
+1.8
+2.0
+2.2
+2.7
+㎊
+㎊
+㎊
+㎊
+㎊
+㎋
+㎋
+㎋
+㎋
+㎋
+㎋
+㎋
+㎋
+㎋
+㎋
+㎋
+50
+50
+50
+50
+50
+50
+50
+50
+50
+25
+50
+25
+50
+50
+50
+25
+50
+25
+3.20 1.60
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+50
+50
+50
+50
+50
+50
+50
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+16
+17
+===== page 18 =====
+Product Lineup (Standard & High Capacitors-C0G)
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+1
+2
+3
+4
+5
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL31C030CBCNNN
+CL31C3R3CBCNNN
+CL31C040CBCNNN
+CL31C4R7CBCNNN
+CL31C100JBCNNN
+CL31C120JBCNNN
+CL31C150JBCNNN
+CL31C180JBCNNN
+CL31C200JBCNNN
+CL31C220JBCNNN
+CL31C270JBCNNN
+CL31C300JBCNNN
+CL31C330JBCNNN
+CL31C390JBCNNN
+CL31C470JBCNNN
+CL31C510JBCNNN
+CL31C560JBCNNN
+CL31C680JBCNNN
+CL31C750JBCNNN
+CL31C820JBCNNN
+CL31C101JBCNNN
+CL31C121JBCNNN
+CL31C151JBCNNN
+CL31C181JBCNNN
+CL31C221JBCNNN
+CL31C271JBCNNN
+CL31C331JBCNNN
+CL31C391JBCNNN
+CL31C471JBCNNN
+CL31C561JBCNNN
+CL31C681JBCNNN
+CL31C821JBCNNN
+CL31C102JBCNNN
+CL31C122JBCNNN
+CL31C152JBCNNN
+CL31C182JBCNNN
+CL31C222JBCNNN
+CL31C272JBFNNN
+CL31C332JBFNNN
+CL31C472JBFNNN
+CL31C682JBHNNN
+CL31C103JAFNNN
+CL31C223JBHNNN
+CL31C333JBHNNN
+CL31C473JBHNNN
+CL31C683JAHNNN
+CL31C104JAHNNN
+3.20 1.60
+3.0
+3.3
+4.0
+4.7
+10
+12
+15
+18
+20
+22
+27
+30
+33
+39
+47
+51
+56
+68
+75
+82
+100
+120
+150
+180
+220
+270
+330
+390
+470
+560
+680
+820
+1
+1.2
+1.5
+1.8
+2.2
+2.7
+3.3
+4.7
+6.8
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎋
+㎋
+㎋
+㎋
+㎋
+㎋
+㎋
+㎋
+㎋
+10
+㎋
+22
+㎋
+33
+㎋
+47
+㎋
+68
+㎋
+100
+㎋
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+25
+50
+50
+50
+25
+25
+5%
+0.25
+0.25
+0.25
+0.25
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+㎊
+㎊
+㎊
+㎊
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.40
+1.40
+1.40
+1.80
+1.40
+1.80
+1.80
+1.80
+1.80
+1.80
+CL32C472JBFNNN
+CL32C103JBFNNN
+CL32C223JBHNNN
+CL32C333JBHNNN
+CL32C473JBHNNN
+3.20 2.50
+4.7
+㎋
+10
+22
+33
+47
+㎋
+㎋
+㎋
+㎋
+50
+50
+50
+50
+50
+5%
+5%
+5%
+5%
+1.45
+1.45
+1.80
+1.80
+1.80
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 19 =====
+Product Lineup (Standard & High Capacitors-X5R)
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL05A223KO5NNN
+22
+CL05A104KA5NNN
+0.1
+CL05A104KO5NNN
+0.1
+CL05A104KP5NNN
+0.1
+CL05A224KA5NNN
+0.22
+CL05A224KP5NNN
+0.22
+CL05A334KA5NNN
+0.33
+CL05A334KP5NNN
+0.33
+CL05A474KA5NNN
+0.47
+CL05A474KO5NNN
+0.47
+CL05A474KP5NNN
+0.47
+CL05A474KQ5NNN
+CL05A474KR5NNN
+0.47
+CL05A105KA5NQN
+CL05A105KO5NNN
+CL05A105KO3LQN
+CL05A105KP5NNN
+CL05A105KP3LNN
+CL05A105KQ5NNN
+CL05A105KQ3LNN
+CL05A105KR5NNN
+1.00 0.50
+CL05A105KR3LNN
+CL05A225MA5NUN
+CL05A225KO5NQN
+CL05A225MP5NSN
+CL05A225KP3LRN
+CL05A225MQ5NNN
+CL05A225KQ3LRN
+CL05A225MR5NNN
+CL05A225KR3LRN
+CL05A475MO5NUN
+CL05A475MP5NRN
+CL05A475MQ5NRN
+CL05A475MQ3LUN
+CL05A106MP5NUN
+CL05A106MQ5NUN
+CL05A106MR5NRN
+㎋
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+0.47
+㎌
+1
+㎌
+1
+㎌
+1
+㎌
+1
+㎌
+1
+㎌
+1
+㎌
+1
+㎌
+1
+㎌
+1
+㎌
+2.2
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+16
+10%
+0.55
+25
+10%
+0.55
+16
+10%
+0.55
+10
+10%
+0.55
+25
+10%
+0.55
+10
+10%
+0.55
+25
+10%
+0.55
+10
+10%
+0.55
+25
+10%
+0.55
+16
+10%
+0.55
+10
+10%
+0.55
+6.3
+10%
+0.55
+4
+10%
+0.55
+25
+10%
+0.60
+16
+10%
+0.55
+16
+10%
+0.33
+10
+10%
+0.55
+10
+10%
+0.33
+2.2
+2.2
+2.2
+2.2
+6.3
+6.3
+4
+4
+25
+16
+10
+10
+6.3
+10%
+0.55
+10%
+0.33
+10%
+0.55
+10%
+0.33
+20%
+0.70
+10%
+0.60
+20%
+0.57
+10%
+0.33
+20%
+0.55
+2.2
+2.2
+2.2
+4.7
+4.7
+4.7
+6.3
+4
+4
+16
+10
+6.3
+10%
+0.33
+20%
+0.55
+10%
+0.33
+20%
+0.70
+20%
+0.65
+20%
+0.65
+4.7
+10
+10
+10
+6.3
+10
+6.3
+4
+20%
+0.35
+20%
+0.70
+20%
+0.70
+20%
+0.65
+38
+CL05A156MR5NUN
+39
+CL05A226MR5NZN
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+CL10A474KB8NNN
+CL10A474KA8NNN
+CL10A474KP8NNN
+CL10A474KQ8NNN
+CL10A474KR8NNN
+CL10A105KB8NNN
+CL10A105KA5LNN
+CL10A105KA8NNN
+CL10A105KO8NNN
+CL10A105KO5LNN
+CL10A105KP8NNN
+CL10A105KP5LNN
+CL10A105KQ8NNN
+CL10A105KQ5LNN
+1.60 0.80
+22
+0.47
+0.47
+0.47
+0.47
+0.47
+15 ㎌ 20%
+4 0.70
+㎌
+4
+20%
+0.90
+1
+1
+1
+1
+1
+1
+1
+1
+1
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+㎌
+50
+25
+10
+6.3
+4
+50
+25
+25
+16
+16
+10
+10
+6.3
+6.3
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.50
+0.90
+0.90
+0.50
+0.90
+0.50
+0.90
+0.50
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+18
+19
+===== page 20 =====
+Product Lineup (Standard & High Capacitors-X5R)
+Part Number Size L x W
+(mm)
+Capacitance
+15
+CL10A105KR8NNN
+1
+㎌
+Rated
+Voltage
+(Vdc)
+4
+Capacitance
+Tolerance
+Thickness
+Max.(mm)
+10%
+0.90
+16
+CL10A105KR5LNN
+1
+㎌
+4
+10%
+0.50
+17
+CL10A105KA5LNN
+1
+㎌
+25
+10%
+0.50
+18
+CL10A225KA8NNN
+2.2
+㎌
+25
+10%
+0.90
+19
+CL10A225KA5LNN
+2.2
+㎌
+25
+10%
+0.50
+20
+CL10A225KO8NNN
+2.2
+㎌
+16
+10%
+0.90
+21
+CL10A225KO5LNN
+2.2
+㎌
+16
+10%
+0.50
+22
+CL10A225KP8NNN
+2.2
+㎌
+10
+10%
+0.90
+23
+CL10A225KP5LNN
+2.2
+㎌
+10
+10%
+0.50
+24
+CL10A225KQ8NNN
+2.2
+㎌
+6.3
+10%
+0.90
+25
+CL10A225KQ5LNN
+2.2
+㎌
+6.3
+10%
+0.50
+26
+CL10A225KR8NNN
+2.2
+㎌
+4
+10%
+0.90
+27
+CL10A225KR5LNN
+2.2
+㎌
+4
+10%
+0.50
+28
+CL10A335KQ8NNN
+3.3
+㎌
+6.3
+10%
+0.90
+29
+CL10A335KR8NNN
+3.3
+㎌
+4
+10%
+0.90
+30
+CL10A475KA8NQN
+4.7
+㎌
+25
+10%
+0.95
+31
+CL10A475KO8NNN
+4.7
+㎌
+16
+10%
+0.90
+1.60 0.80
+32
+CL10A475KP8NNN
+4.7
+㎌
+10
+10%
+0.90
+33
+CL10A475KP5LNN
+4.7
+㎌
+10
+10%
+0.50
+34
+CL10A475KQ5LNN
+4.7
+㎌
+6.3
+10%
+0.50
+35
+CL10A475KQ8NNN
+4.7
+㎌
+6.3
+10%
+0.90
+36
+CL10A475KR5LNN
+4.7
+㎌
+4
+10%
+0.50
+37
+CL10A475KR8NNN
+4.7
+㎌
+4
+10%
+0.90
+38
+CL10A106KR8NNN
+10
+㎌
+4
+10%
+0.90
+39
+CL10A106MR5LRN
+10
+㎌
+4
+20%
+0.50
+40
+CL10A106KQ8NNN
+10
+㎌
+6.3
+10%
+0.90
+41
+CL10A106MQ5LRN
+42
+CL10A106MP8NNN
+43
+CL10A106MO8NQN
+44
+CL10A106MA8NRN
+45
+CL10A226MR8NRN
+46
+CL10A226MQ8NRN
+47
+CL10A226MP8NRN
+48
+CL10A226MP8NUN
+49
+CL10A476MR8NZN
+50 CL10A476MQ8CZN
+1
+CL21A105KBQNNN
+2
+CL21A105KAFNNN
+3
+CL21A105KA6LNN
+4
+CL21A105KOFNNN
+5
+CL21A105KO6LNN
+6
+CL21A105KQFNNN
+7
+CL21A105KRFNNN
+8
+CL21A225KBQNNN
+9
+CL21A225KAFNNN
+2.00 1.25
+10
+CL21A225KO6LNN
+11
+CL21A225KOFNNN
+12
+CL21A225KPFNNN
+13
+CL21A225KQFNNN
+14
+CL21A225KRFNNN
+15
+CL21A475KBQNNN
+㎌ 6.3 20% 1.10
+㎌
+6.3
+20%
+0.50
+㎌
+10
+20%
+0.90
+㎌
+16
+20%
+0.95
+㎌
+25
+20%
+1.00
+㎌
+4
+20%
+1.00
+㎌
+6.3
+20%
+1.00
+㎌
+10
+20%
+1.00
+㎌
+10
+20%
+1.05
+㎌
+4
+20%
+1.10
+50
+10%
+1.40
+㎌
+㎌
+㎌
+㎌
+2.2
+2.2
+2.2
+2.2
+2.2
+2.2
+2.2
+4.7
+10
+10
+10
+10
+22
+22
+22
+22
+47
+47
+1
+㎌
+1
+㎌
+25
+10%
+1.35
+1
+㎌
+25
+10%
+0.70
+1
+16
+10%
+1.35
+1
+16
+10%
+0.70
+1
+6.3
+10%
+1.35
+1
+4
+10%
+1.35
+㎌
+50
+10%
+1.40
+㎌
+25
+10%
+1.35
+㎌
+16
+10%
+0.70
+㎌
+16
+10%
+1.35
+㎌
+10
+10%
+1.35
+㎌
+6.3
+10%
+1.35
+㎌
+4
+10%
+1.35
+㎌
+50
+10%
+1.40
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 21 =====
+Product Lineup (Standard & High Capacitors-X5R)
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL21A475KAQNNN
+CL21A475KACLRN
+CL21A475KOFNNN
+CL21A475KOCLNN
+CL21A475K P F NNN
+CL21A475K P C LNN
+CL21A475KQFNNN
+CL21A475KQCLNN
+CL21A475KRFNNN
+CL21A475KRCLNN
+CL21A106KAYNNN
+CL21A106KACLRN
+CL21A106KA7LQN
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+25
+25
+16
+16
+10
+10
+6.3
+6.3
+4
+4
+25
+25
+25
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+1.40
+0.95
+1.35
+0.95
+1.35
+0.95
+1.35
+0.95
+1.35
+0.95
+1.45
+0.95
+0.80
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+CL21A106KOFNNN
+CL21A106KOQNNN
+CL21A106KOCLRN
+CL21A106KOCL3R
+CL21A106KPFNNN
+CL21A106KPCLQN
+CL21A106KQFNNN
+CL21A106KQCLNN
+CL21A106KRFNNN
+CL21A106KRCLNN
+CL21A226MAQNNN
+CL21A226MPQNNN
+CL21A226MPCLRN
+CL21A226MQQNNN
+CL21A226MQCLRN
+CL21A226MRQNNN
+CL21A226MRCLRN
+CL21A336MQELNN
+CL21A336MQ9LNN
+CL21A336MRELNN
+CL21A336MR9LNN
+CL21A476MQYNNN
+CL21A476MRYNNN
+2.00 1.25
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+33
+㎌
+33
+㎌
+33
+㎌
+33
+㎌
+47
+㎌
+47
+㎌
+16
+16
+16
+16
+10
+10
+6.3
+6.3
+4
+4
+25
+10
+10
+6.3
+6.3
+4
+4
+6.3
+6.3
+4
+4
+6.3
+4
+52
+CL21A476MQ9LRN
+1
+CL31A225KC9LNN
+2
+CL31A475KBHNNN
+3
+CL31A475KB9LNN
+4
+CL31A475KAHNNN
+5
+CL31A475KACLNN
+6
+CL31A475KOHNNN
+7
+CL31A475KOCLNN
+3.20 1.60
+8
+CL31A475KPHNNN
+9
+CL31A475KQHNNN
+10
+CL31A475KRHNNN
+11
+CL31A106KBHNNN
+12
+CL31A106KAHNNN
+13
+CL31A106KACLNN
+14
+CL31A106KOHNNN
+4.7
+4.7
+4.7
+4.7
+4.7
+4.7
+4.7
+4.7
+4.7
+10
+10
+10
+10
+㎌
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+1.35
+1.40
+0.95
+0.95
+1.35
+0.95
+1.35
+0.95
+1.35
+0.95
+1.40
+1.40
+0.95
+1.40
+0.95
+1.40
+0.95
+1.20
+1.00
+1.20
+1.00
+1.45
+1.45
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+47
+㎌
+6.3
+20%
+1.00
+2.2
+㎌
+100
+10%
+1.00
+Packaging
+Specification
+㎌
+50
+10%
+1.80
+㎌
+50
+10%
+1.00
+㎌
+25
+10%
+1.80
+㎌
+25
+10%
+0.95
+Application Manual
+for Surface Mounting
+㎌
+16
+10%
+1.80
+㎌
+16
+10%
+0.95
+㎌
+10
+10%
+1.80
+㎌
+6.3
+10%
+1.80
+㎌
+4
+10%
+1.80
+㎌
+50
+10%
+1.80
+㎌
+25
+10%
+1.80
+㎌
+25
+10%
+0.95
+16
+10%
+1.80
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+20
+21
+===== page 22 =====
+Product Lineup (Standard & High Capacitors-X5R)
+Part Number Size L x W
+(mm)
+Capacitance
+15
+CL31A106KOCLNN
+16
+CL31A106KPHNNN
+17
+CL31A106KPCLNN
+18
+CL31A106KQHNNN
+19
+CL31A106KRHNNN
+20
+CL31A156KQHNNN
+Rated
+Voltage
+(Vdc)
+Capacitance
+Tolerance
+10
+㎌
+16
+10
+㎌
+10
+10
+㎌
+10
+10
+10
+15
+㎌
+10%
+10%
+㎌
+6.3
+10%
+㎌
+4
+10%
+6.3
+10%
+10%
+Thickness
+Max.(mm)
+0.95
+1.80
+0.95
+1.80
+1.80
+1.80
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+CL31A156KRHNNN
+CL31A226KAHNNN
+CL31A226KOHNNN
+CL31A226KOCLNN
+CL31A226KPHNNN
+CL31A226KPCLNN
+CL31A226KQHNNN
+CL31A476KPHNNN
+CL31A476MQHNNN
+CL31A476MRHNNN
+CL31A107MQHNNN
+CL31A107MRHNNN
+CL31A107MPHNNN
+3.20 1.60
+15
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+47
+㎌
+47
+㎌
+47
+㎌
+100
+㎌
+100
+㎌
+100
+㎌
+4
+25
+16
+16
+10
+10
+6.3
+10
+6.3
+4
+6.3
+4
+10
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+CL32A106KQCLNN
+CL32A106KRCLNN
+CL32A106KBULNN
+CL32A106KAJNNN
+CL32A106KAULNN
+CL32A106KOJNNN
+CL32A106KPJNNN
+CL32A226KAJNNN
+CL32A226KOJNNN
+CL32A226KOCLNN
+CL32A226KPJNNN
+CL32A226KQJNNN
+CL32A226MQCLNN
+CL32A226KRJNNN
+CL32A226MRCLNN
+CL32A476KOJNNN
+CL32A476KPJNNN
+CL32A476MQJNNN
+CL32A476MRJNNN
+CL32A107MPVNNN
+CL32A107MQVNNN
+CL32A107MRVNNN
+CL32A157MQVNNN
+CL32A227MQVNNN
+3.20 2.50
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+47
+㎌
+47
+㎌
+47
+㎌
+47
+㎌
+100
+㎌
+100
+㎌
+100
+㎌
+150
+㎌
+220
+㎌
+1
+CL43A476MQJNNN
+47
+㎌
+2
+CL43A476MRJNNN
+47
+㎌
+4.50 3.20
+3
+CL43A107KQLNNN
+100
+㎌
+4
+CL43A107KRLNNN
+100
+㎌
+6.3
+4
+50
+25
+25
+16
+10
+25
+16
+16
+10
+6.3
+6.3
+16
+10
+6.3
+10
+6.3
+6.3
+6.3
+6.3
+6.3
+4
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+20%
+20%
+20%
+20%
+20%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+4
+20%
+4
+10%
+20%
+10%
+10%
+4
+20%
+20%
+20%
+4
+20%
+20%
+20%
+20%
+4
+20%
+20%
+10%
+10%
+1.80
+1.80
+1.80
+0.95
+1.80
+0.95
+1.80
+1.80
+1.80
+1.80
+1.80
+1.80
+1.80
+0.95
+0.95
+2.00
+2.70
+2.00
+2.70
+2.70
+2.70
+2.70
+0.95
+2.70
+2.70
+0.95
+2.70
+0.95
+2.70
+2.70
+2.70
+2.70
+2.80
+2.80
+2.80
+2.80
+2.80
+2.70
+2.70
+3.50
+3.50
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 23 =====
+Product Lineup (Standard & High Capacitors-X6S)
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL05X224KP5NNN
+CL05X224KQ5NNN
+CL05X474KP5NNN
+CL05X474KQ5NNN
+CL05X474MR5NNN
+CL05X684JQ5NNN
+CL05X105KA5NQN
+CL05X105KP5NNN
+CL05X105MQ3LNN
+CL05X225MP5NUN
+CL05X475MQ5NUN
+1.00 0.50
+0.22
+㎌
+0.22
+㎌
+0.47
+㎌
+0.47
+㎌
+0.47
+㎌
+0.68
+㎌
+1
+㎌
+1
+㎌
+1
+㎌
+2.2
+㎌
+4.7
+㎌
+10
+6.3
+10
+6.3
+4
+6.3
+25
+10
+6.3
+10
+6.3
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.60
+0.55
+0.33
+0.70
+0.70
+12
+CL05X106MR5NUN
+10
+㎌
+4
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+CL10X474KA8NNN
+CL10X474KO8NNN
+CL10X474KP8NNN
+CL10X474KQ8NNN
+CL10X474KR8NNN
+CL10X105KA8NNN
+CL10X105KO8NNN
+CL10X105KP8NNN
+CL10X105KQ8NNN
+CL10X105KR8NNN
+CL10X225KO8NNN
+CL10X225KP8NNN
+CL10X225KQ8NNN
+CL10X225KR8NNN
+CL10X475KA8NQN
+CL10X475KO8NQN
+CL10X475KP5NNN
+CL10X475KQ8NNN
+CL10X475KR8NNN
+CL10X106MP8NNN
+CL10X106KQ8NNN
+1.60 0.80
+0.47
+㎌
+0.47
+㎌
+0.47
+㎌
+0.47
+㎌
+0.47
+㎌
+1
+㎌
+1
+㎌
+1
+㎌
+1
+㎌
+1
+㎌
+2.2
+㎌
+2.2
+㎌
+2.2
+㎌
+2.2
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+10
+㎌
+10
+㎌
+25
+16
+10
+6.3
+4
+25
+16
+10
+6.3
+4
+16
+10
+6.3
+4
+25
+16
+10
+6.3
+4
+10
+6.3
+22
+CL10X106KR8NNN
+10
+㎌
+4
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+CL21X105KAFNNN
+CL21X105KOFNNN
+CL21X105KPFNNN
+CL21X105KQFNNN
+CL21X105KRFNNN
+CL21X225KAFNNN
+CL21X225KOFNNN
+CL21X225KPFNNN
+CL21X225KQFNNN
+CL21X225KRFNNN
+CL21X475KAQNNN
+CL21X475KOFNNN
+CL21X475K P F NNN
+CL21X475KQFNNN
+2.00 1.25
+1
+㎌
+1
+㎌
+1
+㎌
+1
+㎌
+1
+㎌
+2.2
+㎌
+2.2
+㎌
+2.2
+㎌
+2.2
+㎌
+2.2
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+25
+16
+10
+6.3
+4
+25
+16
+10
+6.3
+4
+25
+16
+10
+6.3
+10%
+10%
+10%
+10%
+10%
+20%
+5%
+10%
+10%
+20%
+20%
+20%
+20%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+20%
+10%
+0.70
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.95
+0.95
+0.90
+0.90
+0.90
+0.90
+0.90
+10%
+0.90
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.40
+1.35
+1.35
+1.35
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+22
+23
+===== page 24 =====
+Product Lineup (Standard & High Capacitors-X6S)
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL21X475KRFNNN
+CL21X106KACLRN
+CL21X106KAYNNN
+CL21X106KOYNNN
+CL21X106KPCLNN
+CL21X106KPYNNN
+CL21X106KQQNNN
+CL21X106KRQNNN
+CL21X106KRCLNN
+CL21X226MQQNNN
+CL21X226MRQNNN
+CL21X476MRYNNN
+2.00 1.25
+4.7
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+22
+㎌
+22
+㎌
+47
+㎌
+4
+25
+25
+16
+10
+10
+6.3
+4
+4
+6.3
+4
+4
+1.35
+0.95
+1.45
+1.45
+0.95
+1.45
+1.40
+1.40
+0.95
+1.40
+1.40
+1.45
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+CL31X475KAHNNN
+CL31X475KACLNN
+CL31X475KOHNNN
+CL31X475KPHNNN
+CL31X475MQHNNN
+CL31X475KRHNNN
+CL31X106KACLNN
+CL31X106KAHNNN
+CL31X106KOHNNN
+CL31X106KPHNNN
+CL31X106KQHNNN
+CL31X106KRHNNN
+CL31X226KOHNNN
+CL31X226KPHNNN
+CL31X226KQHNNN
+CL31X226KRHNNN
+CL31X107MQHNNN
+CL31X107MRHNNN
+3.20 1.60
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+100
+㎌
+100
+㎌
+25
+25
+16
+10
+6.3
+4
+25
+25
+16
+10
+6.3
+4
+16
+10
+6.3
+4
+6.3
+4
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+CL32X106KAUNNN
+CL32X106KOJNNN
+CL32X106KPJNNN
+CL32X106KQJNNN
+CL32X106KRJNNN
+CL32X226KAJNNN
+CL32X226KOJNNN
+CL32X226KPJNNN
+CL32X226KQJNNN
+CL32X226KRJNNN
+CL32X476MPJNNN
+CL32X476KQJNNN
+CL32X476KRJNNN
+CL32X107MQVNNN
+CL32X107MRV
+NNN
+3.20 2.50
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+22
+㎌
+47
+㎌
+47
+㎌
+47
+㎌
+100
+㎌
+100
+㎌
+25
+16
+10
+6.3
+4
+25
+16
+10
+6.3
+4
+10
+6.3
+4
+6.3
+4
+20%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+20%
+20%
+20%
+10%
+10%
+10%
+10%
+20%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+20%
+20%
+1.80
+0.95
+1.80
+1.80
+1.80
+1.80
+0.95
+1.80
+1.80
+1.80
+1.80
+1.80
+1.80
+1.80
+1.80
+1.80
+1.80
+1.80
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+20%
+10%
+10%
+20%
+2.00
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+2.80
+2.80
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 25 =====
+Product Lineup (Standard & High Capacitors-X7R, X7S)
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL05B151KB5NNN
+CL05B181KB5NNN
+CL05B221KB5NNN
+CL05B271KB5NNN
+CL05B331KB5NNN
+CL05B391KB5NNN
+CL05B471KB5NNN
+CL05B561KB5NNN
+CL05B681KB5NNN
+CL05B102KB5NNN
+CL05B122KB5NNN
+CL05B152KB5NNN
+CL05B182KB5NNN
+CL05B222KB5NNN
+CL05B272KB5NNN
+CL05B332KB5NNN
+CL05B472KB5NNN
+CL05B562KB5NNN
+CL05B682KB5NNN
+CL05B822KB5NNN
+CL05B103KB5NNN
+CL05B123KA5NNN
+CL05B153KA5NNN
+CL05B223KA5NNN
+CL05B273KO5NNN
+CL05B333KO5NNN
+CL05B393KO5NNN
+CL05B473KO5NNN
+CL05B563KO5NNN
+CL05B683KO5NNN
+CL05B823KO5NNN
+CL05B104KO5NNN
+CL05B224KO5NNN
+CL05B474KP5NNN
+CL05B105KQ5NQN
+150㎊
+180㎊
+220㎊
+270㎊
+330㎊
+390㎋
+470㎊
+560㎊
+680㎊
+1㎋
+1.2㎋
+1.5㎋
+1.8㎋
+2.2㎋
+2.7㎋
+3.3㎋
+4.7㎋
+5.6㎋
+6.8㎋
+8.2㎋
+10㎋
+12㎋
+15㎋
+22㎋
+27㎋
+33㎋
+39㎋
+47㎋
+56㎋
+68㎋
+82㎋
+100㎋
+220㎋
+470㎋
+1㎌
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+25
+25
+25
+16
+16
+6.3
+1.00 0.50
+1
+CL05Y474KP5NNN
+1.00 0.50
+470㎋
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+CL10B101KB8NNN
+CL10B121KB8NNN
+CL10B151KB8NNN
+CL10B181KB8NNN
+CL10B201KB8NNN
+CL10B221KB8NNN
+CL10B271KB8NNN
+CL10B331KB8NNN
+CL10B391KB8NNN
+CL10B471KB8NNN
+CL10B561KB8NNN
+CL10B681KB8NNN
+CL10B751KB8NNN
+CL10B821KB8NNN
+CL10B102KB8NNN
+CL10B122KB8NNN
+1.60 0.80
+100㎊
+120㎊
+150㎊
+180㎊
+200㎊
+220㎊
+270㎊
+330㎊
+390㎊
+470㎊
+560㎊
+680㎊
+750㎊
+820㎊
+1㎋
+1.2㎋
+50
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+16
+10%
+16
+10%
+16
+10%
+16
+10%
+16
+10%
+16
+10%
+16
+10%
+10
+10%
+10%
+10
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+10%
+10%
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.60
+0.55
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+24
+25
+===== page 26 =====
+Product Lineup (Standard & High Capacitors-X7R)
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+CL10B152KB8NNN
+CL10B182KB8NNN
+CL10B202KB8NNN
+CL10B222KB8NNN
+CL10B332KB8NNN
+CL10B392KB8NNN
+CL10B472KB8NNN
+CL10B562KB8NNN
+CL10B682KB8NNN
+CL10B822KB8NNN
+CL10B103JB8NNN
+CL10B123KB8NNN
+CL10B153KB8NNN
+CL10B183KB8NNN
+CL10B223KB8NNN
+CL10B273KB8NNN
+CL10B333JB8NNN
+CL10B393KB8NNN
+CL10B473KB8NNN
+CL10B563KB8NNN
+CL10B683KB8NNN
+CL10B823KB8NNN
+CL10B104KB8NNN
+CL10B124KO8NNN
+CL10B154KA8NNN
+CL10B224KA8NNN
+CL10B474KA8NNN
+CL10B684KO8NNN
+CL10B105KA8NNN
+CL10B225KP8NNN
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+1.60 0.80
+1.5㎋
+1.8㎋
+2㎋
+2.2㎋
+3.3㎋
+3.9㎋
+4.7㎋
+5.6㎋
+6.8㎋
+8.2㎋
+10㎋
+12㎋
+15㎋
+18㎋
+22㎋
+27㎋
+33㎋
+39㎋
+47㎋
+56㎋
+68㎋
+82㎋
+100㎋
+120㎋
+150㎋
+220㎋
+470㎋
+680㎋
+1㎌
+2.2㎌
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+16
+25
+25
+25
+25
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+CL21B151KBANNN
+CL21B181KBANNN
+CL21B221KBANNN
+CL21B331KBANNN
+CL21B391KBANNN
+CL21B471KBANNN
+CL21B511KBANNN
+CL21B561KBANNN
+CL21B681KBANNN
+CL21B821KBANNN
+CL21B102KBANNN
+CL21B122KBANNN
+CL21B152KBANNN
+CL21B182KBANNN
+CL21B202KBANNN
+CL21B222KBANNN
+CL21B272KBANNN
+CL21B332KBANNN
+CL21B472KBANNN
+CL21B562KBANNN
+CL21B682KBANNN
+2.00 1.25
+150㎊
+180㎊
+220㎊
+330㎊
+390㎊
+470㎊
+510㎊
+560㎊
+680㎊
+820㎊
+1㎋
+1.2㎋
+1.5㎋
+1.8㎋
+2㎋
+2.2㎋
+2.7㎋
+3.3㎋
+4.7㎋
+5.6㎋
+6.8㎋
+50
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+5%
+10%
+10%
+10%
+10%
+10%
+5%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+16
+10%
+10%
+10
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+10%
+10%
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 27 =====
+Product Lineup (Standard & High Capacitors-X7R)
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+1
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL21B103KBANNN
+CL21B123KBANNN
+CL21B153KBANNN
+CL21B333KBANNN
+CL21B393KBANNN
+CL21B473KBANNN
+CL21B563KBCNNN
+CL21B683KAANNN
+CL21B683JBCNNN
+CL21B683KBFNNN
+CL21B823KBCNNN
+CL21B823KBFNNN
+CL21B104KACNNN
+CL21B104KBCNNN
+CL21B104KBFNNN
+CL21B124KBFNNN
+CL21B124KACNNN
+CL21B154KOANNN
+CL21B154KBFNNN
+CL21B224KBFNNN
+CL21B334KAFNNN
+CL21B474KAFNNN
+CL21B684KOFNNN
+CL21B105KBFNNN
+CL21B155KAFNNN
+CL21B225KAFNNN
+CL21B475KQQNNN
+CL21B475KAFNNN
+CL21B106KOQNNN
+CL31B221KBCNNN
+10㎋
+12㎋
+15㎋
+33㎋
+39㎋
+47㎋
+56㎋
+68㎋
+68㎋
+68㎋
+82㎋
+82㎋
+100㎋
+100㎋
+100㎋
+120㎋
+120㎋
+150㎋
+150㎋
+220㎋
+330㎋
+470㎋
+680㎋
+1㎌
+1.5㎌
+2.2㎌
+4.7㎌
+4.7㎌
+10㎌
+220㎊
+50
+50
+50
+50
+50
+50
+50
+25
+50
+50
+50
+50
+25
+50
+50
+50
+25
+16
+50
+50
+25
+25
+16
+50
+25
+25
+6.3
+25
+2.00 1.25
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+CL31B331KBCNNN
+CL31B471KBCNNN
+CL31B561KBCNNN
+CL31B152KBCNNN
+CL31B222KBCNNN
+CL31B332KBCNNN
+CL31B472KBCNNN
+CL31B473KBCNNN
+CL31B562KBCNNN
+CL31B682KBCNNN
+CL31B822KBCNNN
+CL31B103KBCNNN
+CL31B123KBCNNN
+CL31B153KBCNNN
+CL31B223KBCNNN
+CL31B333KBCNNN
+CL31B683KBCNNN
+CL31B104KBCNNN
+CL31B154KBCNNN
+CL31B224KBFNNN
+CL31B334KBFNNN
+3.20 1.60
+330㎊
+470㎊
+560㎊
+1.5㎋
+2.2㎋
+3.3㎋
+4.7㎋
+47㎋
+5.6㎋
+6.8㎋
+8.2㎋
+10㎋
+12㎋
+15㎋
+22㎋
+33㎋
+68㎋
+100㎋
+150㎋
+220㎋
+330㎋
+50
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+5%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+16
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+10%
+10%
+0.75
+0.75
+0.75
+0.75
+0.75
+0.75
+0.95
+0.75
+0.95
+1.35
+0.95
+1.35
+0.95
+0.95
+1.35
+1.35
+0.95
+0.75
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.40
+1.35
+1.40
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.40
+1.40
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+26
+27
+===== page 28 =====
+Product Lineup (Standard & High Capacitors-X7R)
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+CL31B334KACNNN
+CL31B474KBHNNN
+CL31B474MAFNNN
+CL31B684KOCNNN
+CL31B684KBHNNN
+CL31B105KBHNNN
+CL31B225KAHNNN
+CL31B335KAHNNN
+CL31B475KBHNNN
+CL31B106KBHNNN
+CL31B226KPHNNN
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+3.20 1.60
+330㎋
+470㎋
+470㎋
+680㎋
+680㎋
+1㎌
+2.2㎌
+3.3㎌
+4.7㎌
+10㎌
+22㎌
+25
+50
+25
+16
+50
+50
+25
+25
+50
+50
+10
+1.00
+1.80
+1.40
+1.00
+1.80
+1.80
+1.80
+1.80
+1.80
+1.80
+1.80
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+CL32B104KBFNNN
+CL32B154KBFNNN
+CL32B224KBFNNN
+CL32B334KBFNNN
+CL32B474KBFNNN
+CL32B105KBHNNN
+CL32B225KBJNNN
+CL32B225KAINNN
+CL32B475KBJNNN
+CL32B475KBUYNN
+CL32B475KOINNN
+CL32B106KLJNNN
+CL32B106KAULNN
+CL32B106KPINNN
+CL32B226KAJNNN
+CL32B476MQJNN
+3.20 2.50
+100㎋
+150㎋
+220㎋
+330㎋
+470㎋
+1㎌
+2.2㎌
+2.2㎌
+4.7㎌
+4.7㎌
+4.7㎌
+10㎌
+10㎌
+10㎌
+22㎌
+47㎌
+50
+50
+50
+6.3
+10%
+10%
+20%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+50
+10%
+50
+10%
+50
+10%
+50
+10%
+25
+10%
+50
+10%
+50
+10%
+16
+10%
+35
+10%
+25
+10%
+10
+10%
+25
+10%
+10%
+20%
+1.45
+1.45
+1.45
+1.45
+1.45
+1.80
+2.70
+2.20
+2.70
+2.00
+2.20
+2.70
+2.00
+2.20
+2.70
+2.70
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 29 =====
+Product Lineup (Standard & High Capacitors-Y5V)
+1
+2
+3
+4
+5
+6
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL05F224ZO5NNN
+CL05F224ZP5NNN
+CL05F224ZQ5NNN
+CL05F474ZP5NNN
+CL05F474ZQ5NNN
+CL05F105ZQ5NNN
+1.00 0.50
+0.22
+㎌
+0.22
+㎌
+0.22
+㎌
+0.47
+㎌
+0.47
+㎌
+1
+㎌
+16
+10
+6.3
+10
+6.3
+6.3
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+1
+2
+3
+4
+5
+6
+7
+8
+9
+CL10F474ZB8NNN
+CL10F474ZA8NNN
+CL10F474ZO8NNN
+CL10F474ZP8NNN
+CL10F105ZO8NNN
+CL10F105ZP8NNN
+CL10F225ZP8NNN
+CL10F225ZQ8NNN
+CL10F475ZQ8NNN
+1.60 0.80
+0.47
+㎌
+0.47
+㎌
+0.47
+㎌
+0.47
+㎌
+1
+㎌
+1
+㎌
+2.2
+㎌
+2.2
+㎌
+4.7
+㎌
+50
+25
+16
+10
+16
+10
+10
+6.3
+6.3
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+CL21F105ZBFNNN
+CL21F105ZAFNNN
+CL21F105ZOFNNN
+CL21F225ZAFNNN
+CL21F225ZOFNNN
+CL21F475ZQFNNN
+CL21F475ZOFNNN
+CL21F475ZPFNNN
+CL21F106ZPFNNN
+CL21F106ZPCLNN
+CL21F106ZQFNNN
+CL21F106ZQCLNN
+2.00 1.25
+1
+2
+3
+4
+5
+6
+7
+8
+CL31F475ZOFNNN
+CL31F475ZPFNNN
+CL31F475ZQFNNN
+CL31F106ZOHNNN
+CL31F106ZPHNNN
+CL31F106ZQHNNN
+CL31F226ZPHNNN
+CL31F226ZQHNNN
+3.20 1.60
+1
+2
+3
+4
+5
+6
+CL32F106ZAHNNN
+CL32F106ZOELNN
+CL32F226ZPJNNN
+CL32F226ZPJLNN
+CL32F476ZQINNN
+CL32F107ZQJNNN
+3.20 2.50
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+22
+㎌
+22
+㎌
+10
+㎌
+10
+㎌
+22
+㎌
+22
+㎌
+47
+㎌
+100
+㎌
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+80/ 20%
+16
+80/ 20%
+10
+80/ 20%
+10
+80/ 20%
+10
+80/ 20%
+6.3
+80/ 20%
+6.3
+80/ 20%
+16
+80/ 20%
+10
+80/ 20%
+6.3
+80/ 20%
+16
+80/ 20%
+10
+80/ 20%
+6.3
+80/ 20%
+10
+80/ 20%
+6.3
+80/ 20%
+25
+80/ 20%
+16
+80/ 20%
+10
+80/ 20%
+10
+80/ 20%
+6.3
+80/ 20%
+6.3
+80/ 20%
+80/ 20%
+Part Numbering
+System
+Standard &
+High Capacitors
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+1
+㎌
+1
+㎌
+1
+㎌
+2.2
+㎌
+2.2
+㎌
+4.7
+㎌
+4.7
+㎌
+4.7
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+10
+㎌
+50
+25
+16
+25
+16
+6.3
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+0.95
+1.35
+0.95
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+1.40
+1.40
+1.40
+1.80
+1.80
+1.80
+1.80
+1.80
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+1.80
+1.20
+2.70
+2.70
+2.20
+2.70
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+28
+29
+===== page 30 =====
+Super Small Size Capacitors
+Feature
+Small chip size
+02 and 03 series (High-Q) MLCC shows very low ESR value.
+02 and 03 Series are suited to only reflow soldering
+02 and 03 Series are suited to miniature RF module,
+Application
+portable equipment and high frequency circuit
+VCO, Tuner, RF Module
+MCM Module
+Mobile phone, Wireless LAN, Note PC
+Structure and Dimensions
+L
+T
+W
+BW
+Dimension (mm)
+Code EIA
+Code L W T BW
+02
+01005
+0.4 0.02
+0.2 0.02
+0.2 0.02
+0.10 0.03
+03
+0201 0.15 0.05
+0.6 0.03
+0.3 0.03
+0.3 0.03
+===== page 31 =====
+Super Small Size Capacitance Table (C0G)
+Capacitance (㎊)
+TC
+Size
+(mm)
+Vr(V)
+0.5 1 10 22 47 100 220 330
+6.3
+01005(0402)
+16
+C0G
+25
+0201(0603)
+50
+Super Small Size Capacitance Table (High-Q)
+Capacitance (㎊)
+TC
+Size
+(mm) Vr(V)
+0.2 1 10 15 27 33 47 100
+01005(0402)
+25
+C0G
+25
+0201(0603)
+50
+Super Small Size Capacitance Table (X7R,X6S)
+TC Size
+(mm)
+Vr(V)
+Capacitance (㎋)
+0.1 0.22 0.47 1 2.2 3.3 4.7 10
+X7R
+01005(0402)
+0201(0603)
+10
+10
+16
+25
+50
+X6S
+0201(0603)
+4
+Super Small Size Capacitance Table (X5R, Y5V)
+TC Size
+(mm)
+Vr(V)
+Capacitance (㎌)
+0.01 0.1 0.22 0.47 1 2.2 4.7 10
+01005(0402)
+X5R
+0201(0603)
+Y5V
+0201(0603)
+6.3
+10
+16
+4
+6.3
+10
+16
+25
+6.3
+X5R or X6S
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+30
+31
+===== page 32 =====
+Product Lineup (Super Small Size Capacitors-C0G)
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+1
+CL02C0R5CO2ANN
+0.5
+㎊
+16
+2
+CL02C010CO2ANN
+1.0
+㎊
+16
+3
+CL02C1R2CO2ANN
+1.2
+㎊
+16
+4
+CL02C1R5CO2ANN
+1.5
+㎊
+16
+5
+CL02C1R8CO2ANN
+1.8
+㎊
+16
+6
+CL02C020CO2ANN
+2.0
+㎊
+16
+7
+CL02C2R2CO2ANN
+2.2
+㎊
+16
+8
+CL02C2R7CO2ANN
+2.7
+㎊
+16
+9
+CL02C030CO2ANN
+3.0
+㎊
+16
+10
+CL02C3R3CO2ANN
+3.3
+㎊
+16
+11
+CL02C3R9CO2ANN
+3.9
+㎊
+16
+12
+CL02C4R7CO2ANN
+4.7
+㎊
+16
+13
+CL02C5R6DO2ANN
+5.6
+㎊
+16
+14
+CL02C6R8DO2ANN
+6.8
+㎊
+16
+15
+CL02C8R2DO2ANN
+0.40 0.20
+8.2
+㎊
+16
+16
+CL02C090DO2ANN
+9.0
+㎊
+16
+17
+CL02C100 J O2ANN
+10㎊
+16
+18
+CL02C150 J O2ANN
+15㎊
+16
+19
+CL02C180 J O2ANN
+18㎊
+16
+20
+CL02C220 J O2ANN
+22㎊
+16
+21
+CL02C270 J O2ANN
+27㎊
+16
+22
+CL02C330 J O2ANN
+33㎊
+16
+23
+CL02C390 J O2ANN
+39㎊
+16
+24
+CL02C470 J O2ANN
+47㎊
+16
+25
+CL02C560 J Q2ANN
+26
+CL02C680 J Q2ANN
+27
+CL02C820 J Q2ANN
+28
+CL02C101 J O 2ANN
+100㎊
+29
+CL02C101 J Q2ANN
+100㎊
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+CL02C0R5BO2GNN
+CL02C010BO2GNN
+CL02C1R2BO2GNN
+CL02C1R5BO2GNN
+CL02C1R8BO2GNN
+CL02C2R2BO2GNN
+CL02C2R7BO2GNN
+CL02C3R3BO2GNN
+CL02C3R9BO2GNN
+CL02C4R7BO2GNN
+CL02C5R6BO2GNN
+CL02C6R8BO2GNN
+CL02C8R2BO2GNN
+CL02C100JO2GNN
+CL02C120JO2GNN
+CL02C150JO2GNN
+CL02C180JO2GNN
+CL02C220JO2GNN
+CL02C270JO2GNN
+0.40 0.20
+0.5
+1.0
+1.2
+1.5
+1.8
+2.2
+2.7
+3.3
+3.9
+4.7
+5.6
+6.8
+8.2㎊
+27 ㎊
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.25
+0.5
+0.5
+0.5
+0.5
+㎊
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+16
+5%
+6.3
+5%
+㎊
+16
+5%
+㎊
+16
+0.25㎊
+㎊
+16
+0.25㎊
+㎊
+16
+0.25㎊
+㎊
+16
+0.25㎊
+㎊
+16
+0.25㎊
+㎊
+16
+0.25㎊
+㎊
+16
+0.25㎊
+㎊
+16
+0.25㎊
+㎊
+16
+0.25㎊
+㎊
+16
+0.25㎊
+㎊
+16
+0.25㎊
+16
+0.25㎊
+10 ㎊
+16
+12 ㎊
+16
+5%
+15 ㎊
+16
+18 ㎊
+16
+0.25㎊
+5%
+22 ㎊
+16
+5%
+5%
+16
+5%
+5%
+㎊
+0.22
+㎊
+0.22
+㎊
+0.22
+㎊
+0.22
+㎊
+0.22
+㎊
+0.22
+㎊
+0.22
+㎊
+0.22
+㎊
+0.22
+㎊
+0.22
+㎊
+0.22
+㎊
+0.22
+㎊
+0.22
+㎊
+0.22
+㎊
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+56㎊
+6.3
+0.22
+68㎊
+6.3
+0.22
+82㎊
+6.3
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+High-Q
+1
+2
+3
+4
+CL03C0R5CA3GNN
+CL03C010CA3GNN
+CL03C1R2CA3GNN
+CL03C1R5CA3GNN
+0.60 0.30
+0.5㎊
+25
+1.0㎊
+25
+1.5㎊
+0.25㎊
+1.2㎊
+25
+0.25㎊
+25
+0.25㎊
+0.25㎊
+0.33
+0.33
+0.33
+0.33
+High-Q
+High-Q
+High-Q
+High-Q
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 33 =====
+Product Lineup (Super Small Size Capacitors-C0G)
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+CL03C1R8CA3GNN
+CL03C020CA3GNN
+CL03C2R2CA3GNN
+CL03C2R7CA3GNN
+CL03C030CA3GNN
+CL03C3R3CA3GNN
+CL03C3R9CA3GNN
+CL03C4R7CA3GNN
+CL03C5R6DA3GNN
+CL03C6R8DA3GNN
+CL03C8R2DA3GNN
+CL03C090DA3GNN
+CL03C100 J A3GNN
+CL03C150 J A3ANN
+CL03C180 J A3ANN
+CL03C220 J A3ANN
+CL03C270 J A3ANN
+CL03C330 J A3ANN
+CL03C390 J A3ANN
+CL03C470 J A3ANN
+1.8㎊
+25
+2.0㎊
+25
+2.2㎊
+25
+2.7㎊
+25
+3.0㎊
+25
+3.3㎊
+25
+3.9㎊
+25
+0.60 0.30
+25
+26
+CL03C101JB3ANN
+CL03C101JA3ANN
+4.7㎊
+25
+5.6㎊
+25
+6.8㎊
+25
+8.2㎊
+25
+100㎊
+0.25㎊
+0.25㎊
+0.25㎊
+0.25㎊
+0.25㎊
+0.25㎊
+0.25㎊
+0.25㎊
+0.5㎊
+0.5㎊
+9.0㎊
+25
+0.5㎊
+0.5㎊
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+0.33
+High-Q
+0.33
+High-Q
+0.33
+High-Q
+0.33
+High-Q
+0.33
+High-Q
+0.33
+High-Q
+0.33
+High-Q
+0.33
+High-Q
+0.33
+High-Q
+0.33
+High-Q
+0.33
+High-Q
+0.33
+High-Q
+10㎊
+25
+0.33
+High-Q
+15㎊
+25
+0.33
+18㎊
+25
+0.33
+22㎊
+25
+0.33
+27㎊
+25
+0.33
+33㎊
+25
+0.33
+39㎊
+25
+0.33
+47㎊
+25
+0.33
+100㎊
+50
+0.33
+25
+0.33
+Product Lineup (Super Small Size Capacitors-X7R,X6S)
+1
+2
+3
+4
+5
+6
+Part Number CL02B101KP2NNN
+CL02B221KP2NNN
+CL02B271KP2NNN
+CL02B331KP2NNN
+CL02B391KP2NNN
+CL02B471KP2NNN
+Size L x W
+(mm)
+Capacitance
+100
+㎊
+220㎊
+270㎊
+330㎊
+390㎊
+470㎊
+Rated
+Voltage
+(Vdc)
+10
+10
+10
+10
+10
+10
+Capacitance
+Tolerance
+Thickness
+Max.(mm)
+0.40 0.20
+8 0.22
+CL02B102KP2NNN 1㎋
+10
+7
+CL02B681KP2NNN
+680㎊
+10
+1
+CL03B151KA3NNN
+150
+㎊
+25
+2
+CL03B221KA3NNN
+220㎊
+25
+3
+CL03B271KO3NNN
+270㎊
+16
+4
+CL03B331KA3NNN
+330㎊
+25
+5
+CL03B471KA3NNN
+470㎊
+25
+6
+CL03B561KO3NNN
+560㎊
+16
+7
+CL03B681KA3NNN
+680㎊
+25
+8
+CL03B821KO3NNN
+820
+㎊
+16
+9
+CL03B102KA3NNN
+1
+㎋
+25
+10
+CL03B152KP3NNN
+0.60 0.30
+1.5
+㎋
+10
+11
+CL03B332KP3NNN
+3.3
+㎋
+10
+12
+CL03B392KP3NNN
+3.9
+㎋
+10
+13
+CL03B472KP3NNN
+4.7㎋
+10
+14
+15
+CL03B682KP3NNN
+CL03B103KP3NNN
+6.8
+㎋
+10 ㎋
+10
+10
+1
+CL03X104KQ3NNN
+100
+㎋
+6.3
+2
+CL03X105MR3CSN
+1
+㎌
+4
+3
+CL03X105MR3NRN
+1㎌
+4
+20%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.33
+0.33
+0.33
+0.33
+0.33
+0.33
+0.33
+0.33
+10%
+0.33
+10%
+0.33
+10%
+0.33
+10%
+0.33
+10%
+0.33
+10%
+10%
+0.33
+0.33
+20%
+0.33
+0.35
+20%
+0.39
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+32
+33
+===== page 34 =====
+Product Lineup (Super Small Size Capacitors-X5R)
+Part Number Size L x W
+(mm)
+Capacitance
+1
+2
+3
+4
+5
+6
+CL02A151KQ2NNN
+CL02A221KQ2NNN
+CL02A331KQ2NNN
+CL02A471KQ2NNN
+CL02A681KQ2NNN
+CL02A102KQ2NNN
+150
+220
+330
+470
+680
+1
+㎊
+㎊
+㎊
+㎊
+㎊
+㎋
+Rated
+Voltage
+(Vdc)
+6.3
+6.3
+6.3
+6.3
+6.3
+6.3
+Capacitance
+Tolerance
+7
+8
+9
+10
+11
+12
+13
+14
+15
+CL02A152KQ2NNN
+CL02A222KQ2NNN
+CL02A332KQ2NNN
+CL02A472KQ2NNN
+CL02A682KQ2NNN
+CL02A103KQ2NNN
+CL02A104KQ2NNN
+CL02A224MR2NNN
+CL02A224MQ2NNN
+0.40 0.20
+1.5
+㎋
+2.2
+㎋
+3.2
+㎋
+4.7
+㎋
+6.8
+㎋
+10
+㎋
+100
+㎋
+220
+㎋
+220
+㎋
+6.3
+6.3
+6.3
+6.3
+6.3
+6.3
+6.3
+4
+6.3
+1
+CL03A103KA3NNN
+10
+㎋
+2
+CL03A223KQ3NNN
+22
+㎋
+3
+CL03A473KQ3NNN
+47
+㎋
+4
+CL03A104MA3
+NNN
+100
+㎋
+5
+CL03A104KO3NNN
+100
+㎋
+6
+7
+8
+CL03A104KP3NNN
+CL03A104KQ3NNN
+CL03A224KQ3NNN
+0.60 0.30
+100
+100
+220
+㎋
+㎋
+㎋
+9
+CL03A224KP3NNN
+220
+㎋
+10
+CL03A105MO3NRN
+1
+㎋
+11
+CL03A105MQ3CSN
+1
+㎌
+12
+13
+14
+CL03A105MP3NSN
+CL03A225MR3CRN
+CL03A225MQ3CRN
+1
+2.2
+2.2
+㎌
+㎌
+㎌
+6.3
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+20%
+25
+20%
+6.3
+10%
+6.3
+10%
+25
+10%
+16
+20%
+10
+10%
+6.3
+10%
+6.3
+10%
+10
+10%
+16
+10%
+6.3
+20%
+10
+20%
+4
+20%
+20%
+20%
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+Thickness
+Max.(mm)
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.22
+0.33
+0.33
+0.33
+0.33
+0.33
+0.33
+0.33
+0.33
+0.33
+0.39
+0.35
+0.35
+0.39
+0.39
+===== page 35 =====
+High-Q Capacitors
+Feature
+Application
+GHz range communications
+Base Station
+Set Top Box
+Wireless Equipment
+GPS, Bluetooth
+Structure and Dimensions
+Code 05
+21
+High Q and low ESR in high frequency range
+Tight tolerance available
+High efficiency and low power consumption in RF circuit
+Can be applied to power amplifier module for base-station and
+L
+T
+W
+BW
+EIA
+Rated
+Code
+Voltage L W 0402
+50V
+50/100V
+10
+Plating layer(Ni/Sn)
+Outer electrode(Cu)
+Inner electrode(Cu)
+Ceramic
+Dimension
+(mm)
+T BW
+0603
+250V
+0805
+250V
+2.00 0.15
+1.00 0.05
+1.60 0.10
+1.60 0.15
+0.50 0.05
+0.50 0.05
+0.25 0.10
+0.80 0.10
+0.80 0.10
+0.30 0.20
+0.80 0.15
+0.65 0.10
+0.30 0.20
+1.25 0.15
+0.85 0.15
+0.50 0.20/ 0.30
+Capacitance Table (High-Q capacitor)
+TC
+Size(mm)
+Vr(V)
+Capacitance ( ) ㎊
+0.2 0.5 1 10 15 27 33 47 68 100 150 220
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+0402(1005)
+COG
+0603(1608)
+0805(2012)
+50
+50
+100
+250
+250
+34
+35
+===== page 36 =====
+Medium-High Voltage Capacitors
+Feature
+L
+Application
+Tape & reel surface mount assembly
+Switching Power Circuit(SMPS)
+Lighting Ballast, LCD back lighting inverter
+DC-DC converter input filter, snubber circuit
+Phone, Fax, Modem
+Network(IEEE802.3)
+Structure and Dimensions
+Code EIA
+21
+31
+32
+42
+43
+55
+Highly reliable performance
+Operating at high voltage level
+Wide voltage level: from 100V to 3000V
+High withstanding voltage
+T
+Code L W T Thickness Code BW
+10
+0603
+1.60 0.10
+2.00 0.10
+0805
+2.00 0.10
+2.00 0.10
+3.20 0.20
+1206
+3.20 0.15
+3.20 0.15
+3.20 0.30
+1210
+3.20 0.30
+3.20 0.30
+4.50 0.40
+1808
+4.50 0.40
+4.50 0.40
+4.50 0.40
+1812
+4.50 0.40
+4.50 0.40
+2220
+5.70 0.40
+W
+BW
+Dimension
+(mm)
+5.70 0.40
+0.80 0.10
+1.25 0.10
+1.25 0.10
+1.25 0.10
+1.60 0.20
+1.60 0.15
+1.60 0.15
+2.50 0.20
+2.50 0.20
+2.50 0.20
+2.00 0.20
+2.00 0.20
+2.00 0.20
+3.20 0.30
+3.20 0.30
+3.20 0.30
+5.00 0.40
+5.00 0.40
+0.80 0.10
+1.25 0.10
+0.85 0.10
+0.65 0.10
+1.60 0.20
+1.25 0.15
+0.85 0.15
+2.50 0.20
+1.60 0.20
+1.25 0.20
+2.00 0.20
+1.60 0.20
+1.25 0.20
+2.50 0.20
+1.60 0.20
+1.25 0.20
+2.50 0.20
+1.60 0.20
+8
+F
+C
+A
+H
+F
+C
+J
+H
+F
+I
+H
+F
+J
+H
+F
+J
+H
+0.3 0.2
+0.5 0.2/ 0.3
+0.5 0.3
+0.6 0.3
+0.8 0.3
+0.8 0.3
+1.0 0.3
+===== page 37 =====
+Feature Medium-High Voltage capacitance Table (C0G)
+Capacitance
+Vr(V)
+Size(mm) (㎊)
+(㎋)
+330 390 470 560 680 820 1 1.2 1.5 1.8 2.2 2.7 3.3 3.9 4.7 5.6 6.8 8.2 10 12 15 18 22 27 33 47 56 68
+100V
+0603(1608)
+0805(2012)
+1206(3216)
+1210(3225)
+1812(4532)
+2220(5750)
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+200V
+0603(1608)
+0805(2012)
+1206(3216)
+1210(3225)
+1812(4532)
+2220(5750)
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+250V
+0603(1608)
+0805(2012)
+1206(3216)
+1210(3225)
+1812(4532)
+2220(5750)
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+500V
+1206(3216)
+1210(3225)
+1812(4532)
+2220(5750)
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+630V
+0805(2012)
+1206(3216)
+1210(3225)
+1812(4532)
+2220(5750)
+Application Manual
+for Surface Mounting
+36
+37
+===== page 38 =====
+Medium-High Voltage capacitance Table (C0G)
+Capacitance
+Vr(V)
+Size(mm) (㎊)
+47 56 68 82 100 120 150 180 220 270 330 390 470 560 680 820 (㎋)
+1 1.2 1.5 1.8 2.2 2.7 3.3 3.9 4.7 5.6
+1KV
+1206(3216)
+1210(3225)
+1812(4532)
+2220(5750)
+3.6㎋
+2KV
+1206(3216)
+1210(3225)
+1808(4520)
+1812(4532)
+2220(5750)
+3KV
+1808(4520)
+1812(4532)
+2220(5750)
+===== page 39 =====
+Medium-High Voltage capacitance Table (X7R)
+Vr(V)
+Size(mm)
+Capacitance
+(㎋)
+4.7 10 15 22 33 47 68 100 150 220 330 470 680 1000 1500 2200 4700
+100V
+0603(1608)
+0805(2012)
+1206(3216)
+1210(3225)
+1812(4532)
+2220(5750)
+Part Numbering
+System
+Standard &
+High Capacitors
+200V
+0805(2012)
+1206(3216)
+1210(3225)
+1812(4532)
+2220(5750)
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+250V
+350V
+500V
+630V
+0805(2012)
+1206(3216)
+1210(3225)
+1812(4532)
+2220(5750)
+1206(3216)
+1206(3216)
+1210(3225)
+1812(4532)
+2220(5750)
+1206(3216)
+1210(3225)
+1812(4532)
+2220(5750)
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+(Tmax=1.0) (Tmax =1.25)
+(Tmax =1.8)
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+38
+39
+===== page 40 =====
+Medium-High Voltage capacitance Table (X7R)
+Vr(V)
+Size(mm)
+Capacitance
+(㎋)
+1 1.5 2.2 3.3 4.7 6.8 10 15 22 33 47 68 100 150 220 330
+1KV
+1206(3216)
+1210(3225)
+1812(4532)
+2220(5750)
+2KV
+3KV
+1206(3216)
+1210(3225)
+1808(4520)
+1812(4532)
+2220(5750)
+1808(4520)
+===== page 41 =====
+Product Lineup (Medium-High Voltage Capacitors-C0G)
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL10C100JC8NNN
+CL10C150JC8NNN
+CL10C330JC8NNN
+CL10C390JC8NNN
+CL10C470JC8NNN
+CL10C560JC8NNN
+CL10C101JC8NNN
+CL10C121JC8NNN
+CL10C151JC8NNN
+CL10C331JC8NNN
+CL10C331JD8NNN
+CL10C331JE8NNN
+CL10C391JD8NNN
+CL10C391JE8NNN
+CL10C471JC8NNN
+CL10C471JD8NNN
+CL10C471JE8NNN
+CL10C561JD8NNN
+CL10C561JE8NNN
+CL10C681JC8NNN
+CL10C681JD8NNN
+CL10C681JE8NNN
+CL10C821JC8NNN
+CL10C102JC8NNN
+CL10C122JC8NNN
+1.60 0.80
+10
+15
+33
+39
+47
+56
+100
+120
+150
+330
+330
+330
+390
+390
+470
+470
+470
+560
+560
+680
+680
+680
+820
+1
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎋
+1.2
+㎋
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+200
+250
+200
+250
+100
+200
+250
+200
+250
+100
+200
+250
+100
+100
+100
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+CL21C100JCANNN
+CL21C120JCANNN
+CL21C150JCANNN
+CL21C150JDCNNN
+CL21C180JCANNN
+CL21C180JDCNNN
+CL21C220JCANNN
+CL21C270JCANNN
+CL21C270JHFNNN
+CL21C330JCANNN
+CL21C330JDCNNN
+CL21C330JHFNNN
+CL21C390JDCNNN
+CL21C470JCANNN
+CL21C470JDCNNN
+CL21C470JHFNNN
+CL21C560JCCNNN
+CL21C560JDCNNN
+CL21C680JCANNN
+CL21C680JDCNNN
+CL21C680JHFNNN
+2.00 1.25
+22
+23
+24
+25
+CL21C820JCCNNN
+CL21C101JCANNN
+CL21C101JDCNNN
+CL21C101JECNNN
+82
+100
+100
+100
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+10
+12
+15
+15
+18
+18
+22
+27
+27
+33
+33
+33
+39
+47
+47
+47
+56
+56
+68
+68
+68
+100
+100
+100
+200
+100
+200
+100
+100
+630
+100
+200
+630
+200
+100
+200
+630
+100
+200
+100
+200
+630
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+0.75
+0.75
+0.75
+0.95
+0.75
+0.95
+0.75
+0.75
+1.35
+0.75
+0.95
+1.35
+0.95
+0.75
+0.95
+1.35
+0.95
+0.95
+0.75
+0.95
+1.35
+㎊
+㎊
+100
+100
+200
+250
+5%
+5%
+5%
+5%
+0.95
+0.75
+0.95
+0.95
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+40
+41
+===== page 42 =====
+Product Lineup (Medium-High Voltage Capacitors-C0G)
+Part Number Size L x W
+(mm)
+Capacitance
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+CL21C121JDCNNN
+CL21C151JCANNN
+CL21C151JHFNNN
+CL21C221JCANNN
+CL21C221JDCNNN
+CL21C331JCANNN
+CL21C471JCCNNN
+CL21C561JCCNNN
+CL21C561JHFNNN
+CL21C681JCCNNN
+CL21C102JCFNNN
+CL21C102JDFNNN
+CL21C272JDFNNN
+CL21C272JEFNNN
+CL21C472JCFNNN
+2.00 1.25
+120
+㎊
+150
+㎊
+150
+㎊
+220
+㎊
+220
+㎊
+330
+㎊
+470
+㎊
+560
+㎊
+560
+㎊
+680
+㎊
+1
+㎋
+1
+㎋
+2.7
+㎋
+2.7
+㎋
+4.7
+㎋
+Rated
+Voltage
+(Vdc)
+200
+100
+630
+100
+200
+100
+100
+100
+630
+100
+100
+200
+200
+250
+100
+Capacitance
+Tolerance
+Thickness
+Max.(mm)
+1
+CL31C150JGFNNN
+15
+㎊
+500
+2
+CL31C180JGFNNN
+18
+㎊
+500
+3
+CL31C220JGFNNN
+22
+㎊
+500
+4
+CL31C220JJHNNN
+22
+㎊
+2000
+5
+CL31C270JGFNNN
+27
+㎊
+500
+6
+CL31C330JGFNNN
+33
+㎊
+500
+7
+CL31C390JGFNNN
+39
+㎊
+500
+8
+CL31C470JGFNNN
+47
+㎊
+500
+9
+CL31C470JHFNNN
+47
+㎊
+630
+10
+CL31C470JIFNNN
+47
+㎌
+1000
+11
+CL31C470JJHNNN
+47
+㎊
+2000
+12
+CL31C560JGFNNN
+13
+CL31C680JCCNNN
+14
+CL31C680JGFNNN
+15
+CL31C680JHFNNN
+16
+CL31C680JIFNNN
+17
+CL31C820JGFNCN
+18
+CL31C101JGFNNN
+19
+CL31C101JHFNNN
+3.20 1.60
+20
+CL31C101JIFNNN
+21
+CL31C101JJHNNN
+22
+CL31C121JGFNNN
+23
+CL31C151JGFNNN
+24
+CL31C181JGFNNN
+25
+CL31C221JGFNNN
+26
+CL31C271JGFNNN
+27
+CL31C271JCCNNN
+28
+CL31C331JGFNNN
+29
+CL31C331JIHNNN
+30
+CL31C391JCCNNN
+31
+CL31C471JGFNNN
+32
+CL31C471JHFNNN
+33
+CL31C471JIFNNN
+34
+CL31C561JCCNNN
+35
+CL31C561JGFNNN
+36
+CL31C681JGFNNN
+37
+CL31C821JHHNNN
+220
+270
+270
+330
+330
+390
+470
+470
+470
+560
+560
+680
+820
+㎊
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+500
+5%
+100
+5%
+500
+5%
+630
+5%
+1000
+5%
+500
+5%
+500
+5%
+630
+5%
+1000
+5%
+2000
+5%
+500
+5%
+500
+5%
+500
+5%
+500
+5%
+500
+5%
+100
+5%
+500
+5%
+1000
+5%
+100
+5%
+500
+5%
+630
+5%
+1000
+5%
+100
+5%
+500
+5%
+500
+5%
+5%
+0.95
+0.75
+1.35
+0.75
+0.95
+0.75
+0.95
+0.95
+1.35
+0.95
+1.35
+1.35
+1.35
+1.35
+1.35
+1.40
+1.40
+1.40
+1.80
+1.40
+1.40
+1.40
+1.40
+1.40
+1.40
+1.80
+56
+㎊
+1.40
+68
+㎊
+1.00
+68
+㎊
+1.40
+68
+㎊
+1.40
+68
+㎊
+1.40
+82
+㎊
+1.40
+100
+㎊
+1.40
+100
+㎊
+1.40
+100
+㎊
+1.40
+100
+㎊
+1.80
+120
+㎊
+1.40
+150
+㎊
+1.40
+180
+㎊
+1.40
+㎊
+1.40
+㎊
+1.40
+㎊
+1.00
+㎊
+1.40
+㎊
+1.80
+㎊
+1.00
+㎊
+1.40
+㎊
+1.40
+㎊
+1.40
+㎊
+1.00
+㎊
+1.40
+㎊
+1.80
+630
+5%
+1.80
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 43 =====
+Product Lineup (Medium-High Voltage Capacitors-C0G)
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL31C102JCCNNN
+CL31C102JGHNNN
+CL31C152JCCNNN
+CL31C222JCCNNN
+CL31C332JGHNNN
+CL31C332JHHNNN
+CL31C392JCHNNN
+CL31C822JDHNNN
+CL31C822JEHNNN
+CL31C183JCHNNN
+1㎋
+1㎋
+1.5㎋
+2.2㎋
+3.3㎋
+3.3㎋
+3.9㎋
+8.2㎋
+8.2㎋
+18㎋
+100
+500
+100
+100
+500
+630
+100
+200
+250
+100
+3.20 1.60
+1
+2
+3
+4
+5
+6
+7
+8
+CL32C101JJFNNN
+CL32C471JJJNNN
+CL32C821JIJNNN
+CL32C103JGJNNN
+CL32C103JHJNNN
+CL32C273JDJNNN
+CL32C273JEJNNN
+CL32C563JCJNNN
+3.20 2.50
+100㎊
+470㎊
+820㎊
+10㎋
+10㎋
+27㎋
+27㎋
+56㎋
+2000
+2000
+1000
+500
+630
+200
+250
+100
+1
+2
+3
+CL42C100JKFNNN
+CL42C151JKINNN
+CL42C221JJHNNN
+4.50 2.00
+10㎊
+150㎊
+220㎊
+3000
+3000
+2000
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+CL43C391JKJNNN
+CL43C102 J I HNNN
+C
+1
+2
+2
+CL43 N
+J
+I
+I
+N
+N
+CL43C182 J I J NNN
+CL43C182JJJNNN
+CL43C223JGJNNN
+CL43C223JHJNNN
+CL43C473JDJNNN
+CL43C473JEJNNN
+CL43C563JCJNNN
+4.50 3.20
+390㎊
+1㎋
+1.2㎋
+1.8㎋
+1.8㎋
+22㎋
+22㎋
+47㎋
+㎋ 47
+56㎋
+3000
+1000
+1000
+1000
+2000
+500
+630
+200
+250
+100
+1
+2
+3
+4
+5
+6
+7
+8
+CL55C102JJJNNN
+CL55C102JKJNNN
+CL55C362JIJNNN
+CL55C223JGJNNN
+CL55C223JHJNNN
+CL55C473JDJNNN
+CL55C473JEJNNN
+CL55C683JCJNNN
+5.70 5.00
+1㎋
+1㎋
+3.6㎋
+22㎋
+22㎋
+47㎋
+47㎋
+68㎋
+2000
+3000
+1000
+500
+630
+200
+250
+100
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+1.00
+1.80
+1.00
+1.00
+1.80
+1.80
+1.80
+1.80
+1.80
+1.80
+1.45
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+5%
+5%
+5%
+1.45
+2.20
+1.80
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+2.70
+1.80
+2.20
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+2.70
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+42
+43
+===== page 44 =====
+Product Lineup (Medium-High Voltage Capacitors-X7R)
+Part Number Size L x W
+(mm)
+Capacitance
+1
+2
+3
+CL10B102KC8NNN
+CL10B472KC8NNN
+CL10B103KC8NNN
+1.60 x 0.80
+1㎋
+4.7㎋
+10㎋
+Rated
+Voltage
+(Vdc)
+100
+100
+100
+Capacitance
+Tolerance
+Thickness
+Max.(mm)
+4
+CL10B104KC8NNN
+100㎋
+100
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+CL21B221KDCNNN
+CL21B221KCANNN
+CL21B331KDCNNN
+CL21B471KCANNN
+CL21B102KDCNNN
+CL21B102KCANNN
+CL21B222KDCNNN
+CL21B222KCANNN
+CL21B332KCANNN
+CL21B472KDCNNN
+CL21B472KCANNN
+CL21B682KCANNN
+CL21B103KDCNNN
+CL21B103KCANNN
+CL21B153KEFNNN
+CL21B153KDFNNN
+CL21B153KCCNNN
+CL21B223KCFNNN
+CL21B473KCFNNN
+CL21B683KCFNNN
+CL21B154KCFNNN
+2.00 1.25
+220㎊
+220㎊
+330㎊
+470㎊
+1㎋
+1㎋
+2.2㎋
+2.2㎋
+3.3㎋
+4.7㎋
+4.7㎋
+6.8㎋
+10㎋
+10㎋
+15㎋
+㎋ 15
+15㎋
+22㎋
+47㎋
+68㎋
+150㎋
+200
+100
+200
+100
+200
+100
+200
+100
+100
+200
+100
+100
+200
+100
+250
+200
+100
+100
+100
+100
+100
+22
+CL21B224KCFNNN
+220㎋
+100
+1
+CL31B221KGFNNN
+220㎊
+500
+2
+CL31B471KGFNNN
+470㎊
+500
+3
+CL31B471KDCNNN
+470㎊
+200
+4
+CL31B102KJHNNN
+1㎋
+2000
+5
+CL31B102KI FNNN
+1㎋
+1000
+6
+CL31B102KGFNNN
+1㎋
+500
+7
+CL31B102KHFNNN
+1㎋
+630
+8
+CL31B152KGFNNN
+1.5㎋
+500
+3.20 1.60
+9
+CL31B152KJHNNN
+1.5㎋
+2000
+10
+CL31B222KIFNNN
+2.2㎋
+1000
+11
+CL31B222KDCNNN
+2.2㎋
+200
+12
+CL31B222KGFNNN
+2.2㎋
+500
+13
+CL31B222KJHNNN
+2.2㎋
+2000
+14
+CL31B332KGFNNN
+3.3㎋
+500
+15
+CL31B332KIFNNN
+3.3㎋
+1000
+16
+CL31B472KGFNNN
+4.7㎋
+500
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+0.90
+0.90
+0.90
+0.90
+0.95
+0.75
+0.95
+0.75
+0.95
+0.75
+0.95
+0.75
+0.75
+0.95
+0.75
+0.75
+0.95
+0.75
+1.35
+1.35
+0.95
+1.35
+1.35
+1.35
+1.35
+10%
+1.35
+10%
+1.40
+10%
+1.40
+10%
+1.00
+10%
+1.80
+10%
+1.40
+10%
+1.40
+10%
+1.40
+10%
+1.40
+10%
+1.80
+10%
+1.40
+10%
+1.00
+10%
+1.40
+10%
+1.80
+10%
+1.40
+1.40
+10%
+1.40
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 45 =====
+Product Lineup (Medium-High Voltage Capacitors-X7R)
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL31B472KDCNNN
+CL31B682KGFNNN
+CL31B103KHFNNN
+CL31B103KGFNNN
+CL31B103KFCSNN
+CL31B153KDCNNN
+CL31B153KFCSNN
+CL31B153KCCNNN
+CL31B153KGFNNN
+CL31B153KHFNNN
+CL31B223KDCNNN
+CL31B223KCCNNN
+CL31B223KFCSNN
+CL31B223KGHNNN
+CL31B223KHHNNN
+CL31B333KDFNNN
+CL31B333KFESNN
+CL31B333KCCNNN
+CL31B333KGHNNN
+CL31B333KHHNNN
+CL31B473KDFNNN
+CL31B473KFHSNN
+CL31B473KCCNNN
+CL31B473KEHNNN
+CL31B683KEHNNN
+CL31B104KDHNNN
+CL31B104KCFNNN
+CL31B104KEHNNN
+CL31B154KCHNNN
+CL31B105KCHNNN
+CL31B155KCHNNN
+CL31B225KCHNNN
+3.20 1.60
+4.7
+㎋
+6.8
+㎋
+10
+㎋
+10
+㎋
+10
+㎋
+15
+㎋
+15
+㎋
+15
+㎋
+15
+㎋
+15
+㎋
+22
+㎋
+22
+㎋
+22
+㎋
+22
+㎋
+22
+㎋
+33
+㎋
+33
+㎋
+33
+㎋
+33
+㎋
+33
+㎋
+47
+㎋
+47
+㎋
+47
+㎋
+47
+㎋
+68
+㎋
+100
+㎋
+100
+㎋
+100
+㎋
+150
+㎋
+1
+㎌
+1.5
+㎌
+2.2
+㎌
+200
+500
+630
+500
+350
+200
+350
+100
+500
+630
+200
+100
+350
+500
+630
+200
+350
+100
+500
+630
+200
+350
+100
+250
+250
+200
+100
+250
+100
+100
+100
+100
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+1.00
+1.40
+1.40
+1.40
+1.00
+1.00
+1.00
+1.00
+1.40
+1.40
+1.00
+1.00
+1.00
+1.80
+1.80
+1.40
+1.25
+1.00
+1.80
+1.80
+1.40
+1.80
+1.00
+1.80
+1.80
+1.80
+1.40
+1.80
+1.80
+1.80
+1.80
+1.80
+CL32B102KJFNNN
+CL32B472KHFNNN
+CL32B472KIFNNN
+CL32B682KIFNNN
+CL32B103KCFNNN
+CL32B153KGFNNN
+CL32B223KGFNNN
+CL32B333KHHNNN
+CL32B333KGHNNN
+CL32B473KHHNNN
+3.20 2.50
+1
+㎋
+4.7
+㎋
+4.7
+㎋
+6.8
+㎋
+10
+㎋
+15
+㎋
+22
+㎋
+33
+㎋
+33
+㎋
+47
+㎋
+2000
+630
+1000
+1000
+100
+500
+500
+630
+500
+630
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+1.45
+1.45
+1.45
+1.45
+1.45
+1.45
+1.45
+1.80
+1.80
+1.80
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+44
+45
+===== page 46 =====
+Product Lineup (Medium-High Voltage Capacitors-X7R)
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL32B473KDHNNN
+CL32B473KGHNNN
+CL32B683KDINNN
+CL32B104KEJNNN
+CL32B104KDINNN
+CL32B154KCFNNN
+CL32B154KDJNNN
+CL32B154KEJNNN
+CL32B224KCHNNN
+CL32B224KDJNNN
+CL32B224KEJNNN
+CL32B334KCHNNN
+CL32B474KCINNN
+CL32B105KCJNNN
+CL32B155KCHNNN
+CL32B225KCJNNN
+3.20 2.50
+47㎋
+47㎋
+68㎋
+100㎋
+100㎋
+150㎋
+150㎋
+150㎋
+220㎋
+220㎋
+220㎋
+330㎋
+470㎋
+1㎌
+1.5㎌
+2.2㎌
+200
+500
+200
+250
+200
+100
+200
+250
+100
+200
+250
+100
+100
+100
+100
+100
+1.80
+1.80
+2.20
+2.70
+2.20
+1.45
+2.70
+2.70
+1.80
+2.70
+2.70
+1.80
+2.20
+2.70
+1.80
+2.70
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+CL43B102KJFNNN
+CL43B152KJFNNN
+CL43B222KIFNNN
+CL43B222KJFNNN
+CL43B332KJFNNN
+CL43B103KIFNNN
+CL43B333KIJNNN
+CL43B473KGFNNN
+CL43B473KHFNNN
+CL43B104KGINNN
+CL43B104KDFNNN
+CL43B104KHINNN
+CL43B224KCFNNN
+CL43B334KCFNNN
+CL43B474KEJNNN
+CL43B474KCHNNN
+CL43B474KDJNNN
+CL43B105KCJNNN
+4.50 3.20
+1㎋
+1.5㎋
+2.2㎋
+2.2㎋
+3.3㎋
+10㎋
+33㎋
+47㎋
+47㎋
+100㎋
+100㎋
+100㎋
+220㎋
+330㎋
+470㎋
+470㎋
+470㎋
+1㎌
+2000
+2000
+1000
+2000
+2000
+1000
+1000
+500
+630
+500
+200
+630
+100
+100
+250
+100
+200
+100
+1
+2
+3
+4
+5
+6
+7
+8
+CL55B103KJHNNN
+CL55B473KIINNN
+CL55B224KGJNNN
+CL55B224KHJNNN
+CL55B105KCHNNN
+CL55B105KDJNNN
+CL55B105KEJNNN
+CL55B475KCJNNN
+5.70 5.00
+10㎋
+47㎋
+220㎋
+220㎋
+1㎌
+1㎌
+1㎌
+4.7㎌
+2000
+1000
+500
+630
+100
+200
+250
+100
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+1.45
+1.45
+1.45
+1.45
+1.45
+1.45
+2.70
+1.45
+1.45
+2.20
+1.45
+2.20
+1.45
+1.45
+2.70
+1.80
+2.70
+2.70
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+1.80
+2.20
+2.70
+2.70
+1.80
+2.70
+2.70
+2.70
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 47 =====
+Array Type Capacitors
+Feature
+Application
+It protect EMI bypassing digital signal line nose
+electronic circuits
+Structure and Dimensions
+SW
+Code Size
+A
+Reduction in required space(more than 50%)
+Reduction in cost and time for replacement of PCB
+Reduction in amount of solder joints
+Easier PCB design
+Reduced waste from tape and reel packaging process
+A bypass for digital and analog signal line noise generated by telecommunication equipment and other common
+L
+P
+W
+BW
+EIA
+Code
+(mm) L W T BW SW P
+0906
+0302
+0.90 0.05 0.45
+0.25 0.05
+0.60 0.05 0.05 0.15 0.1 0.45 0.05
+1410
+0504
+1.37 0.15
+1.0 0.15
+0.35 0.05
+0.50 0.05
+0.60 0.06
+0.80 0.08
+0.36 0.1
+0.2 0.1
+0.64 0.1
+2012
+0805
+2.0 0.15
+1.25 0.15
+0.85 0.1
+0.5 0.2
+0.25 0.15
+1.0 0.1
+2012
+0805
+2.0 0.15
+1.25 0.15
+0.85 0.1
+0.25 0.1
+0.25 0.15
+0.5 0.1
+3216
+1206
+3.2 0.15
+1.6 0.15
+0.85 0.15
+0.4 0.2
+0.3 0.15
+0.8 0.2
+T
+Dimension(mm)
+A
+A
+B
+B
+Structure and Control Code
+L
+SW
+■A : ARRAY(2-element) Ceramic Body
+End Termination
+L
+W
+■B : ARRAY(4-element)
+Ceramic Body
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+P
+SW
+T
+End Termination
+W
+T
+BW
+BW P
+46
+47
+===== page 48 =====
+Array Type capacitance Table (C0G, X5R, X7R, Y5V)
+TC
+Size(mm)
+Type
+Vr(V)
+Tmax
+(mm)
+Capacitance(㎊)
+10 22 27 47 100 470
+C0G
+0504(1410)
+1206(3216)
+2-element
+4-element
+25
+50
+0.88
+1.00
+TC
+Size(mm) Type Vr(V) Tmax
+(mm)
+Capacitance(㎋)
+1 2.2 4.7 10 22 47 100 220 470 1000 2200
+0302(0906)
+2-element
+4
+6.3
+10
+0.50
+6.3
+10
+X5R
+0504(1410)
+2-element
+16
+25
+0.88
+0.66
+0.55
+0.40
+0.88
+0.66
+0.55
+0.40
+0.88
+0.66
+0.55
+0.40
+0.88
+0.66
+0.55
+0805(2012)
+2-element
+6.3
+10
+16
+0.95
+0805(2012)
+4-element
+10
+16
+0.95
+X7R
+1206(3216)
+4-element
+16
+25
+50
+1.00
+Y5V
+1206(3216)
+4-element
+25
+50
+1.00
+===== page 49 =====
+Product Lineup (Array Type Capacitors )
+Part Number Element
+Type
+Size L x W
+(mm)
+Capacitance
+Rated
+Voltage
+(Vdc)
+Capacitance
+Tolerance
+Thickness
+Max.(mm)
+1
+CL14C270KA6NAN
+2-Array
+1.40 1.00
+27㎊
+25
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+CL31C100JBCNBN
+CL31C150JBCNBN
+CL31C220JBCNBN
+CL31C270JBCNBN
+CL31C330KBCNBN
+CL31C390KBCNBN
+CL31C680JBCNBN
+CL31C820JBCNBN
+CL31C101JBCNBN
+CL31C151KBCNBN
+CL31C181JBCNBN
+CL31C331JBCNBN
+CL31C471JBCNBN
+4-Array
+3.20 1.60
+10㎊
+15㎊
+22㎊
+27㎊
+33㎊
+39㎊
+68㎊
+82㎊
+100㎊
+150㎊
+180㎊
+330㎊
+470㎊
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+1
+CL21B471KBCNBN
+470㎊
+50
+2
+CL21B104KOCNBN
+4-Array
+2.00 1.25
+100㎋
+16
+3
+CL21B104MPCNBN
+100㎋
+10
+1
+CL31B102MBCNBN
+1㎋
+50
+2
+CL31B103MBCNBN
+10㎋
+50
+3
+CL31B153KBCNBN
+15㎋
+50
+4-Array
+3.20 1.60
+4
+CL31B473KACNBN
+47㎋
+25
+5
+CL31B104KACNBN
+100㎋
+25
+4
+4
+8
+9
+10
+11
+12
+2
+10%
+5%
+5%
+5%
+5%
+10%
+10%
+5%
+5%
+5%
+10%
+5%
+5%
+5%
+10%
+10%
+20%
+20%
+20%
+10%
+10%
+100㎋
+16
+10%
+100㎋
+10
+10%
+100㎋
+6.3
+10%
+2-Array
+0.90 0.60
+1㎌
+6.3
+10%
+1㎌
+4
+20%
+100㎋
+25
+20%
+100㎋
+16
+10%
+100㎋
+10
+10%
+1㎌
+25
+10%
+1㎌
+10
+20%
+1㎌
+16
+10%
+2-Array
+1.40 1.00
+1㎌
+16
+20%
+1㎌
+16
+20%
+1㎌
+10
+20%
+1㎌
+10
+20%
+2.2㎌
+10
+20%
+2.2㎌
+6.3
+10%
+1㎌
+16
+10%
+2-Array
+2.00 1.25
+1㎌
+10
+10%
+47㎋
+50
+20%
+4-Array
+3.20 1.60
+100㎋
+25
+80/ 20%
+80/ 20%
+0.66
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+0.95
+0.95
+0.95
+High-Q
+Capacitors
+6
+CL31B104KOCNBN
+1.00
+1.00
+1.00
+1.00
+1.00
+1.00
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+1
+2
+3
+CL09A104KP4SAN
+CL09A104KQ4SAN
+CL09A105MQ4NAN
+CL09A105MR4NAN
+0.50
+0.50
+0.50
+0.50
+Low ESL
+Capacitors
+1
+2
+3
+5
+6
+7
+CL14A104KA6NAN
+CL14A104KO6NAN
+CL14A104KP6NAN
+CL14A105MA5NAN
+CL14A105KP8NAN
+CL14A105MO3NAN
+CL14A105MO8NAN
+CL14A105MO5NAN
+CL14A105MP3NAN
+CL14A105MP5NAN
+CL14A225KP8NAN
+CL14A225KQ8NAN
+0.66
+0.66
+0.66
+0.55
+0.88
+0.40
+0.88
+0.55
+0.40
+0.55
+0.88
+0.88
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+1
+CL21A105KOCNAN
+0.95
+2
+CL21A105MPCNAN
+0.95
+1
+CL31F 473 ZBCNBN
+1.00
+CL31F104ZACNBN
+1.00
+Application Manual
+for Surface Mounting
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+48
+49
+===== page 50 =====
+Low ESL
+Capacitors
+Feature
+Low ESL, good for noise reduction for high frequency
+Highly reliable tolerance and high speed automatic chip placement on PCBs
+Highly reliable performance
+Highly resistant termination metal
+Application
+Tape & reel for surface mount assembly
+High Speed Microprocessor
+High Frequency Digital Equipment
+LICC(Low Inductance Ceramic Capacitors)
+Code Size
+01
+EIA
+(mm)
+Code
+L W T BW
+L5
+0510
+0204
+0.52 0.05
+0816
+0306
+0.8 0.15
+BW
+T
+W
+L
+Dimension(mm)
+1.0 0.05
+0.3 0.05
+0.18 0.06
+1.6 0.2
+0.5 0.05/ 0.1
+0.25 0.15
+SLIC(Super Low Inductance Capacitors)
+T W
+L
+SW
+W
+BW
+P
+Code Size
+(mm)
+EIA
+Code
+Dimension(mm)
+L W T BW SW P
+10
+1608
+0603
+1.6 0.1
+0.8 0.1
+0.5/ 0.05 0.1
+0.25 0.1
+0.15 0.1
+0.4 0.1
+21
+2012
+0805
+2.0 0.1
+1.25 0.1
+0.5/ 0.05 0.1
+0.25 0.15 0.1
+0.2 0.15 0.1
+0.5 0.1
+===== page 51 =====
+Low ESL capacitance Table (LICC)
+TC
+Tmax(mm)
+Size(mm) Vr(V)
+X6S
+/X7S
+/X7T
+0204(0510)
+0306(0816)
+0.35
+0.55
+2.5
+4
+6.3
+4
+TC
+Tmax
+Size(mm) Vr(V)
+(mm)
+X7R
+/X5R
+0306(0816)
+0.55
+6.3
+10
+16
+25
+50
+Low ESL capacitance Table (SLIC)
+TC
+Tmax
+(mm)
+Size(mm) Vr(V)
+X7R
+/X7S
+/X7T
+0603(1608)
+0805(2012)
+0.55
+0.55
+4
+4
+6.3
+16
+Capacitance(㎌)
+0.01 0.022 0.047 0.1 0.22 0.47 1 2.2 4.7 10
+X7T
+X7S
+X6S
+X7S
+X7S
+Capacitance(㎌)
+0.01 0.022 0.047 0.1 0.22 0.47 1 2.2 4.7 10
+X7R
+X5R
+X7R
+X7R
+X7R
+X7R
+Capacitance(㎌)
+0.1 0.47 0.68 1 2.2 4.7 10 22
+X7S
+X7R
+X7S
+X7R
+X7R
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+50
+51
+===== page 52 =====
+Product Lineup (Low ESL Capacitors-X7R, X6S, X7S, X7T)
+1
+2
+3
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+CL21B104MO5NJN
+CL21B684MO5NJN
+CL21B684MQ5NJN
+2.00 1.25
+100㎋
+680㎋
+680㎋
+16
+0.55
+0.55
+16
+6.3
+0.55
+1
+2
+3
+1
+1
+CLL5X224 MR3NLN
+CLL5X474 MR3NLN
+CLL5X105 MR3NLN
+CLL5Y104 MQ3NLN
+CL01Y105MR5NLN
+0.50 1.00
+0.50 1.00
+0.80 1.60
+220㎋
+470㎋
+1㎌
+100㎋
+1㎌
+4
+4
+4
+6.3
+4
+2
+CL01Y225MR5NLN
+2.2㎌
+4
+1
+2
+3
+CL10Y474MR5NJN
+CL10Y105MR5NJN
+CL10Y225MR5NJN
+1.60 0.80
+470㎋
+1㎌
+2.2㎌
+4
+4
+4
+1
+CL21Y105MR5NJN
+1㎌
+4
+2.00 1.25
+2
+CL21Y225MR5NJN
+2.2㎌
+4
+1
+CLL5Z105MS3NLN
+0.50 1.00
+1㎌
+2.5
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+20%
+0.35
+0.35
+0.35
+0.35
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.35
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 53 =====
+No
+1
+2
+Item
+Appearance
+Insulation Resistance
+Performance
+No abnormal exterior appearance
+10,000㏁min. or 500 ㏁ · ㎌min.(or*100㏁㎌)
+product whichever is smaller
+(Rated voltage 16V:10,000㏁ min. or100㏁㎌
+min. product whichever is smaller)
+3
+4
+No dielectric breakdown or mechanical breakdown
+Within the specified tolerance
+Capaci
+tance
+Q
+Withstanding Voltage
+CLASSⅠ
+CLASSⅡ
+CLASSⅠ
+5
+Tan
+CLASSⅡ
+Within the specified tolerance
+Capacitance 30㎊: Q 1,000
+30㎊: Q 400 20 C
+(C : Capacitance)
+1. Characteristic : A(X5R)
+Rated Voltage
+50V /35V
+25V
+16V
+10V
+Spec
+0.025 max / 0.05 max*
+0.025 max /
+0.05 max* / 0.10 max*
+0.035 max /
+0.05 max* / 0.10 max*
+0.05 max /0.10 max*
+2. Characteristic : B(X7R), X(X6S), Y(X7S)
+Rated Voltage
+50V / 35V / 25V
+16V
+10V
+Spec
+0.025 max /
+0.05 max* / 0.10 max*
+0.035 max / 0.10 max*
+0.05 max /0.10 max*
+3. Characteristic : F(Y5V)
+Rated Voltage
+50V / 35V / 25V
+16V
+Spec
+0.05 max /
+0.07 max* / 0.09 max*
+0.07 max /
+0.09 max* / 0.125 max*
+0.125 max /0.16 max*
+10V
+6.3V
+0.16 max
+※ The conditions of measurement may be altered upon request.
+Capacitors Reliability Test
+Test Condition
+Visual Inspection throughMicroscope (x10)
+Apply the rated voltage for 60~120 sec.
+Ratedvoltage 500V: InsulationResistance shall be
+measured with 500 50Vdc
+Apply the specified voltage* for 1~5 sec.
+Charge / Discharge current limit: 50mA max.
+*CLASSⅠ(Rated Voltage 100V) : 300% of the rated Voltage
+CLASSⅡ(Rated Voltage 100V) : 250% of the rated Voltage
+In the case of Vr 100V products, following condition should
+be applied.
+100V Rated Voltage 500V : 200% of the rated Voltage
+500V Rated Voltage 1000V :150% of the rated Voltage
+Rated Voltage 1000V :120% of the rated Voltage
+Capacitance
+1,000㎊
+1,000㎊
+Capacitance
+10㎌
+10㎌
+*
+Frequency
+1MHz 10%
+1KHz 10%
+Frequency
+1KHz 10%
+120Hz 20%
+1KHz 10%
+Voltage
+0.5 ~ 5 Vrms
+Voltage
+1 .0 0.2Vrms
+0.5 0.1Vrms
+0.5 0.1Vrms
+* A capacitor prior to measuring the capacitance is heat
+treated at 150℃ 0/ 10℃ and maintained in ambient
+air for 24 2 hours.
+Capacitance
+1,000㎊
+1,000㎊
+Capacitance
+10㎌
+10㎌
+*
+Frequency
+1MHz 10%
+1KHz 10%
+Frequency
+1KHz 10%
+120Hz 20%
+1KHz 10%
+Voltage
+0.5 ~ 5 Vrms
+Voltage
+1 .0 0.2Vrms
+0.5 0.1Vrms
+0.5 0.1Vrms
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+You can check the specification at the web site or contact sales
+people for each product with mark*
+Application Manual
+for Surface Mounting
+52
+53
+===== page 54 =====
+Performance
+CLASSⅠ
+Characteristic
+C
+Temp.Coefficient(PPM/℃)
+0 30
+Characteristic
+Capacitance Change(%)
+with No bias
+A(X5R)/ B(X7R)
+X(X6S), Y(X7S)
+Z(X7T)
+F(Y5V)
+15%
+22%
+22%~ 33%
+22%~ 82%
+7
+8
+No
+Item
+Test Condition
+6
+9
+Capacitance shall be measured by the steps shown in the following table.
+Step Temperature(℃)
+1
+25 2
+2
+Min. Operating Temp. 2
+3
+25 2
+4
+Max. Operating Temp. 2
+5
+25 2
+Temperature
+Characteristics
+of Capacitance
+(1) CLASS
+Temperature Coefficient shall be calculated from the formula as below
+CLASSⅡ
+C2 C1
+Temp. Coefficient =
+106[ppm/℃]
+C1 T
+C1: Capacitance at step 3
+C2: Capacitance at 125℃
+T: 100℃(=125℃ 25℃)
+(2) CLASS
+Capacitance Change shall be calculated from the formula as below
+C2 C1
+C=
+100(%)
+C1
+C2: Capacitance at step 2 or 4
+C1: Capacitance at step 3
+Apply 500g.f* pressure for 10 1 sec. *200g.f for 0201
+*100g.f for 01005
+Adhesive Strength of
+Termination
+No indication of peeling shall occur on the terminal
+electrode
+500g.f
+Appearance
+Bending
+Strength
+Capacitance
+Solderability
+Bending Limit: 1mm Test Speed: 1.0mm/sec.
+No indication of peeling shall occur
+Characteristic
+Capacitance Change 20
+CLASSⅠ 5% or 0.5 pF
+whichever is larger
+CLASSⅡ
+A(X5R), B(X7R),
+X(X6S), Y(X7S)
+Z(X7T)
+12.5%
+30%
+F(Y5V)
+More than 75% of the terminal surface is to be soldered
+newly, so metal part does not come out or dissolve
+Pre-heating
+Keep the test board at the limit point in 5 sec.
+Then Measure Capacitance
+R=230
+50
+45 1 45 1 Bending limit
+Solder
+Solder Temp.
+Flux
+Dip time
+Sn 3Ag 0.5Cu
+245 5℃
+RMA Type
+3 0.3 sec.
+at 80~120℃for 10~30 sec.
+Appearance
+No mechanical damage shall occur
+Characteristic
+Capacitance Change
+CLASSⅠ 2.5% or 0.25 pF
+whichever is larger
+Solder temperature: 270 5℃DIP TIME:10 1 sec.
+Each termination shall be fully immersed and preheated as below:
+Step
+Temperature(℃)
+1
+80~100
+2
+150~180
+Time (sec.)
+60
+60
+Capacitance
+A(X5R), B(X7R),
+Resistance
+CLASSⅡ
+X(X6S), Y(X7S)
+10
+to Soldering
+Z(X7T)
+Heat
+F(Y5V)
+7.5%
+20%
+Q
+(CLASS Ⅰ
+Tan
+(CLASSⅡ)
+Insulation
+resistance
+Withstanding
+voltage
+Within the specified initial value
+Within the specified initial value
+Leave the capacitor in ambient condition for specified time
+* before
+measurement
+*24 2 hours(CLASS Ⅰ
+24 2 hours(CLASS Ⅱ)
+Within the specified initial value
+Within the specified initial value
+===== page 55 =====
+No
+Item Performance
+Appearance No mechanical damage shall occur
+11
+12
+13
+Vibration
+Test
+Moisture
+Resistance
+High Temperature Resistance
+Capacitance
+Q
+(CLASS )
+Tan
+(CLASSⅡ) Insulation
+resistance
+Appearance Capacitance
+Q
+(CLASS Ⅰ
+Tan
+(CLASSⅡ)
+Insulation
+resistance
+Appearance Capacitance
+Q
+(CLASS Ⅰ
+Tan
+(CLASSⅡ)
+Insulation
+resistance
+CLASSⅡ
+Characteristic
+Capacitance Change
+CLASSⅠ 2.5% or 0.25 pF
+whichever is larger
+A(X5R), B(X7R)
+X(X6S), Y(X7S)
+Z(X7T) 10%
+F(Y5V)
+5%
+20%
+Within the specified initial value
+Within the specified initial value
+Within the specified initial value
+No mechanical damage shall occur
+Characteristic
+Capacitance Change
+CLASSⅠ 7.5% or 0.75pF
+whichever is larger
+A(X5R), B(X7R),
+X(X6S), Y(X7S)
+CLASSⅡ
+Z(X7T)
+F(Y5V)
+12.5%
+30%
+Capacitance 30㎊: Q 200
+30㎊: Q 100+10/3 C(C: Capacitance)
+1 .Capacitance: A(X5R)
+0.05 max / 0.075 max* (35V / 50V)
+0.05 max / 0.075 max* / 0.125 max*(16V / 25V)
+0.075 max / 0.125 max* ( 10V)
+2.Capacitance: B(X7R), X(X6S)
+0.05 max / 0.125 max* (16V / 25V / 35V / 50V )
+0.075 max / 0.125 max* ( 10V)
+3.Capacitance: F(Y5V)
+0.09 max (50V)
+0.09 max / 0.125 max* (25V / 35V)
+0.09 max / 0.125 max* / 0.16 max* (16V)
+0.16 max / 0.195 max* (10V)
+0.195 max (4V / 6.3V)
+500㏁min. or 25㏁·㎌min.
+product whichever is smaller / 12.5㏁·㎌or over*
+No mechanical damage shall occur
+Characteristic
+Capacitance Change
+CLASSⅠ 3% or 0.3 pF
+whichever is larger
+A(X5R), B(X7R),
+X(X6S), Y(X7S)
+CLASSⅡ
+Z(X7T)
+F(Y5V)
+12.5%
+30%
+Capacitance 30㎊: Q 350
+10 Capacitance 30㎊: Q 275 2.5 C
+Capacitance 10㎊: Q 200+10 C (C: Capacitance)
+1 .Capacitance : A(X5R)
+0.05 max / 0.075 max* (35V / 50V)
+0.05 max / 0.075 max* / 0.125 max*(16V / 25V)
+0.075 max / 0.125 max* ( 10V)
+2.Capacitance : B(X7R), X(X6S)
+0.05 max / 0.125 max* (16V / 25V / 35V / 50V )
+0.075 max / 0.125 max* ( 10V)
+3.Capacitance : F(Y5V)
+0.09 max (50V)
+0.09 max / 0.125 max* (25V / 35V)
+0.09 max / 0.125 max* / 0.16 max* (16V)
+0.16 max / 0.195 max* (10V)
+0.195 max (4V / 6.3V)
+1,000㏁min. or 50㏁·㎌min.
+product whichever is smaller / 25㏁·㎌or over*
+Test Condition
+The capacitor shall be subjected to a harmonic motion having a total
+amplitude of 1.5mm changing frequency from 10Hz to 55Hz and
+back to 10Hz in about 1 min.
+Repeat this for 2hours each in 3 mutually perpendicular directions.
+Applied Voltage: rated voltage
+Temperature: 40 2℃
+Humidity: 90~95% RH
+Duration Time: 500 12/ 0 Hr.
+Charge/Discharge Current: 50㎃max.
+Perform the initial measurement according to Note1.
+Perform the final measurement according to Note2.
+This test is only applied to Vr 500V products.
+You can check the specification at the web site or contact sales people
+for each product with mark*
+Temperature : max. operating temperature
+Duration Time: 1000 48/ 0 Hr.
+Charge/Discharge Current: 50㎃max.
+Vr 200V : 200% of the rated Voltage
+250V Vr 500V: 150% of the rated Voltage
+Vr 630V : 120% of the rated Voltage
+1000V Vr 3000V: 100% of the rated Voltage
+* :150% or 100% of the rated Voltage
+Perform the initial measurement according to Note1 for classⅡ
+Perform the final measurement according to Note2.
+You can check the specification at the web site or contact sales people
+for each product with mark*
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+54
+55
+===== page 56 =====
+No
+14
+Temperature Cycle
+Item Performance
+Appearance Capacitance
+Q
+(CLASSⅠ
+Tan
+(CLASSⅡ)
+Insulation
+resistance
+No mechanical damage shall occur
+Characteristic
+Capacitance Change
+CLASSⅠ 2.5% or 0.25pF
+whichever is larger
+A(X5R), B(X7R)
+X(X6S), Y(X7S)
+CLASSⅡ
+Z(X7T)
+F(Y5V)
+7.5%
+20%
+15%
+Within the specified initial value
+Within the specified initial value
+Within the specified initial value
+Test Condition
+Capacitor shall be subjected to 5 cycles.
+Condition for 1 cycle:
+Step
+1
+2
+3
+4
+Temperature(℃)
+min. operating
+temperature 0/ 3
+25
+max. operating
+temperature 0/ 3
+25
+Time(min.)
+30
+2~3
+30
+2~3
+Leave the capacitor in ambient condition for specified time*before
+measurenment
+*24 2 hours(CLASS Ⅰ)
+24 2 hours(CLASS Ⅱ)
+No
+15
+Recommended Soldering Method
+By Size & Capacitance
+Recommended Soldering Method
+Size
+Temperature
+Condition
+01005(0402)
+inch(mm)
+Characteristic Capacitance
+0201 (0603)
+0402 (1005)
+Class Ⅰ
+0603(1608)
+Class Ⅱ
+Class Ⅰ
+0805 (2012)
+Class Ⅱ
+Class Ⅰ
+1206 (3216)
+Class Ⅱ
+1210 (3225)
+1808 (4520)
+Array
+C 1㎌
+C 1㎌
+C 4.7㎌
+Array
+C 4.7㎌
+C 10㎌
+C 10㎌
+1812 (4532)
+2220 (5750)
+Flow Reflow
+Note 1. Initial Measurement For ClassⅡ
+Perform the heat treatment at 150℃ 0/ 10℃for 1 hour. Then Leave the capacitor in ambient condition for 24 2 hours before measurement.
+Then perform the measurement.
+Note 2. Latter Measurement
+1. CLASSⅠ
+Leave the capacitor in ambient condition for 24 2 hours before measurement. Then perform the measurement.
+2. CLASSⅡ
+Perform the heat treatment at 150℃ 0/ 10℃for 1 hour. Then Leave the capacitor in ambient condition for 24 2 hours before measurement.
+Then perform the measurement.
+Note 3. All Size in Reliability Test Condition Section is “inch”
+Note 4. Camera Strobe Circuit Capacitors Should be Following a Special Reliability Test Condition.
+Please check with our sales representatives or product engineers.
+===== page 57 =====
+Premium Capacitors for Automotive Applications
+===== page 58 =====
+Premium Capacitors for Automotive Applications
+Part Numbering System (Automotive Capacitors)
+CL 10 B 104 K B 8 W P N C
+1 2 3 4 5 6 7 8 9 10 11
+1. SERIES CODE
+CL = Multi layer Ceramic Capacitors
+2. SIZE CODE
+inch(㎜)
+05 = 1005(0402) 10 = 1608(0603) 21 = 2012(0805)
+31 = 3216(1206) 32 = 3225(1210)
+★
+3. DIELECTRIC CODE
+C = C0G (Class Ⅰ) B = X7R (ClassⅡ)
+4. CAPACITANCE CODE
+Capacitance expressed in ㎊. 2 significant digits plus number of zeros.
+example) 106 =10 106=10000000㎊
+For Values 10㎊, Letter R denotes decimal point
+example) 1R5 = 1.5㎊
+★★
+5. TOLERANCE CODE
+C = 0.25㎊ D = 0.5㎊ F = 1㎊, 1%* G = 2%
+J = 5% K = 10% M = 20%
+*For Values 10㎊, F = 1㎊, Values 10㎊, F = 1%
+This code has only typical specifications. Please refer to individual specifications.
+6.RATED VOLTAGE CODE
+P = 10V O = 16V
+A = 25V B = 50V C = 100V
+★★★
+7.THICKNESS CODE
+5 = 0.50㎜ 6 = 0.60㎜ 8 = 0.80㎜ C = 0.85㎜
+P = 1.15㎜ F,Q = 1.25㎜ H = 1.60㎜ J = 2.50㎜
+This code has only typical specifications. Please refer to individual specifications.
+8. DESIGN CODE
+1 = Ni / Cu / Ni Barrier / Sn 100% / Standard
+V = Ni / Cu+Soft termination / Ni Barrier / Sn 100% / Standard
+W = Ni / Cu+Soft termination / Ni Barrier / Sn 100% / Open Mode
+This code has only typical specifications. Please refer to individual specifications.
+9. PRODUCT CODE
+P = Automotive product meet AEC-Q-200.
+If orders are placed without returned specification, please allow us to judge that specification is accepted by your side.
+10. GRADE CODE
+N = Standard
+11. PACKAGING CODE
+B = Bulk P = Bulk Case C = Cardboard Tape, 7”Reel H = Cardboard Tape,7”Reel(15,000ea) O = Cardboard Tape, 10”Reel D = Cardboard Tape, 13”Reel(10,000ea) L = Cardboard Tape, 13”Reel(15,000ea) E = Embossed Type, 7”Reel
+G = Embossed Type, 7”Reel(3,000ea)
+F = Embossed Type, 13”Reel
+S = Embossed Type, 10” Reel
+===== page 59 =====
+★
+Class I
+★★
+Symbol EIA Code Operation Temperature Range(℃)
+Temperature Coefficient Range(ppm/℃)
+C
+C0G
+Class II
+Symbol EIA Code Operation Temperature Range(℃)
+55~ 125
+0 30
+Capacitance Change(△℃%)
+B 0 15
+X7R
+55~ 125
+Capacitance Tolerance
+Code Capacitance Tolerance
+Capacitance Step
+TC Rated Capacitance
+C
+D
+J
+M
+0.25
+C0G
+Under 5
+㎊ ㎊
+E-12 series ★
+0.5
+㎊
+C0G
+6.0 to 9.0
+㎊
+E-12 series ★
+K
+5%
+C0G
+Over 10
+㎊
+E-12 series
+Under 0.01
+㎌
+E-3 series
+X7R
+★E-24 series is also available
+Series E-3
+E-6
+1.5 1.6 1.8 2.0 3.3 3.6 3.9 4.3 6.8 7.5 8.2 9.1
+10%
+Over 0.01
+㎌
+E-6 series
+Under 0.01
+㎌
+E-3 series
+20%
+X7R
+Over 0.01
+㎌
+E-6 series
+Capacitance Step
+1.0
+2 . 2
+7 . 4
+1.0 1.5 2.2 3.3 4.7 6.8
+1.0 1.2 1.5 1.0 1.1 1.2 Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+E-12
+1.8 1.3 2.2 2.2 2.7 2.4 3.3 2.7 3.9 3.0 4.7 4.7 5.6 5.1 6.8 5.6 8.2
+6.2
+E-24
+★★★
+Code
+Size ★
+Thickness(mm) Spec(mm)
+0402(1005)
+5
+0603(1608)
+8
+6
+C
+0805(2012)
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+F
+Q
+C
+1206(3216)
+P
+H
+0.50
+0.80
+0.60
+0.85
+1.25
+0.85
+1.60
+0.05
+0.10
+0.10
+0.10
+1.25
+0.10
+0.15
+1.15
+0.15
+0.10
+0.20
+I
+1210(3225)
+J
+2.00
+2.50
+0.20
+0.20
+58
+59
+===== page 60 =====
+Premium Capacitors for Automotive Applications
+Feature
+BW
+Application
+terminations with a Ni/Sn plated overcoat.
+Automotive Electronic Equipment
+(Powertrain, Safety, Body & Chassis, Convenience, Infortainment)
+Structure and Dimensions
+Code 05
+21
+31
+32
+Automotive products are manufactured in state of the art facilities
+recommended for registration to ISO/TS 16949:2002.
+Automotive products meet AEC-Q-200 requirements.
+Automotive products are RoHS compliant.
+Samsung terminations are suitable for all flow and reflow soldering
+systems. (10/21/31 size type only)
+Automotive products meet JEDEC-020-D requirements.
+C0G dielectric components contain BME and copper
+terminations with a Ni/Sn plated overcoat.
+X7R dielectric components have BME and soft
+EIA
+Code L W T BW
+0402
+1.00 0.05
+10
+0603
+1.60 0.10
+2.00 0.10
+0805
+2.00 0.15
+T
+W
+L
+Dimension(mm)
+0.50 0.05
+0.50 0.05)
+0.25 0.10
+0.80 0.10
+0.80 0.10)
+0.30 0.20
+0.60 0.10)
+1.25 0.10
+0.85 0.10)
+0.5 0.2/ 0.3
+1.25 0.10)
+1.25 0.15
+1.25 0.15)
+0.85 0.15)
+1206
+3.20 0.20
+1.60 0.20
+1.15 0.10)
+0.50 0.30
+1.60 0.20)
+2.00 0.20)
+1210
+3.20 0.30
+2.50 0.20
+0.60 0.30
+2.50 0.20)
+===== page 61 =====
+Automotive Capacitors Table (C0G, X7R)
+Capacitance (㎊) Capacitance
+(㎋)
+TC Size
+Thickness
+(mm) Vr
+(mm)
+100 220 470 1 2.2 4.7 10 22 47 100
+COG
+0402(1005)
+0603(1608)
+0805(2012)
+0.50
+0.80
+0.60
+0.85
+1.25
+50
+100
+50
+100
+50
+100
+271
+(㎋)
+Capacitance Capacitance(㎌)
+TC Size
+Thickness
+(mm) Vr
+(mm)
+10 22 47 100 220 470 1 2.2 4.7 10 22
+10
+16
+0402(1005)
+0.50
+25
+50
+10
+16
+0603(1608)
+0.80
+25
+50
+100
+1.25
+10
+0.85
+1.25
+16
+0.60
+0.85
+1.25
+25
+0805(2012)
+X7R
+0.60
+0.85
+1.25
+50
+0.60
+0.85
+1.25
+100
+1.60
+10
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+1.15
+1.60
+16
+1206(3216)
+0.85
+1.15
+1.60
+25
+0.85
+1.15
+1.60
+50
+3225(1210)
+2.70
+16
+60
+61
+===== page 62 =====
+Product Lineup (Automotive Capacitors-COG)
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+CL05C4R7CB51PN
+CL05C4R7CC51PN
+CL05C6R8DB51PN
+CL05C6R8DC51PN
+CL05C100JB51PN
+CL05C100JC51PN
+CL05C120JB51PN
+CL05C120JC51PN
+CL05C150JB51PN
+CL05C150JC51PN
+CL05C180JB51PN
+CL05C180JC51PN
+CL05C220JB51PN
+CL05C220JC51PN
+CL05C270JB51PN
+CL05C270JC51PN
+CL05C330JB51PN
+CL05C330JC51PN
+CL05C390JB51PN
+CL05C390JC51PN
+CL05C470JB51PN
+Rated
+Size L x W
+Capacitance
+Part Number Thickness
+Capacitance
+Voltage
+(mm)
+Tolerance
+Max.(mm)
+(Vdc)
+1.00 0.50
+4.7
+㎊
+4.7
+㎊
+6.8
+㎊
+6.8
+㎊
+10
+㎊
+10
+㎊
+12
+㎊
+12
+㎊
+15
+㎊
+15
+㎊
+18
+㎊
+18
+㎊
+22
+㎊
+22
+㎊
+27
+㎊
+27
+㎊
+33
+㎊
+33
+㎊
+39
+㎊
+39
+㎊
+47
+㎊
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+CL05C470JC51PN
+CL05C560JB51PN
+CL05C560JC51PN
+CL05C680JB51PN
+CL05C680JC51PN
+CL05C820JB51PN
+CL05C820JC51PN
+CL05C101JB51PN
+CL05C101JC51PN
+CL05C121JB51PN
+CL05C151JB51PN
+CL05C221JB51PN
+47
+㎊
+56
+㎊
+56
+㎊
+68
+㎊
+68
+㎊
+82
+㎊
+82
+㎊
+100
+㎊
+100
+㎊
+120
+㎊
+150
+㎊
+220
+㎊
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+50
+50
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+CL10C4R7CB81PN
+CL10C4R7CC81PN
+CL10C6R8DB81PN
+CL10C6R8DC81PN
+CL10C100JB81PN
+CL10C100JC81PN
+CL10C120JB81PN
+CL10C120JC81PN
+CL10C150JB81PN
+CL10C150JC81PN
+CL10C180JB81PN
+CL10C180JC81PN
+CL10C220JB81PN
+CL10C220JC81PN
+CL10C270JB81PN
+CL10C270JC81PN
+CL10C330JB81PN
+1.60 0.80
+4.7
+4.7
+6.8
+6.8
+10
+10
+12
+12
+15
+15
+18
+18
+22
+22
+27
+27
+33
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+㎊
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+5%
+0.25㎊
+0.25㎊
+0.5㎊
+0.5㎊
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.25㎊
+0.25㎊
+0.5㎊
+0.5㎊
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 63 =====
+Product Lineup (Automotive Capacitors-COG)
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+Part Number CL10C330JC81PN
+CL10C390JB81PN
+CL10C390JC81PN
+CL10C470JB81PN
+CL10C470JC81PN
+CL10C560JB81PN
+CL10C560JC81PN
+CL10C680JB81PN
+CL10C680JC81PN
+CL10C820JB81PN
+CL10C820JC81PN
+CL10C101JB81PN
+CL10C101JC81PN
+CL10C121JB81PN
+CL10C151JB81PN
+CL10C221JB81PN
+CL10C221JC81PN
+CL10C271JB81PN
+CL10C331JB81PN
+CL10C391JB81PN
+CL10C471JB81PN
+Size L x W
+(mm)
+1.60 0.80
+Capacitance
+33㎊
+39㎊
+39㎊
+47㎊
+47㎊
+56㎊
+56㎊
+68㎊
+68㎊
+82㎊
+82㎊
+100㎊
+100㎊
+120㎊
+150㎊
+220㎊
+220㎊
+270㎊
+330㎊
+390㎊
+470㎊
+Rated
+Voltage
+(Vdc)
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+50
+50
+100
+50
+50
+50
+50
+39
+40
+41
+42
+CL10C561JB81PN
+CL10C681JB81PN
+CL10C821JB81PN
+CL10C102JB81PN
+560㎊
+680㎊
+820㎊
+1.0㎋
+50
+50
+50
+50
+1
+2
+3
+4
+5
+6
+7
+8
+CL21C100JB61PN
+CL21C100JC61PN
+CL21C120JB61PN
+CL21C120JC61PN
+CL21C150JB61PN
+CL21C150JC61PN
+CL21C180JB61PN
+CL21C180JC61PN
+10㎊
+10㎊
+12㎊
+12㎊
+15㎊
+15㎊
+18㎊
+18㎊
+50
+100
+50
+100
+50
+100
+50
+100
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+CL21C220JB61PN
+CL21C220JC61PN
+CL21C270JC61PN
+CL21C330JB61PN
+CL21C330JC61PN
+CL21C390JB61PN
+CL21C390JC61PN
+CL21C470JB61PN
+CL21C470JC61PN
+CL21C560JB61PN
+CL21C560JC61PN
+CL21C680JB61PN
+CL21C680JC61PN
+CL21C820JB61PN
+CL21C820JC61PN
+CL21C101JB61PN
+CL21C101JC61PN
+2.00 1.25
+22㎊
+22㎊
+27㎊
+33㎊
+33㎊
+39㎊
+39㎊
+47㎊
+47㎊
+56㎊
+56㎊
+68㎊
+68㎊
+82㎊
+82㎊
+100㎊
+100㎊
+50
+100
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+Capacitance
+Tolerance
+Thickness
+Max.(mm)
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+62
+63
+===== page 64 =====
+Product Lineup (Automotive Capacitors-COG)
+Part Number Size L x W
+(mm)
+Capacitance
+26
+CL21C121JB61PN
+120
+㎊
+Rated
+Voltage
+(Vdc)
+50
+Capacitance
+Tolerance
+Thickness
+Max.(mm)
+27
+CL21C121JC61PN
+120
+㎊
+100
+28
+CL21C151JB61PN
+150
+㎊
+50
+29
+CL21C151JC61PN
+150
+㎊
+100
+30
+CL21C221JB61PN
+220
+㎊
+50
+31
+CL21C221JC61PN
+220
+㎊
+100
+32
+CL21C271JB61PN
+270
+㎊
+50
+33
+CL21C271JC61PN
+270
+㎊
+100
+34
+CL21C331JB61PN
+330
+㎊
+50
+35
+CL21C331JC61PN
+330
+㎊
+100
+36
+CL21C471JBC1PN
+470
+㎊
+50
+37
+CL21C471JCC1PN
+470
+㎊
+100
+38
+CL21C561JBC1PN
+560
+㎊
+50
+39
+CL21C561JCC1PN
+560
+㎊
+100
+40
+CL21C681JBC1PN
+680
+㎊
+50
+41
+CL21C681JCC1PN
+680
+㎊
+100
+42
+CL21C821JBC1PN
+820
+㎊
+50
+43
+CL21C821JCC1PN
+820
+㎊
+100
+44
+CL21C102JBF1PN
+1.0
+㎋
+50
+45
+CL21C102JBC1PN
+1.0
+㎋
+50
+46
+CL21C102JCF1PN
+1.0
+㎋
+100
+47
+CL21C102JCC1PN
+2.00 1.25
+1.0
+㎋
+100
+48
+CL21C122JBF1PN
+1.2
+㎋
+49
+CL21C122JBC1PN
+1.2
+㎋
+50
+CL21C152JBF1PN
+1.5
+㎋
+51
+CL21C152JBC1PN
+1.5
+㎋
+52
+CL21C182JBF1PN
+1.8
+㎋
+53
+CL21C182JBC1PN
+1.8
+㎋
+54
+CL21C222JBF1PN
+2.2
+㎋
+55
+CL21C222JBC1PN
+2.2
+㎋
+56
+CL21C272JBF1PN
+2.7
+㎋
+57
+CL21C272JBC1PN
+2.7
+㎋
+58
+CL21C332JBF1PN
+3.3
+㎋
+59
+CL21C332JBC1PN
+3.3
+㎋
+60
+CL21C392JBF1PN
+3.9
+㎋
+61
+CL21C392JBC1PN
+3.9
+㎋
+62
+CL21C472JBF1PN
+4.7
+㎋
+63
+CL21C472JBC1PN
+4.7
+㎋
+64
+CL21C562JBF1PN
+5.6
+㎋
+65
+CL21C562JBC1PN
+5.6
+㎋
+66
+CL21C682JBF1PN
+6.8
+㎋
+67
+CL21C822JBF1PN
+8.2
+㎋
+68
+CL21C103JBF1PN
+10
+㎋
+50
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+5%
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.95
+0.95
+0.95
+0.95
+0.95
+0.95
+0.95
+0.95
+1.35
+0.95
+1.35
+0.95
+50
+1.35
+50
+0.95
+50
+1.35
+50
+0.95
+50
+1.35
+50
+0.95
+50
+1.35
+50
+0.95
+50
+1.35
+50
+0.95
+50
+1.35
+50
+0.95
+50
+1.35
+50
+0.95
+50
+1.35
+50
+0.95
+50
+1.35
+50
+0.95
+50
+1.35
+50
+1.35
+1.35
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 65 =====
+Product Lineup (Automotive Capacitors-X7R)
+Part Number Size L x W
+(mm)
+Capacitance
+Rated
+Voltage
+(Vdc)
+Capacitance
+Tolerance
+Thickness
+Max.(mm)
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+CL05B331KB5VPN
+CL05B471KB5VPN
+CL05B681KB5VPN
+CL05B102KA5VPN
+CL05B102KB5VPN
+CL05B152KA5VPN
+CL05B152KB5VPN
+CL05B222KA5VPN
+CL05B222KB5VPN
+CL05B332KA5VPN
+CL05B332KB5VPN
+CL05B472KA5VPN
+CL05B472KB5VPN
+CL05B682KA5VPN
+CL05B682KB5VPN
+CL05B103KA5VPN
+CL05B103KB5VPN
+CL05B153KA5VPN
+CL05B153KB5VPN
+CL05B223KA5VPN
+CL05B223KB5VPN
+CL05B333KO5VPN
+CL05B473KO5VPN
+CL05B683KO5VPN
+CL05B104KO5VPN
+1.00 0.50
+330㎊
+470㎊
+680㎊
+1.0㎋
+1.0㎋
+1.5㎋
+1.5㎋
+2.2㎋
+2.2㎋
+3.3㎋
+3.3㎋
+4.7㎋
+4.7㎋
+6.8㎋
+6.8㎋
+10㎋
+10㎋
+15㎋
+15㎋
+22㎋
+22㎋
+33㎋
+47㎋
+68㎋
+100㎋
+50
+50
+50
+25
+50
+25
+50
+25
+50
+25
+50
+25
+50
+25
+50
+25
+50
+25
+50
+25
+50
+16
+16
+16
+16
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+0.55
+10%
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+64
+65
+===== page 66 =====
+Product Lineup (Automotive Capacitors-X7R)
+Part Number Size L x W
+(mm)
+Capacitance
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+CL10B221KC8WPN
+CL10B331KC8WPN
+CL10B471KC8WPN
+CL10B681KC8WPN
+CL10B102KB8WPN
+CL10B102KC8WPN
+CL10B152KB8WPN
+CL10B152KC8WPN
+CL10B222KB8WPN
+CL10B222KC8WPN
+CL10B332KB8WPN
+CL10B332KC8WPN
+CL10B472KB8WPN
+CL10B472KC8WPN
+CL10B682KB8WPN
+CL10B682KC8WPN
+CL10B103KB8WPN
+CL10B103KC8WPN
+CL10B153KB8WPN
+CL10B223KB8WPN
+CL10B333KA8WPN
+CL10B333KB8WPN
+CL10B473KA8WPN
+CL10B473KB8WPN
+CL10B683KA8WPN
+CL10B683KB8WPN
+CL10B104KA8WPN
+CL10B104KB8WPN
+CL10B154KO8VPN
+CL10B154KA8VPN
+CL10B224KO8VPN
+CL10B224KA8VPN
+CL10B334KO8VPN
+CL10B334KA8VPN
+CL10B474KO8VPN
+CL10B474KA8VPN
+CL10B684KO8VPN
+CL10B105KO8VPN
+1.60 0.80
+220
+330
+470
+680
+1.0
+㎊
+㎊
+㎊
+㎊
+㎋
+1.0
+㎋
+1.5
+㎋
+1.5
+㎋
+2.2
+㎋
+2.2
+㎋
+3.3
+㎋
+3.3
+㎋
+4.7
+㎋
+4.7
+㎋
+6.8
+㎋
+6.8
+㎋
+10
+㎋
+10
+㎋
+15
+㎋
+22
+㎋
+33
+㎋
+33
+㎋
+47
+㎋
+47
+㎋
+68
+㎋
+68
+㎋
+100
+㎋
+100
+㎋
+150
+㎋
+150
+㎋
+220
+㎋
+220
+㎋
+330
+㎋
+330
+㎋
+470
+㎋
+470
+㎋
+680
+1.0
+㎋
+㎌
+Rated
+Voltage
+(Vdc)
+100
+100
+100
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+100
+50
+50
+25
+50
+25
+50
+25
+50
+25
+50
+16
+25
+16
+25
+16
+25
+16
+25
+16
+16
+Capacitance
+Tolerance
+Thickness
+Max.(mm)
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+0.90
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+===== page 67 =====
+Product Lineup (Automotive Capacitors-X7R)
+1
+Part Number CL21B102KC6WPN
+Size L x W
+(mm)
+Capacitance
+1.0
+㎋
+Rated
+Voltage
+(Vdc)
+100
+Capacitance
+Tolerance
+Thickness
+Max.(mm)
+2
+CL21B152KC6WPN
+1.5
+㎋
+100
+3
+CL21B222KC6WPN
+2.2
+㎋
+100
+4
+CL21B332KC6WPN
+3.3
+㎋
+100
+5
+CL21B472KC6WPN
+4.7
+㎋
+100
+6
+CL21B682KC6WPN
+6.8
+㎋
+100
+7
+CL21B103KC6WPN
+10
+㎋
+100
+8
+CL21B153KC6WPN
+15
+㎋
+100
+9
+CL21B223KC6WPN
+22
+㎋
+100
+10
+CL21B333KCCWPN
+33
+㎋
+100
+11
+CL21B473KCCWPN
+47
+㎋
+100
+12
+CL21B683KCCWPN
+68
+㎋
+100
+13
+CL21B104KBFWPN
+100
+㎋
+50
+14
+CL21B104KBCWPN
+100
+㎋
+50
+15
+CL21B104KCFWPN
+100
+㎋
+100
+16
+CL21B104KCCWPN
+100
+㎋
+100
+17
+CL21B154KAFVPN
+2.00 1.25
+150
+㎋
+25
+10%
+18
+CL21B154KBFVPN
+150
+㎋
+50
+10%
+19
+CL21B224KAFVPN
+220
+㎋
+25
+10%
+20
+CL21B224KBFVPN
+220
+㎋
+50
+10%
+21
+22
+CL21B334KAFVPN
+CL21B334KBFVPN
+330
+330
+㎋
+㎋
+25
+50
+10%
+10%
+23
+CL21B474KOFVPN
+470
+㎋
+16
+10%
+24
+CL21B474KAFVPN
+470
+㎋
+25
+10%
+25
+CL21B474KBFVPN
+470
+㎋
+50
+10%
+26
+CL21B684KOFVPN
+680
+㎋
+16
+10%
+27
+CL21B684KAFVPN
+680
+㎋
+25
+10%
+28
+CL21B105KOFVPN
+1.0
+㎌
+16
+29
+CL21B105KAFVPN
+1.0
+㎌
+25
+30
+CL21B225KPFVPN
+2.2
+㎌
+10
+31
+CL21B225KOFVPN
+2.2
+㎌
+16
+32
+CL21B335KPQVPN
+3.3
+㎌
+10
+33
+CL21B475KPQVPN
+4.7
+㎌
+10
+1
+CL31B104KBPWPN
+100
+㎋
+50
+2
+CL31B104KBCVPN
+100
+㎋
+50
+3
+CL31B154KBPWPN
+150
+㎋
+50
+4
+CL31B224KBPWPN
+220
+㎋
+50
+5
+CL31B334KBHWPN
+330
+㎋
+50
+6
+CL31B474KBHWPN
+470
+㎋
+50
+7
+CL31B684KBHWPN
+680
+㎋
+50
+8
+CL31B105KAPWPN
+1.0
+㎌
+25
+9
+CL31B105KBHWPN
+1.0
+㎌
+50
+3.20 1.60
+10
+CL31B155KAHVPN
+1.5
+㎌
+25
+11
+CL31B155KBHVPN
+1.5
+㎌
+50
+12
+CL31B225KOHVPN
+2.2
+㎌
+16
+13
+CL31B225KAHVPN
+2.2
+㎌
+25
+14
+CL31B225KBHVPN
+2.2
+㎌
+50
+15
+CL31B335KOHVPN
+3.3
+㎌
+16
+16
+CL31B335KAHVPN
+3.3
+㎌
+25
+17
+CL31B475KOHVPN
+4.7
+㎌
+16
+18
+CL31B475KAHVPN
+4.7
+㎌
+25
+19
+CL31B685KOHVPN
+6.8
+㎌
+16
+20
+CL31B106KOHVPN
+10.0
+㎌
+16
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+10%
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.70
+0.95
+0.95
+0.95
+1.35
+0.95
+1.35
+0.95
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+1.35
+10%
+1.35
+10%
+1.35
+10%
+1.35
+10%
+1.35
+10%
+1.40
+10%
+1.40
+10%
+1.25
+10%
+1.00
+10%
+1.25
+10%
+1.25
+10%
+1.80
+10%
+1.80
+10%
+1.80
+10%
+1.25
+10%
+1.80
+10%
+1.80
+10%
+1.80
+10%
+1.80
+10%
+1.80
+10%
+1.80
+10%
+1.80
+10%
+1.80
+1.80
+10%
+1.80
+10%
+1.80
+1
+CL32B226KOJVPN
+3.20 2.50
+22
+㎌
+16
+10%
+10%
+1.80
+2.70
+※ mark means packaging code. If you want to learn the code or quantity in detail, please see p74.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+66
+67
+===== page 68 =====
+Reliability Test Condition (Automotive Capacitors)
+No
+1
+2
+High Temperature
+Exposure
+3
+Temperature
+Cycling
+4
+5
+Moisture Resistance
+Item
+Pre-and Post-Stress
+Electrical Test
+Appearance
+Capacitance
+Change
+CLASS Ⅰ
+CLASSⅡ
+Q
+CLASS Ⅰ
+Tan
+CLASSⅡ
+IR
+Appearance
+Capacitance
+Change
+CLASS Ⅰ
+CLASSⅡ
+Q
+CLASS Ⅰ
+Tan
+CLASSⅡ
+IR
+Destructive Physical
+Analysis
+Appearance
+Capacitance
+Change
+CLASSⅠ
+CLASSⅡ
+Q
+CLASSⅠ
+Tan
+CLASSⅡ
+IR
+Performance
+Within 2.5% or 0.25 ,
+(Whichever is larger)
+Within 10%
+Capacitance 30㎊
+(Whichever is smaller)
+No abnormal exterior appearance
+㎊
+: Q 1,000
+( C : Capacitance)
+Rated Voltage 25V : 0.03 max
+More than 10,000 or 500
+30㎊: Q 400 20 C
+16V : 0.05 max
+10V : 0.075 max
+*1)
+No abnormal exterior appearance
+Within 2.5% or 0.25pF,
+(Whichever is larger)
+Within 10%
+Capacitance 30㎊: Q 1,000
+30㎊: Q 400 20 C
+( C : Capacitance)
+Rated Voltage 25V : 0.03 max
+16V : 0.05 max
+10V : 0.075max
+More than 10,000 or 500
+㏁ ㏁ ㎌
+*1)
+*1)
+(Whichever is smaller)
+No defects or abnormalities
+No abnormal exterior appearance
+Within 2.5% or 0.25pF,
+(Whichever is larger)
+Within 12.5%
+Capacitance 30㎊: Q 350
+10 Capacitance 30㎊: Q 275 (5/2) C
+Capacitance 10㎊: Q 200 10 C
+( C : Capacitance)
+Rated Voltage 25V : 0.03 max
+16V : 0.05 max
+10V : 0.075max
+More than 10,000 or 500
+㏁ ㏁ ㎌
+*1)
+*1)
+㏁ ㏁ ㎌
+(Whichever is smaller)
+*1)
+※*1) : Indicates typical specification. Please refer to individual specifications.
+Test Condition
+Unpowered, 1000hrs@T=125℃
+Measurement at 24 2hrs after test conclusion
+Initial Measurement
+Perform a heat treatment at 150 0/ 10℃ for 1hr after
+soldering process. And then let sit for 24 2hrs at room
+temperature. Perform the initial measurement.
+Final Measurement
+Let sit for 24 2hrs at room temperature after test conclusion,
+then measure.
+1000Cycles
+Initial Measurement
+Perform a heat treatment at 150 0/ 10℃ for 1hr after
+soldering process. And then let sit for 24 2hrs at room
+temperature. Perform the initial measurement.
+Final Measurement
+Let sit for 24 2hrs at room temperature after test conclusion,
+then measure.
+Measurement at 24 2hrs after test conclusion
+Step
+1
+2
+3
+4
+Temperature(℃)
+Min. operating
+Temp. 2
+25 2
+Max. operating
+Temp. 2
+25 2
+Time(min.)
+15 3
+1
+15 3
+1
+Per EIA 469
+10Cycles, t=24hrs/cycle
+Heat (25~65℃) and humidity (80~98%), Unpowered
+measurement at 24 2hrs after test conclusion
+80
+75
+70
+65
+60
+55
+50
+45
+40
+35
+30
+25
+20
+15
+10
+5
+90~100%
+RH
+90~100%
+RH
+90~100%
+RH
+80~100%
+RH
+0 0 1 2 3 4 5 6 7 8 9 10 1112 13 14 15 16 17 18 19 20 21 22 23 24
+Time[Hours]
+===== page 69 =====
+7
+High Temperature
+Operating Life
+10
+No
+Item Performance
+Test Condition
+Appearance
+Capacitance
+Change
+CLASS Ⅰ
+CLASSⅡ
+6
+Biased Humidity
+Q
+CLASS Ⅰ
+8
+9
+Tan
+CLASSⅡ
+IR
+Appearance
+Capacitance
+Change
+CLASS Ⅰ
+CLASSⅡ
+Q
+CLASS Ⅰ
+Tan
+CLASSⅡ
+IR
+External Visual
+Physical Dimensions
+Appearance
+Capacitance
+Change
+CLASS Ⅰ
+CLASSⅡ
+Q
+CLASS Ⅰ
+Tan
+CLASSⅡ
+IR
+No abnormal exterior appearance
+1000hrs 85℃/85%RH, Rated Voltate and 1.3~1.5V,
+(add 100kohm resistor)
+Within 2.5% or 0.25pF,
+(Whichever is larger)
+Initial Measurement
+Perform a heat treatment at 150 0/ 10℃ for 1hr after
+Within 12.5%
+soldering process. And then let sit for 24 2hrs at room
+Capacitance 30㎊: Q 200
+30㎊: Q 100 (10/3) C
+( C : Capacitance)
+temperature. Perform the initial measurement.
+Final measurement
+Perform a heat treatment at 150 0/ 10℃ for 1hr
+after soldering process. And then let sit for 24 2hrs at room
+Rated Voltage 25V : 0.035 max
+16V : 0.05 max
+10V : 0.075max
+temperature. Perform the initial measurement.
+Perform the initial measurement.
+*1)
+Measurement at 24 2hrs after test conclusion
+More than 500 or 25
+(Whichever is Smaller)
+No abnormal exterior appearance
+Within 3.0% or 0.3pF,
+(Whichever is larger)
+Within 12.5%
+Capacitance 30㎊: Q 350
+10㎊: Q 275 (5/2) C
+( C : Capacitance)
+Rated Voltage 25V : 0.035 max
+More than 1,000 or 50
+㏁ ㏁ ㎌
+The charge/discharge current is less than 50mA
+*1)
+1000hrs @ TA=125℃, 200% Rated Voltage,*2)
+Initial Measurement
+Perform a heat treatment at 150 0/ 10℃ for 1hr after
+soldering process. And then let sit for 24 2hrs at room
+temperature. Perform the initial measurement.
+Final measurement
+Perform a heat treatment at 150 0/ 10℃ for 1hr after
+10㎊: Q 200 10 C
+soldering process. And then let sit for 24 2hrs at room
+temperature. Perform the initial measurement.
+Perform the initial measurement.
+Measurement at 24 2hrs after test conclusion
+16V : 0.05 max
+10V : 0.075max
+The charge/discharge current is less than 50mA.
+*1)
+(Whichever is smaller)
+No abnormal exterior appearance Within the specified dimensions No abnormal exterior appearance
+Within 2.5% or 0.25pF,
+(Whichever is larger)
+Within 10%
+Capacitance 30㎊: Q 1,000
+30㎊: Q 400 20 C
+( C : Capacitance)
+Rated Voltage 25V : 0.025 max
+16V : 0.035 max
+More than 10,000 or 500
+㏁ ㏁ ㎌
+*1)
+10V : 0.05 max
+*1)
+㏁ ㏁ ㎌
+(Whichever is smaller)
+*1)
+Microscope (x10)
+Using the calipers
+Three shocks in each direction should be applied along
+3 mutually perpendicular axes of the test specimen (18 shocks)
+Peakvalue
+1,500G
+Duration
+0.5ms
+Wave
+Half sine
+Mechanical Shock
+Initial Measurement
+Perform a heat treatment at 150 0/ 10℃ for 1hr after
+soldering process. And then let sit for 24 2hrs at room
+temperature. Perform the initial measurement.
+Final measurement
+Let measure within 24hrs at room temperature after
+test conclusion.
+※*1) : Indicates typical specification. Please refer to individual specifications.
+*2) : Some of the parts are applicable in rated voltagex150%, Please refer to individual specifications.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+68
+69
+===== page 70 =====
+No
+Item Performance
+11
+Vibration
+12
+Resistance to
+Solder Heat
+13
+Thermal Shock
+14
+ESD
+Appearance
+Capacitance
+CLASS Ⅰ
+Change
+CLASSⅡ
+Q
+CLASS Ⅰ
+Tanδ
+CLASSⅡ
+IR
+Appearance
+Capacitance
+CLASS Ⅰ
+Change
+CLASSⅡ
+Q
+CLASS Ⅰ
+Tanδ
+CLASSⅡ
+IR
+Appearance
+Capacitance
+CLASS Ⅰ
+Change
+CLASSⅡ
+Q
+CLASS Ⅰ
+Tanδ
+CLASSⅡ
+IR
+Appearance
+Capacitance
+CLASS Ⅰ
+Change
+CLASSⅡ
+Q
+CLASS Ⅰ
+Tanδ
+CLASSⅡ
+IR
+No abnormal exterior appearance
+Within±2.5% or 0.25pF,
+(Whichever is larger)
+Within ±10%
+Capacitance ≥30㎊: Q ≥1,000
+＜30㎊: Q ≥400+20×
+C
+( C : Capacitance)
+Rated Voltage ≥ 25V : 0.025 max
+≥ 16V : 0.035 max
+≥
+10V : 0.05max
+*1)
+More than 10,000 or 500
+㏁ ㏁
+(Whichever is smaller)
+×㎌
+*1)
+No abnormal exterior appearance
+Within ±2.5% or 0.25pF,
+(Whichever is larger)
+Within ± 10%
+Capacitance ≥ 30㎊: Q ≥1,000
+＜ 30㎊: Q ≥400+20 × C
+(C : Capacitance)
+Rated Voltage ≥ 25V : 0.025 max
+≥ 16V : 0.035 max
+≥ 10V : 0.05max
+*1)
+More than 10,000 or 500
+㏁ ㏁
+(Whichever is smaller)
+×㎌
+*1)
+No abnormal exterior appearance
+Within ±2.5% or 0.25pF,
+(Whichever is larger)
+Within ± 10%
+Capacitance ≥30㎊: Q ≥1,000
+＜30㎊: Q ≥400+20× C
+(C : Capacitance)
+Rated Voltage ≥ 25V : 0.025 max
+≥ 16V : 0.035 max
+≥ 10V : 0.05max
+*1)
+More than 10,000 or 500
+㏁ ㏁
+(Whichever is smaller)
+×㎌
+*1)
+No abnormal exterior appearance
+Within±2.5% or 0.25pF,
+(Whichever is larger)
+Within ±10%
+Capacitance ≥ 30㎊: Q ≥1,000
+＜ 30㎊: Q ≥400+20× C
+(C : Capacitance)
+Rated Voltage ≥ 25V : 0.025 max
+≥ 16V : 0.035 max
+≥ 10V : 0.05max
+*1)
+More than 10,000 or 500
+㏁ ㏁
+(Whichever is smaller)
+×㎌
+*1)
+※*1) : Indicates typical specification. Please refer to individual specifications.
+Test Condition
+5g's for 20min., 12cycles each of 3 orientations,
+Use 8" ×
+5" PCB 0.031" Thick 7 secure points on one long side
+and 2 secure points at corners of opposite sides. Parts mounted
+㎐
+within 2" from any secure point. Test from 10~2000 .
+Initial Measurement
+Perform a heat treatment at 150+ 0/-10℃ for 1hr after
+soldering process. And then let sit for 24±2hrs at room
+temperature. Perform the initial measurement.
+Final measurement
+Let measure within 24hrs at room temperature after
+test conclusion.
+Solder pot : 260±5℃ , 10± 1sec.
+Initial Measurement
+Perform a heat treatment at 150+ 0/-10℃ for 1hr after
+soldering process. And then let sit for 24±2hrs at room
+temperature. Perform the initial measurement.
+Final Measurement
+Let sit for 24±2hrs at room temperature after test conclusion,
+then measure.
+-55℃/+125℃
+Note: Number of cycles required-300,
+Maximum transfer time-20 sec,
+Dwell time-15min. Air-Air
+AEC-Q200-002
+Initial Measurement
+Perform a heat treatment at 150+ 0/-10℃ for 1hr after
+soldering process. And then let sit for 24±2hrs at room
+temperature. Perform the initial measurement.
+Final measurement
+Perform a heat treatment at 150+ 0/-10℃ for 1hr after
+soldering process. And then let sit for 24±2hrs at room
+temperature. Perform the initial measurement.
+Perform the initial measurement.
+===== page 71 =====
+No
+15
+16
+Electrical
+Characterization
+17
+Board Flex
+Terminal
+Strength(SMD)
+Item
+Solderability
+Capacitance
+Q
+CLASSⅠ
+Tanδ
+CLASSⅡ
+CLASSⅠ
+IR@25℃
+CLASSⅡ
+CLASSⅠ
+IR@125℃
+CLASSⅡ
+Dielectric Strength
+Appearance
+CLASSⅠ
+Capacitance
+Change
+CLASSⅡ
+Appearance
+CLASSⅠ
+Capacitance
+Change
+CLASSⅡ
+18
+19
+20
+Capacitance
+Temperature
+Characteristics
+Beam Load
+Capacitance
+Change
+Temperature
+Coefficient
+Capacitance
+Drift
+CLASSⅠ
+CLASSⅡ
+CLASSⅠ
+CLASSⅠ
+Performance
+95% of the terminations is to be soldered
+evenly and continuously
+Within specified tolerance
+Capacitance ≥30㎊: Q ≥1,000
+＜30㎊: Q ≥400+20×C
+( C: Capacitance)
+Rated Voltage≥ 25V : 0.025 max
+≥ 16V : 0.035 max
+≥ 10V : 0.05max
+*1)
+More than 100,000 or 1,000
+㏁ ㏁
+(Whichever is smaller)
+×㎌
+More than 10,000 or 500
+㏁ ㏁
+(Whichever is smaller)
+×㎌
+More than 10,000 or 100
+㏁ ㏁
+(Whichever is smaller)
+×㎌
+More than 1,000 or 10
+㏁ ㏁
+×㎌
+(Whichever is smaller)
+No dielectric breakdown or mechanical
+breakdown
+No abnormal exterior appearance
+Within ±5.0% or 0.5pF,
+(Whichever is larger)
+Within ±10%
+No abnormal exterior appearance
+Within ±2.5% or 0.25pF,
+(Whichever is larger)
+Within ±10%
+Destruction value should be exceed
+Chip Length 2.5
+≤ ㎜
+＜
+a) Chip Thickness 0.5 : 20N
+㎜
+≤
+㎜
+b) Chip Thickness 0.5 : 8N
+Chip Length ≥
+3.2
+㎜
+a) Chip Thickness ≥1.25 ㎜
+: 54.5N
+b) Chip Thickness＜1.25 : 15N
+㎜
+0±30 ppm/℃
+Within ±15%
+0±30 ppm/℃
+Within ±0.2% or 0.05pF,
+(Whichever is larger)
+Test Condition
+a) Preheat at 155℃for 4 hrs, Immerse in solder for 5s at 235±5℃
+b) Steam aging for 8 hrs, Immerse in solder for 5s at 235±5℃
+c) Steam aging for 8 hrs, Immerse in solder for 120s at 260±
+5℃
+solder : a solution ethanol and rosin
+The Capacitance /D.F. should be measured at 25℃,
+*A capacitor prior to measuring the capacitance is heat
+treated at 150+0/-10℃ and maintained in ambient air for
+24±2hrs.
+Class
+ClassⅠ
+ClassⅡ
+Capacitance
+Frequency
+1000pF
+↓
+± ㎒
+1 10%
+1000pF
+↑
+1 10%
+㎑
+±
+10
+㎌
+↓
+1 10%
+㎑
+±
+10
+↑
+㎌ ㎐
+±
+120 20%
+Vrms
+0.5~5Vrms
+±
+1.0 0.2Vrms
+±
+1.0 0.2Vrms
+±
+0.5 0.1Vrms
+Initial measurement
+Perform a heat treatment at 150+0/-10℃ for one hour after
+soldering process. And then let sit for 24±2hrs at room
+temperature. Perform the initial measurement.
+I.R. should be measured with a DC voltage not exceeding
+Rated Voltage @25℃, @125℃for 60~120 sec.
+Dielectric Strength : 250% of the rated voltage for 1~5 seconds
+The charge/discharge current is less than 50mA.
+Bending to the limit for 60 seconds
+Limit : ClassⅠ-3mm
+Class Ⅱ- 3mm
+The figure indicates typical specification.
+Please refer to individual specifications
+Initial Measurement
+Perform a heat treatment at 150+0/-10℃ for 1hr after
+soldering process. And then let sit for 24±2hrs at room
+temperature. Perform the initial measurement.
+Final measurement
+Let measure within 24hrs at room temperature after test
+conclusion.
+18N, for 60±1 sec.
+* 0603(1608) -10N,
+0402(1005) -2N
+Initial Measurement
+Perform a heat treatment at 150+0/-10℃ for 1hr after
+soldering process. And then let sit for 24±2hrs at room
+temperature. Perform the initial measurement.
+Final measurement
+Let measure within 24hrs at room temperature after test
+conclusion.
+Beam speed
+≤
+Chip Length 2.5 , 0.5±0.05 /sec
+㎜
+㎜
+Chip Length ≥3.2 , 2.5±0.25 /sec
+㎜
+㎜
+Step Temperature(℃)
+1
+2
+3
+4
+5
+25 ±2
+Min. Operating Temp. ±2
+25 ±2
+Max. Operating Temp. ±2
+25 ±2
+※*1) : Indicates typical specification. Please refer to individual specifications.
+*If you want more detaiedl imformation, Please Visit Samsung Electro-mechanics website ( www.semlcr.com )
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+70
+71
+===== page 72 =====
+Packaging
+Specifications
+Cardboard Paper Tape(4mm)
+Feeding Hole
+A
+B
+t
+P0
+Chip inserting Hole
+P2
+D
+E
+F W
+P1
+Unit: inch(mm)
+Symbol
+A B W F E P1 P2 P0 D t
+Type
+Dim ension
+0504
+(1410)
+0603 0306
+(1608) (0816)
+0805 0508
+(2012) (1220)
+1206 0612
+(3216) (1632)
+1.3
+±0.2
+1.1
+±0.2
+1.6
+±0.2
+2.0
+±0.2
+1.7
+±0.2
+1.9
+±0.2
+2.4
+±0.2
+3.6
+±0.2
+8.0
+±0.3
+3.5
+±0.05
+1.75
+±0.1
+4.0
+±0.1
+2.0
+±0.05
+4.0
+±0.1
+Ø1.5
++ 0 . 1/- 0
+1.1
+Below
+Cardboard Paper Tape(2mm)
+Feeding Hole
+A
+B
+t
+P0
+Chip inserting Hole
+P2
+D
+E
+F W
+P1
+Unit: inch(mm)
+Symbol
+Type
+A B W F E P1 P2 P 0 D t
+Dim ension
+01005
+(0402)
+0201
+(0603)
+0402
+(1005)
+0204
+(0510)
+0.25
+±0.02
+0.38
+±0.03
+0.62
+±0.05
+0.45
+±0.02
+0.68
+±0.03
+1.12
+±0.05
+0.62
+1.12
++ 0.05
++ 0.05
+/- 0.10
+0.10
+/-
+8.0
+±0.3
+3.5
+±0.05
+1.75
+±0.1
+2.0
+±0.05
+2.0
+±0.05
+4.0
+±0.1
+Ø1.5
++ 0.1
+/-
+0.03
+0.25
+±0.02
+0.37
+±0.03
+0.37
+±0.05
+0.60
+±0.05
+0.37
+±0.03
+===== page 73 =====
+Embossed Plastic Tape
+Feeding Hole
+A
+t1
+t0
+B
+P0
+Chip Inserting Hole
+P2
+P1
+D
+E
+F W
+Unit: inch(mm)
+Symbol
+A B W F E P1 P2 P0 D t1 t0
+Type
+Dimension
+01005
+(0402)
+0603
+(1608)
+0805
+(2012)
+1206
+(3216)
+1210
+(3225)
+1808
+(4520)
+1812
+(4532)
+2220
+(5750)
+0204
+(5010)
+0306
+(0816)
+0508
+(1220)
+0612
+(1632)
+0.25
+±0.02
+1.05
+±0.15
+1.45
+±0.2
+1.9
+±0.2
+2.8
+±0.2
+2.3
+±0.2
+3.6
+±0.2
+5.5
+±0.2
+0.62
++ 0.05
+/- 0.10
+1.1
+±0.2
+1.45
+±0.2
+2.0
+±0.2
+0.45
+±0.02
+1.9
+±0.15
+2.3
+±0.2
+3.5
+±0.2
+3.6
+±0.2
+4.9
+±0.2
+4.9
+±0.2
+6.2
+±0.2
+1.12
++ 0.05
+- /0.10
+1.9
+±0.2
+2.3
+±0.2
+3.6
+±0.2
+4.0
+±0.05
+8.0
+±0.3
+12.0
+±0.3
+0.8
+±0.3
+1.8
+±0.02
+0.9
+±0.05
+3.5
+±0.05
+5.60
+±0.05
+3.5
+±0.05
+1.75
+±0.1
+1.0
+±0.02
+4.0
+±0.1
+8.0
+±0.1
+4.0
+±0.1
+1.0
+±0.02
+2.0
+±0.04
+2.0
+±0.05
+4.0
+±0.1
+Ø0.8
+±0.04
+0.25
+±0.02
+Ø1.5
++ 0.1/
+- 0.03
+2.9
+max
+3.8
+max
+2.5
+max
+0.5
+max
+0.6
+Below
+Peeling off of Cover Tape
+•10 g.f≤ Peel off force ≤70 g.f
+Cover Tape’s Pulling Strength
+Cover Tape
+300mm / min
+Paper or Plastic Tape
+165~180。
+Unreeling Direetion
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+72
+73
+===== page 74 =====
+Taping Size
+Empty Section 200mm Packed Part
+Empty Section 280mm
+Loading Section
+240mm
+END
+Start
+•The chip is only use for identifying the label and packaged products.
+Please don’t use the chip.
+Unit: kpcs
+Quantity & Packing Code
+Cardboard Paper Type Embossed Plastic Type
+Size T code
+01005(0402)
+0201(0603)
+0402(1005)
+0504(1410)
+0603(1608)
+0604(1610)
+0805(2012)
+1206(3216)
+1210(3225)
+1808(4520)
+1812(4532)
+2220(5750)
+2
+3
+3
+5
+8
+5
+8
+D
+A, C
+E, F, Q
+C
+E, F, P
+H
+9, D, C, O
+E, F, M
+H, T
+I, U
+J, V
+S
+F
+F, H, I
+L, J
+H, I, J
+C
+(7”reel)
+20
+10
+10
+10
+4
+4
+4
+-
+4
+-
+4
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+8
+(7”reel)
+-
+-
+-
+8
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+H
+(7”reel)
+-
+15
+15
+15
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+O
+(10”reel)
+-
+30
+30
+30
+10
+10
+10
+-
+10
+-
+10
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+D
+L
+(13”reel)
+(13”reel)
+100
+50
+50
+-
+50
+50
+10
+10
+10
+-
+10
+-
+10
+-
+-
+-
+40
+15
+-
+15
+-
+15
+-
+15
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+E
+(7”reel)
+50
+-
+-
+-
+-
+-
+3
+3
+-
+2
+-
+2
+2
+2
+2
+2
+2
+1
+2
+2
+1
+-
+-
+G
+(7”reel)
+-
+-
+-
+-
+-
+-
+-
+-
+-
+3
+-
+3
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+F
+(13”reel)
+-
+-
+-
+-
+-
+-
+-
+10
+-
+10
+-
+10
+8
+10
+10
+8
+4
+4
+8
+-
+4
+2
+2
+S
+(10”reel)
+-
+-
+-
+-
+-
+-
+-
+6
+-
+6
+-
+6
+4
+-
+-
+4
+-
+-
+-
+-
+-
+-
+-
+===== page 75 =====
+Reel Dimensions
+E
+C
+Symbol
+7" Reel
+10" Reel
+13" Reel
+Tape Width A B C D
+8mm
+12mm
+8mm
+12mm
+8mm
+12mm
+Ø180+0/-3
+Ø60±1.0
+Ø13±0.3
+Ø180+0/-3
+Ø60+1/-0
+Ø13±0.3
+Ø258+0/-3
+Ø80+1/-0
+Ø13±0.3
+Ø258+0/-3
+Ø80+1/-0
+Ø13±0.3
+Ø330±2.0
+Ø80±1.0
+Ø13±0.3
+Ø330±2.0
+Ø80±1.0
+Ø13±0.3
+Unit: mm
+4±0.2
+4±0.2
+4±0.2
+4±0.2
+4±0.2
+4±0.2
+D
+C B
+t
+A
+W
+Symbol
+7" Reel
+10" Reel
+13" Reel
+Tape Width E W t
+8mm
+12mm
+8mm
+12mm
+8mm
+12mm
+2.0±0.5
+2.0±0.5
+2.0±0.5
+2.0±0.5
+2.0±0.5
+2.0±0.5
+9±0.5
+13±0.5
+9±0.5
+13±0.5
+9±0.5
+13±0.5
+1.2±0.2
+1.2±0.2
+1.8±0.2
+1.8±0.2
+2.2±0.2
+2.2±0.2
+Bulk Case Packaging
+•Bulk case packaging can reduce the stock space and transportation costs.
+•The bulk feeding system can increase the productivity.
+•It can eliminate the components loss.
+A
+B
+T
+C
+D
+E
+W
+F
+G
+H
+L
+I
+Unit: mm
+Symbol
+A B T C D E
+8.8±0.1
+Dimension 6.8±0.1 3.0+0.2/-0
+12±0.1
+1.5+0.1/- 0
+2+0/- 0.1
+Symbol
+F W G H L I
+Dimension 36+0/- 0.2
+31.5+0.2/- 0 5±0.35
+19±0.35
+7±0.35
+110±0.7
+•QUANTITY
+Unit: inch(mm) and pcs
+0805(2012)
+Size
+0402(1005)
+0603(1608)
+T≤0.85mm
+T≥1.0mm
+Quantity
+50,000
+10,000 or 15,000
+10,000
+5,000
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+74
+75
+===== page 76 =====
+Application Manual for Surface Mounting
+1.Storage of products
+1-1. Storage Environment
+Tape packing materials are designed to withstand long-term storage, but they will degrade more rapidly in the presence of high
+temperature or high humidity, Therefore, the products must be stored in an ambient 5~40℃with a relative humidity of 20~70%.
+Allowable storage period is within 6 months from the outgoing date of delivery.
+1-2. Corrosive Gases
+Since sulfur and chlorine may degrade the solderability of the end termination, it is important to store the capacitors in an
+environment free of these gases
+1-3. Temperature Fluctuations
+Since dew condensation may occur by the differences in temperature when the products are taken out of storage, it is
+important to maintain a temperature-controlled environment.
+2.Design of Solder Land Pattern
+When designing printed circuit boards, the shape and size of the solder lands must allow for the proper amount of solder on
+the capacitor. The amount of solder at the end terminations has a direct effect on the
+probability that the chip will crack. The greater amount of solder, the larger amount of stress on the chip, and the more likely
+that it will break. Use the following illustrations as guidelines for proper Solder land design.
+Recommendation of solder Land Shape and Size
+Solder
+Land
+Solder Resist
+w b
+2 / 3W < b < W
+a
+Solder Resist
+T
+2 / 3T < a < T
+3.Adhesives
+MLCCs generally require the use of an adhesive to position the chips to the circuit board prior to soldering.
+3-1. Requirements for Adhesives
+They must have enough adhesion so that the chips will not fall off or move during the handling of the circuit board.
+They must maintain their adhesive strength when exposed to soldering temperatures.
+They should not spread or run when applied to the circuit board.
+They should have a long pot life.
+They should harden quickly.
+They should not corrode the circuit board or chip material.
+They should be a good insulator.
+They should be non-toxic, and not produce harmful gases, nor be harmful when touched.
+3-2. Application Method
+It is important to use the proper amount of adhesive. Too little will cause poor adhesion to the circuit board, and too much may
+strain theconductor pattern, thereby causing defective soldering. The following illustrations show the proper quantity of adhesive.
+Land
+a
+Solder Resist
+a
+b
+Unit: mm
+PCB
+Type
+a
+b
+c
+21 31
+0.2min
+70~100 μ m
+>0
+0.2min
+70~100μ m
+>0
+c c
+3-3. Adhesive hardening Characteristics
+To prevent oxidation of the terminations, the adhesive must harden at 160℃ or less, within 2 minutes or less.
+===== page 77 =====
+4. Mounting
+4-1. Mounting Head Pressure
+Excessive pressure will cause chip capacitors to crack. The pressure between nozzle and chip capacitor will be 300g maximum during mounting.
+4-2. Bending Stress
+Bending of printed circuit board by mounting head when double-sided circuit boards are used, chip capacitors first are mounted and soldered onto
+one side of the board. When the capacitors are mounted onto the other side, it is important to support the board as shown in the illustration.
+If the circuit board is not supported, it may bend, causing the already-installed capacitors to crack.
+nozzle
+force
+support pin
+5. Flux
+Although highly-activated flux gives better solderability, substances which increase activity may also degrade the insulation of the chip
+capactiors, To avoid such degradation, it is recommended that a mildly activated rosin flux ( less than 0.2% chlorine ) be used
+.
+6. Soldering
+Since a multilayer ceramic chip capacitor comes into direct contact with melted solder during soldering, it is exposed to potentially mechanical
+stress caused by the sudden temperature change. The capacitor may also be subject to silver migration, and to contamination by the flux.
+Because of these factors, soldering technique is critical.
+6-1. Soldering Methods
+Method
+Classification
+· Overall heating
+Reflow slodering
+· Infrared rays
+· Hot plate
+· VPS (Vapor phase)
+· Air heater
+· Laser
+· Light beam
+Flow slodering
+6-2. Soldering Profile
+· Local heating
+· Single wave
+· Double wave
+To avoid the crack problem by sudden temperature change, follow the temperature profile in the adjacent graph.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+76
+77
+===== page 78 =====
+6-2-1 Pb-Free (Sn 100%) Plating
+REFLOW SOLDERING
+Soldering
+Temp.(℃)
+217℃
+200℃
+150℃
+SolderingTemp.
+℃
+( )
+Pre-heating
+260+0/-5℃
+10 sec. max.
+Gradual Cooling
+in the air
+①
+②
+Time(sec.)
+Pre-heating Time
+( , sec.)
+①
+Soldering Time
+( , sec.)
+②
+260+
+0/-5℃
+FLOW SOLDERING
+Soldering
+Temp.(℃)
+Pre-heating
+Temp.(℃
+)
+0 6
+0 2 1 ~
+60
+150~
+Pre-heating
+260±3℃
+5 sec. max.
+Gradual Cooling
+in the air
+△T
+℃
+△T ( )
+≤150
+(1206 and below size)
+SOLDER IRON(Hand Soldering)
+Variation of
+Soldering
+Temp.( )
+℃ ℃
+Temp( )
+Pre-heating
+Time(sec.)
+① ②
+Soldering Temp.
+( )
+℃
+260±3
+③
+Time(sec.)
+Pre-heatingTime
++
+( , sec.)
+① ②
+SolderingTime
+③
+( , sec.)
+≥120 ≤5
+Condition of Iron Facilities
+Soldering
+Time(sec.)
+Cooling
+Time(sec.)
+Wattage Tip
+Diameter
+Soldering
+Time
+△T≤130
+300±10℃ max.
+≥60 sec. ≤4 sec. - 20W max. 3mm max. 4 sec max.
+※
+Caution - Iron tip should not contact with ceramic body directly
+===== page 79 =====
+6-3. Manual Soldering
+Manual soldering can pose a great risk of creating thermal cracks in chip capacitors. The hot soldering iron tip comes into direct contact with the end
+terminations, and operator
+’ s carelessness may cause the tip of the soldering iron to come into direct contact with the ceramic body of the capacitor.
+Therefore the soldering iron must be handled carefully, and close attention must be paid to the selection of the soldering iron tip and to temperature
+control of the tip.
+6-4. Amount of Solder
+Too much Solder
+Cracks tend to occur
+due to large stress.
+Not enough solder
+Weak holding force may cause
+bad connections or
+detaching of the capacitor
+6-5. Cooling
+Natural cooling using air is recommended. If the chips are dipped into solvent for cleaning, the temperature difference (△ T) must be less than 100℃
+6-6. Cleaning
+If rosin flux is used, cleaning usually is unnecessary. When strongly activated flux is used, chlorine in the flux may dissolve into some types of cleaning
+fluids, thereby affecting the chip capacitors. This means that the cleaning fluid must be carefully selected, and should always be new.
+7. Notes for Separating Multiple, Shared PC Boards
+A multi-PC board is separated into many individual circuit boards after soldering has been completed. If the board is bent or distorted
+at the time of separation, cracks may occur in the chip capacitors. Carefully choose a separation method that minimizes the bending
+of the circuit board.
+Part Numbering
+System
+Standard &
+High Capacitors
+Super Small Size
+Capacitors
+High-Q
+Capacitors
+Medium-High
+Voltage Capacitors
+Array Type
+Capacitors
+Low ESL
+Capacitors
+Reliability Test
+Condition
+Premium Capacitors
+for Automotive
+Applications
+Packaging
+Specification
+Application Manual
+for Surface Mounting
+78
+79
+===== page 80 =====
+Attention
+1. This catalogue is valid only to the products purchased either from us or through our official distri-
+butors.
+2. Product specifications included in this catalogue are effective as of Nov 1, 2015.
+Please be advised that they are standard product specifications for reference only.
+We may change, modify or discontinue the product specifications without notice at any time.
+So, you need to approve the product specifications before placing an order. Should you have any
+question regarding our product specifications, please contact our sales personnel or application
+engineers.
+3. We may modify or cease to produce the products listed in this catalogue without notice. Should
+you have any question, please contact our sales personnel or application engineers.
+4. Without obtaining our permission, you should not be allowed to reproduce, copy, use or transfer
+any content or information contained this catalogue in any manner whatsoever for any purpose.
+5. In no event, will we be responsible for any claim, dispute, damage or liability whatsoever arising
+from, relating to or in connection with your misuse of the products or/and information included in
+this catalogue.
+We will also not assume any responsibilities whatsoever for any claim, dispute, damage or liability
+with regards to the intellectual property rights or other related rights of ours or any third party as-
+sociated with your use of our products and/or information contained in this catalogue. Weexpres-
+sly disclaim that no license is granted regarding the aforementioned rights.
+6. Please note that the products in this catalogue are not designed or intended to use for the appoli-
+cations set forth below. So, if you intend to use the products in this catalogue for the applications
+listed below,you should contact our sales personnel or application engineers before using.
+Please be aware that any misuse of the products deviating from product specifications or informa-
+tion provided in this catalogue may cause a serious property damage or a personal injury.
+①Aerospace/Aviation equipment
+②Transportation equipment (vehicles, trains, ships, etc)
+③Medical equipment
+④Military equipment
+⑤Disaster prevention/crime prevention equipment
+⑥Any other applications with the same as or similar complexity or reliability to the applications set
+forth above.
+===== page 81 =====
+Certifications
+ISO/TS 16949 ISO 14001 OHSAS18001
+Sony Green Partner QC 080000 IECQ HSPM
+80
+81
+===== page 82 =====
+Quality System Certification status for each factory site
+Suwon
+Certification Busan
+(Korea)
+(Korea)
+Calamba
+(Philippines)
+ISO / TS 16949
+BSI
+TS 91430 - 000
+BSI
+TS 91430 - 001
+BSI
+TS 91430 - 005
+Date
+Validity
+2013-10-25
+~2016-10-24
+2013-08-08
+~2016-08-07
+2012-08-03
+~2015-08-02
+ISO 14001
+BSI
+EMS 599427
+BSI
+EMS 599427
+BSI
+EMS 77354
+Date
+Validity
+2013-06-25
+~2016-06-24
+2013-06-25
+~2016-06-24
+2012-07-13
+~2015-07-12
+OHSAS 18001
+BSI
+OHS 599428
+BSI
+OHS 599428
+BSI
+OHS 568723
+Date
+Validity
+2013-06-25
+~2016-06-24
+2013-06-25
+~2016-06-24
+2013-10-14
+~2016-10-13
+Sony Green Partner
+Date
+Validity
+2012-06-01
+~2014-05-31
+2012-06-01
+~2014-05-31
+2012-06-01
+~2014-05-31
+QC 080000
+UL
+KR-HSPM-1011
+UL
+KR-HSPM-1012
+UL
+PI-HSPM-1001
+Date
+Validity
+2013-06-17
+~2016-07-01
+2013-06-27
+~2016-07-19
+2013-06-27
+~2016-07-04
+Tianjin
+(China)
+BSI
+TS 91430 - 007
+2011-11-29
+~2014-11-28
+BSI
+EMS 585363
+2012-04-17
+~2015-04-16
+BSI
+OHS 585364
+2012-04-17
+~2015-04-16
+2012-06-01
+~2014-05-31
+UL
+PRC-HSPM-1767
+2013-07-08
+~2016-07-26
+Binhai
+(China)
+BSI
+TS 91430 - 007
+2011-11-29
+~2014-11-28
+BSI
+EMS 585363
+2012-04-17
+~2015-04-16
+BSI
+OHS 585364
+2012-04-17
+~2015-04-16
+2012-06-01
+~2014-05-31
+UL
+PRC-HSPM-1767-2
+2013-07-08
+~2016-07-26
+===== page 83 =====
+Note
+82
+83
+===== page 84 =====
+Passive components sales offices
+●Head office
+150,Meayoungro(Maetan-dong)
+Yeongtong-gu, Suwon-city,
+Gyeonggi province, Korea,443-743
+Tel : +82-31-210-5114
+Europe
+Tel : +82-31-210 -6328
+E-mail : james.pyun@samsung.com
+America
+Tel : +82-31-210 -6803
+E-mail : wesley.roh@samsung.com
+China
+Tel : +82-31-210-3476
+E-mail : james.h.lee@samsung.com
+Japan
+Tel : +82-31-210-6304
+E-mail : jdkim1@samsung.com
+Domestic
+Tel : +82-31-210-3692
+E-mail : jeongki.um@samsung.com
+●Manufacturing sites
+Suwon Plant(Korea)
+150,Meayoungro(Maetan-dong)
+Yeongtong-gu, Suwon-city,
+Gyeonggi province, Korea,443-743
+Tel : +82-31-210-5114
+Busan Plant (Korea)
+333,Noksan Sanupjoongro(Songjeong-
+dong,)Gangseo-gu, Busan, Korea,
+618-270
+Tel : +82-51-970-7114
+Tianjin Plant (China)
+27, Heiniucheng-Road,Tianjin,
+China 300210
+Tel : +86-22-2830-3333
+Binhai Plant(China)
+No 80 xiaqing road,
+TEDA west District, China
+Tel : +86-22-6686-3333
+Philippines Plant (Philippines)
+Block 5 Calamba Premiere Industrial Park
+Calamba City, Philippines
+Tel : +63-49-508-8311
+●Asia sales offices Shenzhen office
+46 F, New World Center, Yitian Road, Futian
+District,Shenzhen, China 518026
+Tel : +86-755-8608-5579
+E-mail : andy.li@samsung.com
+Shanghai office
+Rm. 1211, Shanghai International Trade
+CenterNo.2201 Yan An(W) Rd., Shanghai, China
+200335
+Tel : +86-21-2231-4341
+E-mail : koogi@samsung.com
+Beijing office
+'12/F China Merchants Tower No. 118, Jian Guo
+Lu, Chao Yang District, Beijing, China
+Tel : +86-10-6566-8100-6606
+E-mail : kiko.wang@samsung.com
+Qingdao Office
+Rm 1201. Growne Plaza Qingdao 76,
+Xiang Gang Zhong Rd, Qingdao,
+266071 China
+Tel : +86-532-85779102
+E-mail : zhengguo.cui@samsung.com
+Taipei Office
+9F-1, Np. 399 Ruey Kuang Rd., Neihu
+District, Taipei City, Taiwan, 114
+Tel : +886-2-2656-8350
+E-mail : kevin0130.wang@samsung.com
+Singapore office
+Samsung Electro-Mechanics Private LimitedÞ
+3 Church Street Samsung Hub #23-01
+Singapore 049483
+Tel : +65-6933-2630
+E-mail : alvin.koh@samsung.com
+Bangkok office
+24180 Wellgrow Industrial Estate, 93 Moo 5,
+Bangsamak A. Bangpakong, Chachoensao,
+Thailand
+Tel : +66-38-562-110
+E-mail : kyunghoon1.lee@samsung.com
+Japan office
+108-0075 Minato-ku Tokyo Kounan 2-16-4
+Shinagawa Grand Cnetral Tower 9F, Japan
+Tel : +81-3-6369-6452
+E-mail : hikota.suga@samsung.com
+All information indicated in this catalog is as of November. 2015
+* The specifications and designs contained herein may be subject to change without notice.
+●America sales office
+Irvine office
+3333 Michelson Drive, Suite 500, Irvine, CA
+92612, USA
+Tel : +1-949-797-8016
+E-mail : andrew.skelly@samsung.com
+San Jose office
+601, McCarthy Blvd., Tel : +1-408-544-4552
+E-mail : jay.pauer@samsung.com
+San Jose, CA 95035, USA
+Chicago office
+1870 West Winchester Rd, Suite 247,
+Libertyville IL 60048, USA
+Tel : +1-847-549-9424
+E-mail : sweety@samsung.com
+●Europe sales offices
+Frankfurt office
+Samsung, Haus, Am Kronberger Hang 6,
+D-65824 Schwalbach/Ts. Germany
+Tel : +49-6196-66-7255
+E-mail : frank.goebel@samsung.com
+London office
+KT130NY 2nd floor, No 5. No 5. The Heights,
+Brooklands, Weybridge Surrey, England
+Tel : +44-1932-826-811
+E-mail : river.lee@samsung.com
+Helsinki office
+02600, Lars Sonckin Kaari 14, Espoo, Finland
+Tel : +358-9-853-1132
+E-mail : jouni.riuttanen@samsung.com
+●Domestic Distributors
+Korchip Corporation
+359, Manan-ro, Manan-gu, Anyang-si,
+Gyeonggi-do, Korea
+Tel :+82-31-361-8100
+E-mail : parts@korchip.com
+SAMT
+315, Yeongdong-daero, Gangnam-gu, Seoul,
+Korea
+Tel : +82-2-3458-9000
+E-mail : info@isamt.com
+CHUNGMAC
+40-3, Gokseon-ro 49beon-gil, Gwonseon-gu,
+Suwon-si, Gyeonggi-do, Korea
+Tel : +82-31-234-2367
+E-mail : webmaster@chungmac.co.kr
+YOUNGDUK
+632, Seobusaet-gil, Geumcheon-gu, Seoul,
+Korea
+Tel : +82-2-2107-7860
+E-mail : dryblood@hanmail.net

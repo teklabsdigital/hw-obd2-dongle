@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "obd2_dongle")(type "KiCad")(uri "${KIPRJMOD}/obd2_dongle.kicad_sym")(options "")(descr "project symbols"))
+)

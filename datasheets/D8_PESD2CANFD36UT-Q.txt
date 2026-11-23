@@ -1,0 +1,549 @@
+
+===== page 1 =====
+PESD2CANFD36UT-Q
+ESD protection for in-vehicle networks
+15 September 2022 Product data sheet
+1. General description
+ESD protection device in a small SOT23 Surface-Mounted Device (SMD) plastic package,
+designed to protect two automotive in-vehicle network bus lines from the damage caused by
+ElectroStatic Discharge (ESD) and other transients.
+2. Features and benefits
+• Reverse stand-off voltage: VRWM = 36 V
+• Low clamping voltage: VCL= 48 V at IPP = 1 A
+• ESD protection up to 15 kV (IEC 61000-4-2)
+• Low capacitance: Cd = 4.3 pF
+• Qualified according to AEC-Q101 and recommended for use in automotive applications
+3. Applications
+ESD protection for in-vehicle network lines in automotive environments
+• 24 V board net / truck systems
+• CAN / CAN-FD
+• FlexRay
+• SENT
+4. Quick reference data
+Table 1. Quick reference data
+Symbol Parameter Conditions Min Typ Max Unit
+VRWM reverse standoff
+voltage
+Tamb = 25 °C - - 36 V
+IPPM rated peak pulse
+current
+tp = 8/20 µs [1] [2] - - 1.5 A
+VCL clamping voltage IPP = 16 A; tp = 100 ns; Tamb = 25 °C [3] [2] - 65 - V
+[1] According to IEC 61000-4-5.
+[2] [3] Measured from pin 1 or 2 to pin 3.
+Non-repetitive current pulse, Transmission Line Pulse (TLP); square pulse; ANSI / ESD STM5.5.1-2008
+===== page 2 =====
+Nexperia PESD2CANFD36UT-Q
+ESD protection for in-vehicle networks
+5. Pinning information
+Table 2. Pinning information
+Pin Symbol Description Simplified outline Graphic symbol
+1 K1 cathode (diode 1)
+3
+2 K2 cathode (diode 2)
+K1
+3 CC common cathode
+CC
+K2
+1 2
+SOT23
+006aaa155
+6. Ordering information
+Table 3. Ordering information
+Type number
+Package
+Name Description Version
+PESD2CANFD36UT-Q SOT23 plastic, surface-mounted package; 3 terminals; 1.9 mm
+pitch; 2.9 mm x 1.3 mm x 1 mm body
+SOT23
+7. Marking
+Table 4. Marking codes
+Type number Marking code[1]
+PESD2CANFD36UT-Q 8Y%
+[1] % = placeholder for manufacturing site code
+PESD2CANFD36UT-Q All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2022. All rights reserved
+Product data sheet 15 September 2022 2 / 11
+===== page 3 =====
+Nexperia PESD2CANFD36UT-Q
+ESD protection for in-vehicle networks
+8. Limiting values
+Table 5. Limiting values
+In accordance with the Absolute Maximum Rating System (IEC 60134).
+Symbol Parameter Conditions Min Max Unit
+IPPM rated peak pulse current tp = 8/20 µs [1] [2] - 1.5 A
+Tj junction temperature - 150 °C
+Tamb ambient temperature -55 150 °C
+Tstg storage temperature -65 150 °C
+ESD maximum ratings
+VESD electrostatic discharge
+voltage
+IEC 61000-4-2; contact discharge [2] [3] - 15 kV
+ISO 10605; contact discharge; C = 330 pF,
+R = 330 Ω
+[2] [3] - 15 kV
+ISO 10605; contact discharge; C = 150 pF,
+R = 330 Ω
+[2] [3] - 15 kV
+[1] According to IEC 61000-4-5.
+[2] [3] Measured from pin 1 or 2 to pin 3.
+Device stressed with ten non-repetitive ESD pulses.
+001aaa630
+120
+IPP
+(%)
+80
+40
+0
+100 % IPP; 8 µs
+IPP
+100 %
+90 %
+e-t
+50 % IPP; 20 µs
+10 %
+Fig. 1. 0 40
+10 20
+30
+t (µs)
+8/20 µs pulse waveform according to
+IEC 61000-4-5
+Fig. 2. tr = 0.6 ns to 1 ns
+30 ns
+60 ns
+ESD pulse waveform according to
+IEC 61000-4-2
+t
+001aaa631
+PESD2CANFD36UT-Q All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2022. All rights reserved
+Product data sheet 15 September 2022 3 / 11
+===== page 4 =====
+Nexperia PESD2CANFD36UT-Q
+ESD protection for in-vehicle networks
+9. Characteristics
+Table 6. Characteristics
+Symbol Parameter Conditions Min Typ Max Unit
+VRWM reverse standoff
+voltage
+Tamb = 25 °C - - 36 V
+VBR breakdown voltage IR = 10 mA; Tamb = 25 °C [1] 37 41 47 V
+IRM reverse leakage current VRWM = 36 V; Tamb = 25 °C [1] - 1 50 nA
+Cd diode capacitance
+f = 1 MHz; VR = 2.5 V; Tamb = 25 °C [1] - 3.9 4.3 pF
+f = 1 MHz; VR = -2.5 V; Tamb = 25 °C [1] - 3.9 4.3 pF
+ΔCd/Cd diode capacitance
+matching f = 1 MHz; VR = 2.5 V; Tamb = 25 °C f = 1 MHz; VR = -2.5 V; Tamb = 25 °C [2] [2] - 0.5 - 0.5 - %
+- %
+VCL clamping voltage
+IPP = 1 A; tp = 8/20 µs; Tamb = 25 °C [3] [1] - 48 - V
+IPP = 16 A; tp = 100 ns; Tamb = 25 °C [4] [1] - 65 - V
+Rdyn dynamic resistance IR = 10 A; tp = 100 ns; Tamb = 25 °C [4] [1] - 1.3 - Ω
+[1] [2] [3] [4] Measured from pin 1 or 2 to pin 3.
+∆Cd is the difference of the capacitance measured between pin 1 and pin 3 and the capacitance measured between pin 2 and pin 3.
+Device stressed with 8/20 μs exponential decay waveform according to IEC 61000-4-5.
+Non-repetitive current pulse, Transmission Line Pulse (TLP); square pulse; ANSI / ESD STM5.5.1-2008
+I
+aaa-035275
+IPP
+dV
+dI
+dV
+Rdyn =
+VCL
+Vt1(transient)
+Vh
+VRWM
+VRWM
+Vh
+dI
+V
+Vt1(transient)
+VCL
+dV
+dI
+Rdyn =
+Fig. 3. dI
+dV
+IPP
+aaa-032449
+Transient characteristics for a bidirectional ESD
+protection device
+Fig. 4. 6
+Cd
+(pF)
+4
+2
+0
+-40 40
+-20 0
+20
+VR (V)
+Diode capacitance as a function of reverse
+voltage; typical values
+PESD2CANFD36UT-Q All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2022. All rights reserved
+Product data sheet 15 September 2022 4 / 11
+===== page 5 =====
+Nexperia PESD2CANFD36UT-Q
+ESD protection for in-vehicle networks
+aaa-035276
+aaa-035277
+40
+0
+IPP
+(A)
+IPP
+(A)
+30
+-10
+20
+-20
+10
+-30
+0
+-40
+0 80
+20 40
+60
+VCL (V)
+-80 0
+-60 -40
+-20
+VCL (V)
+Fig. 5. Transmission Line Pulse (TLP);
+tp = 100 ns; tr = 1 ns;
+Positive clamping voltage (TLP); typical values
+Fig. 6. Transmission Line Pulse (TLP);
+tp = 100 ns; tr = 1 ns;
+Negative clamping voltage (TLP); typical values
+001aaa193
+1.2
+PPP
+PPP(25°C)
+0.8
+0.4
+0
+Fig. 7. 50 100
+150
+0 200
+Tj (°C)
+Relative variation of peak pulse power as a function of junction temperature; typical values
+PESD2CANFD36UT-Q All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2022. All rights reserved
+Product data sheet 15 September 2022 5 / 11
+===== page 6 =====
+Nexperia PESD2CANFD36UT-Q
+ESD protection for in-vehicle networks
+10. Application information
+The device is designed for the protection of two automotive in-vehicle bus lines, e.g. CAN (FD),
+from the damage caused by ESD and surge pulses.
+SPLIT
+CANH
+CAN BUS
+TRANSCEIVER CANL
+RT/2
+RT/2
+CAN
+bus
+Common
+mode choke
+(optional)
+2
+1
+CG
+3
+PESD2CANFDx
+aaa-031991
+Fig. 8. Typical application: ESD protection of two automotive CAN bus lines
+Circuit board layout and protection device placement
+Circuit board layout is critical for the suppression of ESD, Electrical Fast Transient (EFT) and surge
+transients. The following guidelines are recommended:
+1. 2. 3. 4. 5. 6. 7. 8. Place the device as close to the input terminal or connector as possible.
+Minimize the path length between the device and the protected line.
+Keep parallel signal paths to a minimum.
+Avoid running protected conductors in parallel with unprotected conductors.
+Minimize all Printed-Circuit Board (PCB) conductive loops including power and ground loops.
+Minimize the length of the transient return path to ground.
+Avoid using shared transient return paths to a common ground point.
+Use ground planes whenever possible. For multilayer PCBs, use ground vias.
+11. Test information
+Quality information
+This product has been qualified in accordance with the Automotive Electronics Council (AEC)
+standard Q101 - Stress test qualification for discrete semiconductors, and is suitable for use in
+automotive applications.
+PESD2CANFD36UT-Q All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2022. All rights reserved
+Product data sheet 15 September 2022 6 / 11
+===== page 7 =====
+Nexperia PESD2CANFD36UT-Q
+ESD protection for in-vehicle networks
+12. Package outline
+Plastic surface-mounted package; 3 leads SOT23
+D
+B
+E
+A X
+HE
+v A
+3
+Q
+A
+A1
+1 2
+e1
+bp
+e
+c
+w B
+Lp
+detail X
+0 1 2 mm
+scale
+Dimensions (mm are the original dimensions)
+Unit
+A
+A1 bp
+c D E e e1
+HE Lp Q v w
+mm
+max
+nom
+min
+0.48
+1.1 0.1 0.15 3.0 1.4
+1.9
+0.9 0.09 2.8 1.2
+0.38
+0.95
+2.5 0.45
+0.55
+0.2
+2.1 0.15
+0.45
+0.1
+sot023_po
+Outline
+version
+References
+IEC JEDEC JEITA
+European
+projection Issue date
+SOT23 TO-236AB
+Fig. 9. Package outline SOT23
+14-06-19
+14-09-22
+PESD2CANFD36UT-Q All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2022. All rights reserved
+Product data sheet 15 September 2022 7 / 11
+===== page 8 =====
+Nexperia PESD2CANFD36UT-Q
+ESD protection for in-vehicle networks
+13. Soldering
+3.3
+2.9
+1.9
+3
+1.7
+2
+0.7
+(3×)
+0.6
+(3×)
+solder lands
+solder resist
+solder paste
+occupied area
+Dimensions in mm
+Fig. 10. 0.5
+(3×)
+0.6
+(3×)
+1
+Reflow soldering footprint for SOT23
+sot023_fr
+2.2
+1.2
+(2×)
+1.4
+(2×)
+4.6
+2.6
+solder lands
+solder resist
+occupied area
+Dimensions in mm
+1.4
+preferred transport direction during soldering
+2.8
+4.5
+sot023_fw
+Fig. 11. Wave soldering footprint for SOT23
+PESD2CANFD36UT-Q All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2022. All rights reserved
+Product data sheet 15 September 2022 8 / 11
+===== page 9 =====
+Nexperia PESD2CANFD36UT-Q
+ESD protection for in-vehicle networks
+14. Revision history
+Table 7. Revision history
+Data sheet ID Release date Data sheet status Change notice Supersedes
+PESD2CANFD36UT-Q
+20220915 Product data sheet - -
+v.1
+PESD2CANFD36UT-Q All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2022. All rights reserved
+Product data sheet 15 September 2022 9 / 11
+===== page 10 =====
+Nexperia PESD2CANFD36UT-Q
+15. Legal information
+Data sheet status
+Document status
+[1][2]
+Product
+status [3]
+Definition
+Objective [short]
+data sheet
+Development This document contains data from
+the objective specification for
+product development.
+Preliminary [short]
+data sheet
+Qualification This document contains data from
+the preliminary specification.
+Product [short]
+data sheet
+Production This document contains the product
+specification.
+[1] [2] [3] Please consult the most recently issued document before initiating or
+completing a design.
+The term 'short data sheet' is explained in section "Definitions".
+The product status of device(s) described in this document may have
+changed since this document was published and may differ in case of
+multiple devices. The latest product status information is available on
+the internet at https://www.nexperia.com.
+Definitions
+Draft — The document is a draft version only. The content is still under
+internal review and subject to formal approval, which may result in
+modifications or additions. Nexperia does not give any representations or
+warranties as to the accuracy or completeness of information included herein
+and shall have no liability for the consequences of use of such information.
+Short data sheet — A short data sheet is an extract from a full data sheet
+with the same product type number(s) and title. A short data sheet is
+intended for quick reference only and should not be relied upon to contain
+detailed and full information. For detailed and full information see the relevant
+full data sheet, which is available on request via the local Nexperia sales
+office. In case of any inconsistency or conflict with the short data sheet, the
+full data sheet shall prevail.
+Product specification — The information and data provided in a Product
+data sheet shall define the specification of the product as agreed between
+Nexperia and its customer, unless Nexperia and customer have explicitly
+agreed otherwise in writing. In no event however, shall an agreement be
+valid in which the Nexperia product is deemed to offer functions and qualities
+beyond those described in the Product data sheet.
+Disclaimers
+Limited warranty and liability — Information in this document is believed
+to be accurate and reliable. However, Nexperia does not give any
+representations or warranties, expressed or implied, as to the accuracy
+or completeness of such information and shall have no liability for the
+consequences of use of such information. Nexperia takes no responsibility
+for the content in this document if provided by an information source outside
+of Nexperia.
+In no event shall Nexperia be liable for any indirect, incidental, punitive,
+special or consequential damages (including - without limitation - lost
+profits, lost savings, business interruption, costs related to the removal
+or replacement of any products or rework charges) whether or not such
+damages are based on tort (including negligence), warranty, breach of
+contract or any other legal theory.
+Notwithstanding any damages that customer might incur for any reason
+whatsoever, Nexperia’s aggregate and cumulative liability towards customer
+for the products described herein shall be limited in accordance with the
+Terms and conditions of commercial sale of Nexperia.
+Right to make changes — Nexperia reserves the right to make changes
+to information published in this document, including without limitation
+specifications and product descriptions, at any time and without notice. This
+document supersedes and replaces all information supplied prior to the
+publication hereof.
+Suitability for use in automotive applications — This Nexperia product
+has been qualified for use in automotive applications. Unless otherwise
+agreed in writing, the product is not designed, authorized or warranted to
+be suitable for use in life support, life-critical or safety-critical systems or
+ESD protection for in-vehicle networks
+equipment, nor in applications where failure or malfunction of an Nexperia
+product can reasonably be expected to result in personal injury, death or
+severe property or environmental damage. Nexperia and its suppliers accept
+no liability for inclusion and/or use of Nexperia products in such equipment or
+applications and therefore such inclusion and/or use is at the customer's own
+risk.
+Quick reference data — The Quick reference data is an extract of the
+product data given in the Limiting values and Characteristics sections of this
+document, and as such is not complete, exhaustive or legally binding.
+Applications — Applications that are described herein for any of these
+products are for illustrative purposes only. Nexperia makes no representation
+or warranty that such applications will be suitable for the specified use
+without further testing or modification.
+Customers are responsible for the design and operation of their applications
+and products using Nexperia products, and Nexperia accepts no liability for
+any assistance with applications or customer product design. It is customer’s
+sole responsibility to determine whether the Nexperia product is suitable
+and fit for the customer’s applications and products planned, as well as
+for the planned application and use of customer’s third party customer(s).
+Customers should provide appropriate design and operating safeguards to
+minimize the risks associated with their applications and products.
+Nexperia does not accept any liability related to any default, damage, costs
+or problem which is based on any weakness or default in the customer’s
+applications or products, or the application or use by customer’s third party
+customer(s). Customer is responsible for doing all necessary testing for the
+customer’s applications and products using Nexperia products in order to
+avoid a default of the applications and the products or of the application or
+use by customer’s third party customer(s). Nexperia does not accept any
+liability in this respect.
+Limiting values — Stress above one or more limiting values (as defined in
+the Absolute Maximum Ratings System of IEC 60134) will cause permanent
+damage to the device. Limiting values are stress ratings only and (proper)
+operation of the device at these or any other conditions above those
+given in the Recommended operating conditions section (if present) or the
+Characteristics sections of this document is not warranted. Constant or
+repeated exposure to limiting values will permanently and irreversibly affect
+the quality and reliability of the device.
+Terms and conditions of commercial sale — Nexperia products are
+sold subject to the general terms and conditions of commercial sale, as
+published at http://www.nexperia.com/profile/terms, unless otherwise agreed
+in a valid written individual agreement. In case an individual agreement is
+concluded only the terms and conditions of the respective agreement shall
+apply. Nexperia hereby expressly objects to applying the customer’s general
+terms and conditions with regard to the purchase of Nexperia products by
+customer.
+No offer to sell or license — Nothing in this document may be interpreted
+or construed as an offer to sell products that is open for acceptance or the
+grant, conveyance or implication of any license under any copyrights, patents
+or other industrial or intellectual property rights.
+Export control — This document as well as the item(s) described herein
+may be subject to export control regulations. Export might require a prior
+authorization from competent authorities.
+Translations — A non-English (translated) version of a document is for
+reference only. The English version shall prevail in case of any discrepancy
+between the translated and English versions.
+Trademarks
+Notice: All referenced brands, product names, service names and
+trademarks are the property of their respective owners.
+PESD2CANFD36UT-Q All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2022. All rights reserved
+Product data sheet 15 September 2022 10 / 11
+===== page 11 =====
+Nexperia PESD2CANFD36UT-Q
+ESD protection for in-vehicle networks
+Contents
+1. General description......................................................1
+2. Features and benefits.................................................. 1
+3. Applications.................................................................. 1
+4. Quick reference data....................................................1
+5. Pinning information......................................................2
+6. Ordering information....................................................2
+7. Marking.......................................................................... 2
+8. Limiting values............................................................. 3
+9. Characteristics..............................................................4
+10. Application information............................................. 6
+11. Test information..........................................................6
+12. Package outline.......................................................... 7
+13. Soldering..................................................................... 8
+14. Revision history..........................................................9
+15. Legal information......................................................10
+© Nexperia B.V. 2022. All rights reserved
+For more information, please visit: http://www.nexperia.com
+For sales office addresses, please send an email to: salesaddresses@nexperia.com
+Date of release: 15 September 2022
+PESD2CANFD36UT-Q All information provided in this document is subject to legal disclaimers. © Nexperia B.V. 2022. All rights reserved
+Product data sheet 15 September 2022 11 / 11

@@ -1,0 +1,10210 @@
+(export
+	(version "E")
+	(design
+		(source "obd2_dongle.kicad_sch")
+		(date "")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Bluetooth OBD-II dongle (CAN / CAN FD)")
+				(company "Teklabs Digital")
+				(rev "A (not built)")
+				(date "2026-11-22")
+				(source "obd2_dongle.kicad_sch")
+				(comment
+					(number "1")
+					(value "Circuit design copyright 2026 Trevor Attema, Teklabs Digital")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/Overview/")
+			(tstamps "/8e2f4b6a-1c3d-4e5f-9a7b-2d4c6e8f0a13/")
+			(title_block
+				(title "Bluetooth OBD-II dongle (CAN / CAN FD)")
+				(company "Teklabs Digital")
+				(rev "A (not built)")
+				(date "2026-11-22")
+				(source "overview.kicad_sch")
+				(comment
+					(number "1")
+					(value "Circuit design copyright 2026 Trevor Attema, Teklabs Digital")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "3")
+			(name "/QC report/")
+			(tstamps "/5d0c1c0e-7b1e-4c55-9a43-0d6f2f1a9b11/")
+			(title_block
+				(title "Bluetooth OBD-II dongle (CAN / CAN FD)")
+				(company "Teklabs Digital")
+				(rev "A (not built)")
+				(date "2026-11-22")
+				(source "qc_report.kicad_sch")
+				(comment
+					(number "1")
+					(value "Circuit design copyright 2026 Trevor Attema, Teklabs Digital")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fa23e47a-f446-5694-aae5-7f838538d838")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "1u 100V")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(datasheet "https://jlcpcb.com/partdetail/MurataElectronics-GCJ21BC72A105KE02L/C524548")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "MPN") "GCJ21BC72A105KE02L")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C524548")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/MurataElectronics-GCJ21BC72A105KE02L/C524548")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "MPN")
+				(value "GCJ21BC72A105KE02L")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C524548")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "200c5841-fc45-5e2a-b974-8094f0c6e3ec")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "4.7u 100V")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(datasheet "https://jlcpcb.com/partdetail/MurataElectronics-GCJ32DC72A475KE01L/C437430")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "MPN") "GCJ32DC72A475KE01L")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C437430")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/MurataElectronics-GCJ32DC72A475KE01L/C437430")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "MPN")
+				(value "GCJ32DC72A475KE01L")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C437430")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b66fe925-287c-5963-9286-986052832ed8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "100n 100V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/MurataElectronics-GCJ188R72A104KA01D/C161117")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "MPN") "GCJ188R72A104KA01D")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C161117")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/MurataElectronics-GCJ188R72A104KA01D/C161117")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "MPN")
+				(value "GCJ188R72A104KA01D")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C161117")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "66e2a3ca-5cdd-5d14-bb83-904835a08a49")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "1n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB102/C100040")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603KRX7R9BB102")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C100040")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB102/C100040")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB102")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C100040")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "693e071a-6fe1-5512-a9ba-88c7d66b59a2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "2.2n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603JRNPO9BN222/C107043")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603JRNPO9BN222")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C107043")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603JRNPO9BN222/C107043")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603JRNPO9BN222")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C107043")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7c2af941-532f-52a4-bedb-160d03e7e2c4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "1n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB102/C100040")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603KRX7R9BB102")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C100040")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB102/C100040")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB102")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C100040")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f9b976fa-a12c-5240-b02d-86c6769fb779")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "220p")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603JRNPO9BN221/C106210")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603JRNPO9BN221")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C106210")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603JRNPO9BN221/C106210")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603JRNPO9BN221")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C106210")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "da7b06a8-731e-5e88-bb1b-c7e220074a4a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "22u")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(datasheet "https://product.samsungsem.com/mlcc/CL32B226KOJVPN.do")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Samsung Electro-Mechanics")
+				(field
+					(name "MPN") "CL32B226KOJVPNE")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C472858")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet") "https://product.samsungsem.com/mlcc/CL32B226KOJVPN.do")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "MPN")
+				(value "CL32B226KOJVPNE")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C472858")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a8ac2c6e-f6e1-568b-95a3-09d0997fcc8b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "22u")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(datasheet "https://product.samsungsem.com/mlcc/CL32B226KOJVPN.do")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Samsung Electro-Mechanics")
+				(field
+					(name "MPN") "CL32B226KOJVPNE")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C472858")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet") "https://product.samsungsem.com/mlcc/CL32B226KOJVPN.do")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "MPN")
+				(value "CL32B226KOJVPNE")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C472858")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "29d47790-84e0-5d9f-88b1-895177a4a529")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8f038219-4de2-5b49-a3c4-6131287cecc9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C12")
+			(value "10u")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(datasheet "https://product.samsungsem.com/mlcc/CL21B106KOQNNN.do")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Samsung Electro-Mechanics")
+				(field
+					(name "MPN") "CL21B106KOQNNNE")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C95841")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet") "https://product.samsungsem.com/mlcc/CL21B106KOQNNN.do")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samsung Electro-Mechanics")
+			)
+			(property
+				(name "MPN")
+				(value "CL21B106KOQNNNE")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C95841")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5c4ed20a-cfce-59ba-b60c-919312536cf4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C13")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0619eeba-8431-5830-ae7e-28e9c24ea9dd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C14")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "29272466-d86c-5785-b935-27e26526f38e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C15")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a0bce406-9e7f-57c7-8cc9-3b628d44bb28")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C16")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "564f9bb2-9a30-57d3-be2b-3b6deff08d39")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C17")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6544dcda-1b4b-57d2-b18e-c7199fe245e5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C18")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "885a88ac-1d78-54a8-8814-d11025bb2546")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C19")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "28bfee10-3996-5981-88dc-e2ccd3f94194")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C20")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14663")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663")
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c8e1a4ef-39c7-5b83-b9d2-52c3785c9b64")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "S1M")
+			(footprint "Diode_SMD:D_SMA")
+			(datasheet "https://www.onsemi.com/pdf/datasheet/s1m-d.pdf")
+			(description "Diode")
+			(fields
+				(field
+					(name "Manufacturer") "onsemi")
+				(field
+					(name "MPN") "S1M")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C232826")
+				(field
+					(name "Footprint") "Diode_SMD:D_SMA")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pdf/datasheet/s1m-d.pdf")
+				(field
+					(name "Description") "Diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "D")
+				(description "Diode")
+			)
+			(property
+				(name "Manufacturer")
+				(value "onsemi")
+			)
+			(property
+				(name "MPN")
+				(value "S1M")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C232826")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8f76c6d6-6231-58b5-a9b1-4e45986d0174")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "SMDJ58CA")
+			(footprint "Diode_SMD:D_SMC")
+			(datasheet "https://jlcpcb.com/partdetail/MDD-SMDJ58CA/C2994144")
+			(description "Bidirectional transient-voltage-suppression diode")
+			(fields
+				(field
+					(name "Manufacturer") "MDD")
+				(field
+					(name "MPN") "SMDJ58CA")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C2994144")
+				(field
+					(name "Footprint") "Diode_SMD:D_SMC")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/MDD-SMDJ58CA/C2994144")
+				(field
+					(name "Description") "Bidirectional transient-voltage-suppression diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "D_TVS")
+				(description "Bidirectional transient-voltage-suppression diode")
+			)
+			(property
+				(name "Manufacturer")
+				(value "MDD")
+			)
+			(property
+				(name "MPN")
+				(value "SMDJ58CA")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C2994144")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode TVS thyrector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1563dcdd-8d1f-5d84-9dcb-c480c61dbaff")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "RED")
+			(footprint "LED_SMD:LED_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/LiteOn-LTSTC191KRKT/C125099")
+			(description "Light emitting diode")
+			(fields
+				(field
+					(name "Manufacturer") "Lite-On")
+				(field
+					(name "MPN") "LTST-C191KRKT")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C125099")
+				(field
+					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/LiteOn-LTSTC191KRKT/C125099")
+				(field
+					(name "Description") "Light emitting diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Lite-On")
+			)
+			(property
+				(name "MPN")
+				(value "LTST-C191KRKT")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C125099")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1944d4cd-55ea-54d5-85f9-8e499d6148c5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D4")
+			(value "YELLOW")
+			(footprint "LED_SMD:LED_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/LiteOn-LTSTC191KSKT/C125100")
+			(description "Light emitting diode")
+			(fields
+				(field
+					(name "Manufacturer") "Lite-On")
+				(field
+					(name "MPN") "LTST-C191KSKT")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C125100")
+				(field
+					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/LiteOn-LTSTC191KSKT/C125100")
+				(field
+					(name "Description") "Light emitting diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Lite-On")
+			)
+			(property
+				(name "MPN")
+				(value "LTST-C191KSKT")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C125100")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c1555982-c105-5499-b279-d5ea4433e4b3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D5")
+			(value "BLUE")
+			(footprint "LED_SMD:LED_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/Kingbright-APT1608LVBC_D/C5200747")
+			(description "Light emitting diode")
+			(fields
+				(field
+					(name "Manufacturer") "Kingbright")
+				(field
+					(name "MPN") "APT1608LVBC/D")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C5200747")
+				(field
+					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/Kingbright-APT1608LVBC_D/C5200747")
+				(field
+					(name "Description") "Light emitting diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Kingbright")
+			)
+			(property
+				(name "MPN")
+				(value "APT1608LVBC/D")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C5200747")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "019f8f27-cc5a-59b6-91c0-e18c971916dd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D6")
+			(value "GREEN")
+			(footprint "LED_SMD:LED_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/LiteOn-LTSTC191KGKT/C125098")
+			(description "Light emitting diode")
+			(fields
+				(field
+					(name "Manufacturer") "Lite-On")
+				(field
+					(name "MPN") "LTST-C191KGKT")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C125098")
+				(field
+					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/LiteOn-LTSTC191KGKT/C125098")
+				(field
+					(name "Description") "Light emitting diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Lite-On")
+			)
+			(property
+				(name "MPN")
+				(value "LTST-C191KGKT")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C125098")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "eb0d7537-0838-501c-b4cb-4b1e3a2b1f84")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D7")
+			(value "BAT54")
+			(footprint "Diode_SMD:D_SOD-323")
+			(datasheet "https://www.onsemi.com/pdf/datasheet/bat54ht1-d.pdf")
+			(description "Schottky diode")
+			(fields
+				(field
+					(name "Manufacturer") "onsemi")
+				(field
+					(name "MPN") "BAT54HT1G")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C21107")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-323")
+				(field
+					(name "Datasheet") "https://www.onsemi.com/pdf/datasheet/bat54ht1-d.pdf")
+				(field
+					(name "Description") "Schottky diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Schottky")
+				(description "Schottky diode")
+			)
+			(property
+				(name "Manufacturer")
+				(value "onsemi")
+			)
+			(property
+				(name "MPN")
+				(value "BAT54HT1G")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C21107")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode Schottky")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8a0dc221-4f32-5e43-b915-2605c55c2c54")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D8")
+			(value "PESD2CANFD36UT-Q")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(datasheet "https://assets.nexperia.com/documents/data-sheet/PESD2CANFD36UT-Q.pdf")
+			(description "Bidirectional dual transient-voltage-suppression diode, center on pin 3")
+			(fields
+				(field
+					(name "Manufacturer") "Nexperia")
+				(field
+					(name "MPN") "PESD2CANFD36UT-QR")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C7508761")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "https://assets.nexperia.com/documents/data-sheet/PESD2CANFD36UT-Q.pdf")
+				(field
+					(name "Description") "Bidirectional dual transient-voltage-suppression diode, center on pin 3")
+			)
+			(libsource
+				(lib "Device")
+				(part "D_TVS_Dual_AAC")
+				(description "Bidirectional dual transient-voltage-suppression diode, center on pin 3")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Nexperia")
+			)
+			(property
+				(name "MPN")
+				(value "PESD2CANFD36UT-QR")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C7508761")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode TVS thyrector")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9eba8be1-f1e5-5d92-8df4-6b11e196322d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "2A 65V")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(datasheet "https://jlcpcb.com/partdetail/Bourns-SF1206S200W2/C1972534")
+			(description "Fuse")
+			(fields
+				(field
+					(name "Manufacturer") "Bourns")
+				(field
+					(name "MPN") "SF-1206S200W-2")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C1972534")
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/Bourns-SF1206S200W2/C1972534")
+				(field
+					(name "Description") "Fuse")
+			)
+			(libsource
+				(lib "Device")
+				(part "Fuse")
+				(description "Fuse")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Bourns")
+			)
+			(property
+				(name "MPN")
+				(value "SF-1206S200W-2")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C1972534")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "fuse")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*Fuse*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4ec84b77-e798-5a15-a0f9-025f0a9701e6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "OBD-II J1962")
+			(footprint "obd2_dongle:J1_Bench_PinHeader_1x05_P2.54mm")
+			(datasheet "https://www.sparkfun.com/products/9911")
+			(description "Generic connector, double row, 02x08, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Manufacturer") "SparkFun")
+				(field
+					(name "MPN") "09911")
+				(field
+					(name "Supplier") "DigiKey")
+				(field
+					(name "Supplier PN") "1568-09911-ND")
+				(field
+					(name "Footprint") "obd2_dongle:J1_Bench_PinHeader_1x05_P2.54mm")
+				(field
+					(name "Datasheet") "https://www.sparkfun.com/products/9911")
+				(field
+					(name "Description") "Generic connector, double row, 02x08, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_02x08_Top_Bottom")
+				(description "Generic connector, double row, 02x08, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SparkFun")
+			)
+			(property
+				(name "MPN")
+				(value "09911")
+			)
+			(property
+				(name "Supplier")
+				(value "DigiKey")
+			)
+			(property
+				(name "Supplier PN")
+				(value "1568-09911-ND")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_2x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cd00f803-7e3e-580a-b5a7-96d7f1081a04")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "JTAG 10p 1.27mm THT")
+			(footprint "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical")
+			(datasheet "https://suddendocs.samtec.com/catalog_english/ftsh_th.pdf")
+			(description "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface")
+			(fields
+				(field
+					(name "Manufacturer") "Samtec")
+				(field
+					(name "MPN") "FTSH-105-01-L-D-K")
+				(field
+					(name "Supplier") "Mouser")
+				(field
+					(name "Supplier PN") "200-FTSH10501LDK")
+				(field
+					(name "Footprint") "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical")
+				(field
+					(name "Datasheet") "https://suddendocs.samtec.com/catalog_english/ftsh_th.pdf")
+				(field
+					(name "Description") "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface")
+			)
+			(libsource
+				(lib "Connector")
+				(part "Conn_ARM_JTAG_SWD_10")
+				(description "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Samtec")
+			)
+			(property
+				(name "MPN")
+				(value "FTSH-105-01-L-D-K")
+			)
+			(property
+				(name "Supplier")
+				(value "Mouser")
+			)
+			(property
+				(name "Supplier PN")
+				(value "200-FTSH10501LDK")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Cortex Debug Connector ARM SWD JTAG")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "PinHeader?2x05?P1.27mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cb42141f-e173-5192-8b34-1294ff7974c2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "UART0 / PROG")
+			(footprint "Connector_PinHeader_1.27mm:PinHeader_1x05_P1.27mm_Vertical")
+			(datasheet "https://www.harwin.com/products/M52-040023V0545")
+			(description "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Manufacturer") "Harwin")
+				(field
+					(name "MPN") "M52-040023V0545")
+				(field
+					(name "Supplier") "DigiKey")
+				(field
+					(name "Supplier PN") "952-3510-ND")
+				(field
+					(name "Footprint") "Connector_PinHeader_1.27mm:PinHeader_1x05_P1.27mm_Vertical")
+				(field
+					(name "Datasheet") "https://www.harwin.com/products/M52-040023V0545")
+				(field
+					(name "Description") "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x05")
+				(description "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Harwin")
+			)
+			(property
+				(name "MPN")
+				(value "M52-040023V0545")
+			)
+			(property
+				(name "Supplier")
+				(value "DigiKey")
+			)
+			(property
+				(name "Supplier PN")
+				(value "952-3510-ND")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d9770225-fe8f-5e4c-8fbf-5ca66fcefb59")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L1")
+			(value "22uH")
+			(footprint "obd2_dongle:L_TaiTech_TMPC0402HP")
+			(datasheet "https://jlcpcb.com/partdetail/TAITECH-TMPC0402HP220MGZ02/C357133")
+			(description "Inductor")
+			(fields
+				(field
+					(name "Manufacturer") "TAI-TECH")
+				(field
+					(name "MPN") "TMPC0402HP-220MG-Z02")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C357133")
+				(field
+					(name "Footprint") "obd2_dongle:L_TaiTech_TMPC0402HP")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/TAITECH-TMPC0402HP220MGZ02/C357133")
+				(field
+					(name "Description") "Inductor")
+			)
+			(libsource
+				(lib "Device")
+				(part "L")
+				(description "Inductor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "TAI-TECH")
+			)
+			(property
+				(name "MPN")
+				(value "TMPC0402HP-220MG-Z02")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C357133")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "inductor choke coil reactor magnetic")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Choke_* *Coil* Inductor_* L_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "752b501b-a4c7-5dae-9001-09225b463291")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L2")
+			(value "4.7uH")
+			(footprint "obd2_dongle:L_Murata_LQH3NPN")
+			(datasheet "https://jlcpcb.com/partdetail/MurataElectronics-LQH3NPN4R7MJRL/C668452")
+			(description "Inductor")
+			(fields
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "MPN") "LQH3NPN4R7MJRL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C668452")
+				(field
+					(name "Footprint") "obd2_dongle:L_Murata_LQH3NPN")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/MurataElectronics-LQH3NPN4R7MJRL/C668452")
+				(field
+					(name "Description") "Inductor")
+			)
+			(libsource
+				(lib "Device")
+				(part "L")
+				(description "Inductor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "MPN")
+				(value "LQH3NPN4R7MJRL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C668452")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "inductor choke coil reactor magnetic")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Choke_* *Coil* Inductor_* L_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e2144c05-1df1-5463-9314-40ac3f64118f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "1M 1206")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC1206FR071ML/C108083")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC1206FR-071ML")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C108083")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC1206FR071ML/C108083")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC1206FR-071ML")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C108083")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1b25be3b-bcda-527e-ad08-9645a3edfda9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "39k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0739KL/C163424")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0739KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C163424")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0739KL/C163424")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0739KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C163424")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "515872cc-a1e5-54d8-9d26-44d649676d15")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "1R 0.75W")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(datasheet "https://jlcpcb.com/partdetail/VISHAY-CRCW12061R00FKEAHP/C844653")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Vishay")
+				(field
+					(name "MPN") "CRCW12061R00FKEAHP")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C844653")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/VISHAY-CRCW12061R00FKEAHP/C844653")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Vishay")
+			)
+			(property
+				(name "MPN")
+				(value "CRCW12061R00FKEAHP")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C844653")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "47d7dec8-ffab-5fbe-88ab-f42f57c9a80e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "1M 1206")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC1206FR071ML/C108083")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC1206FR-071ML")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C108083")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC1206FR071ML/C108083")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC1206FR-071ML")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C108083")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ae228a9a-d35c-5bbe-9202-29369d625d95")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "249k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07249KL/C137763")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07249KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C137763")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07249KL/C137763")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07249KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C137763")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6af22519-200d-516f-9c16-ffb5acc04879")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "4.7M")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR074M7L/C123423")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-074M7L")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C123423")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR074M7L/C123423")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-074M7L")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C123423")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "84d41c9c-93e1-5c37-9442-fe1cb154a971")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "11.8k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0711K8L/C185375")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0711K8L")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C185375")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0711K8L/C185375")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0711K8L")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C185375")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e878d883-b71f-56f5-9149-08c6d9b8528e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14675")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14675")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bd569d6a-3e1a-5825-a609-1c1b731dbf9d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "57.6k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0757K6L/C245983")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0757K6L")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C245983")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0757K6L/C245983")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0757K6L")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C245983")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "776f3b9d-bea5-56ac-87ec-0273df5bcb06")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "140k")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-AC1206FR07140KL/C229316")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "AC1206FR-07140KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C229316")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-AC1206FR07140KL/C229316")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "AC1206FR-07140KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C229316")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "de42b1b6-bda7-5884-bb51-3b7d3b93c456")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "47k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0747KL/C105579")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0747KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C105579")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0747KL/C105579")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0747KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C105579")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "db78e5f2-76c1-564c-952d-bb983d8d7e2b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0710KL/C98220")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C98220")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0710KL/C98220")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C98220")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "510eb709-37c0-5b98-8943-d5b9b5d72aec")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14675")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14675")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "051e4044-f1a3-5d8d-871d-cc526b6dd31f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-071KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C22548")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-071KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C22548")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d7fb1ee5-db5d-5b83-af9c-56fea2b6c195")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R15")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-071KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C22548")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-071KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C22548")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b6225d1d-a8b5-5f15-b261-2faa8854ddca")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R16")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-071KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C22548")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-071KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C22548")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3e271834-9082-51ef-9d8a-a942b30cdc70")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R17")
+			(value "330R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07330RL/C105881")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07330RL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C105881")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07330RL/C105881")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07330RL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C105881")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7ff5541a-b27a-5f0b-863e-801b4cdb838d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R18")
+			(value "330R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07330RL/C105881")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07330RL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C105881")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07330RL/C105881")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07330RL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C105881")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4eec0024-d6ac-531d-9522-fe89fb6ebd54")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R19")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-071KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C22548")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-071KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C22548")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "46eab731-967c-5191-a0cb-c293872f61a7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R20")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-071KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C22548")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-071KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C22548")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8f442550-8aad-5c9c-aed5-8ab84b692e27")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R21")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-071KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C22548")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-071KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C22548")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "750c9380-a702-590e-8265-c2eaf600dab8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R22")
+			(value "220R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07220RL/C107696")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07220RL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C107696")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07220RL/C107696")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07220RL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C107696")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9d209e75-6021-5d67-b842-367122c47ff8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R23")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-071KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C22548")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR071KL/C22548")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-071KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C22548")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f54be0e4-7d00-5f6e-85a4-ad14e6267177")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R24")
+			(value "220R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07220RL/C107696")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07220RL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C107696")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07220RL/C107696")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07220RL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C107696")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "568f64a2-8cc9-5305-99ae-ff0d733de390")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R25")
+			(value "220R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07220RL/C107696")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07220RL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C107696")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07220RL/C107696")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07220RL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C107696")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "80bf6f8d-59c1-537f-9b49-e4c95ddf7e2e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R26")
+			(value "220R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07220RL/C107696")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07220RL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C107696")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07220RL/C107696")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07220RL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C107696")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d433a1a2-3770-5a9c-9e37-eec59eb9893d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R27")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0710KL/C98220")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C98220")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0710KL/C98220")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C98220")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9d9cf157-4b11-5ba5-a3cb-680df7bff65d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R28")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14675")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14675")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8fc5912e-b374-5966-b389-f5702d6ea37a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R29")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0710KL/C98220")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C98220")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0710KL/C98220")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C98220")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9e5b5ab1-2bb5-53d9-a44d-8dae10f1d655")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R30")
+			(value "33R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0733RL/C108661")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0733RL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C108661")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0733RL/C108661")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0733RL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C108661")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0d9e493b-ea33-52d7-87ba-c92bd7fef66d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R31")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14675")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14675")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9f42736a-39ca-5f82-9e15-56247a673dda")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R32")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14675")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14675")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fe3a2426-eeb8-51c4-878b-1c91a0170d6b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R33")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0710KL/C98220")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C98220")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0710KL/C98220")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C98220")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00dc0802-100f-5926-87d6-bc5bdb4269ee")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R34")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0710KL/C98220")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C98220")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0710KL/C98220")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C98220")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "610f405a-6ccb-58cc-ad8b-21d26ae91de0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R35")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14675")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14675")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d3c5ad89-5890-58b1-866b-93f8b8d96ef9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R36")
+			(value "4.7k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR074K7L/C99782")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-074K7L")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C99782")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR074K7L/C99782")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-074K7L")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C99782")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c8790926-163a-5fc3-803a-26d1389e08d6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R37")
+			(value "10k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0710KL/C98220")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C98220")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0710KL/C98220")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C98220")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5bbc0a25-3a96-5c66-ab2d-310c34345841")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R38")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14675")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14675")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f3e97d26-3107-5af2-8e45-34759e97ed43")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R39")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14675")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14675")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c8f0deb0-2723-5181-a62b-961999df7aff")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R40")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14675")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14675")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f848ec37-5312-55fe-af49-2b4a15dd30de")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R41")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14675")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14675")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "17215f4a-bc7f-5d23-beb1-1e7346c0e8f7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R42")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C14675")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/YAGEO-RC0603FR07100KL/C14675")
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C14675")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "33a2e36f-2599-5576-a10b-7ca85b9e0627")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "PAIR")
+			(footprint "Button_Switch_SMD:SW_SPST_PTS810")
+			(datasheet "https://ckswitches.com/media/1476/pts810.pdf")
+			(description "Push button switch, generic, two pins")
+			(fields
+				(field
+					(name "Manufacturer") "C&K")
+				(field
+					(name "MPN") "PTS810SJG250SMTRLFS")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C221895")
+				(field
+					(name "Footprint") "Button_Switch_SMD:SW_SPST_PTS810")
+				(field
+					(name "Datasheet") "https://ckswitches.com/media/1476/pts810.pdf")
+				(field
+					(name "Description") "Push button switch, generic, two pins")
+			)
+			(libsource
+				(lib "Switch")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "Manufacturer")
+				(value "C&K")
+			)
+			(property
+				(name "MPN")
+				(value "PTS810SJG250SMTRLFS")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C221895")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "switch normally-open pushbutton push-button")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e17a8be1-a6a9-573e-bcd3-7134a344bd58")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "LM5163")
+			(footprint "Package_SO:TI_SO-PowerPAD-8_ThermalVias")
+			(datasheet "https://www.ti.com/lit/gpn/lm5163")
+			(description "6 V to 100 V, 0.5 A synchronous constant-on-time buck converter, SO PowerPAD-8")
+			(fields
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "MPN") "LM5163DDAR")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C2873264")
+				(field
+					(name "Footprint") "Package_SO:TI_SO-PowerPAD-8_ThermalVias")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/gpn/lm5163")
+				(field
+					(name "Description") "6 V to 100 V, 0.5 A synchronous constant-on-time buck converter, SO PowerPAD-8")
+			)
+			(libsource
+				(lib "obd2_dongle")
+				(part "LM5163")
+				(description "6 V to 100 V, 0.5 A synchronous constant-on-time buck converter, SO PowerPAD-8")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "MPN")
+				(value "LM5163DDAR")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C2873264")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c3b7de7b-aa5b-59cb-b008-af3b8aa7a143")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "ESP32-MINI-1-H4")
+			(footprint "obd2_dongle:ESP32-MINI-1")
+			(datasheet "https://www.espressif.com/sites/default/files/documentation/esp32-mini-1_datasheet_en.pdf")
+			(description "ESP32-U4WDH module, Wi-Fi + Bluetooth 4.2 BR/EDR + BLE, 4 MB flash, PCB antenna, 13.2 x 19 mm")
+			(fields
+				(field
+					(name "Manufacturer") "Espressif")
+				(field
+					(name "MPN") "ESP32-MINI-1-H4")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C3013933")
+				(field
+					(name "Footprint") "obd2_dongle:ESP32-MINI-1")
+				(field
+					(name "Datasheet") "https://www.espressif.com/sites/default/files/documentation/esp32-mini-1_datasheet_en.pdf")
+				(field
+					(name "Description") "ESP32-U4WDH module, Wi-Fi + Bluetooth 4.2 BR/EDR + BLE, 4 MB flash, PCB antenna, 13.2 x 19 mm")
+			)
+			(libsource
+				(lib "obd2_dongle")
+				(part "ESP32-MINI-1")
+				(description "ESP32-U4WDH module, Wi-Fi + Bluetooth 4.2 BR/EDR + BLE, 4 MB flash, PCB antenna, 13.2 x 19 mm")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Espressif")
+			)
+			(property
+				(name "MPN")
+				(value "ESP32-MINI-1-H4")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C3013933")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "da2b1ad3-7076-510d-8d8a-4343959d1bce")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "49")
+						)
+						(pin
+							(num "50")
+						)
+						(pin
+							(num "51")
+						)
+						(pin
+							(num "52")
+						)
+						(pin
+							(num "53")
+						)
+						(pin
+							(num "54")
+						)
+						(pin
+							(num "55")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "37")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "TLV803S")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(datasheet "https://www.ti.com/lit/gpn/tlv803")
+			(description "3-pin voltage supervisor, 2.93 V threshold, 200 ms delay, open-drain active-low reset, SOT-23")
+			(fields
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "MPN") "TLV803SDBZR")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C132016")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/gpn/tlv803")
+				(field
+					(name "Description") "3-pin voltage supervisor, 2.93 V threshold, 200 ms delay, open-drain active-low reset, SOT-23")
+			)
+			(libsource
+				(lib "obd2_dongle")
+				(part "TLV803S")
+				(description "3-pin voltage supervisor, 2.93 V threshold, 200 ms delay, open-drain active-low reset, SOT-23")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "MPN")
+				(value "TLV803SDBZR")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C132016")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4b72bc74-348b-5801-8734-a7843f7b8f0e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U4")
+			(value "MCP2518FD")
+			(footprint "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
+			(datasheet "https://jlcpcb.com/partdetail/MicrochipTech-MCP2518FDT_E_SL/C626758")
+			(description "External CAN FD Controller with SPI Interface, SOIC-14")
+			(fields
+				(field
+					(name "Manufacturer") "Microchip")
+				(field
+					(name "MPN") "MCP2518FDT-E/SL")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C626758")
+				(field
+					(name "Footprint") "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/MicrochipTech-MCP2518FDT_E_SL/C626758")
+				(field
+					(name "Description") "External CAN FD Controller with SPI Interface, SOIC-14")
+			)
+			(libsource
+				(lib "Interface_CAN_LIN")
+				(part "MCP2517FD-xSL")
+				(description "External CAN FD Controller with SPI Interface, SOIC-14")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Microchip")
+			)
+			(property
+				(name "MPN")
+				(value "MCP2518FDT-E/SL")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C626758")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "CAN FD Controller SPI")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOIC*3.9x8.7mm*P1.27mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "91823c03-d23e-557f-842b-d36e1e412465")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U5")
+			(value "TCAN3414")
+			(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+			(datasheet "https://www.ti.com/lit/gpn/tcan3414")
+			(description "High-Speed CAN Transceiver, 1Mbps, 3.3V supply, low power standby mode, shutdown mode, SOT-23-8/SOIC-8")
+			(fields
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "MPN") "TCAN3414DR")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C22396693")
+				(field
+					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/gpn/tcan3414")
+				(field
+					(name "Description") "High-Speed CAN Transceiver, 1Mbps, 3.3V supply, low power standby mode, shutdown mode, SOT-23-8/SOIC-8")
+			)
+			(libsource
+				(lib "Interface_CAN_LIN")
+				(part "TCAN334")
+				(description "High-Speed CAN Transceiver, 1Mbps, 3.3V supply, low power standby mode, shutdown mode, SOT-23-8/SOIC-8")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "MPN")
+				(value "TCAN3414DR")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C22396693")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "High-Speed CAN Transceiver")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*TSOT?23* *SOIC*3.9x4.9mm*P1.27mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1e3e5e05-3360-57eb-8b49-33ba9e314dae")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U6")
+			(value "74LVC1G32")
+			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(datasheet "https://www.ti.com/lit/gpn/sn74lvc1g32")
+			(description "Single OR Gate, Low-Voltage CMOS")
+			(fields
+				(field
+					(name "Manufacturer") "Texas Instruments")
+				(field
+					(name "MPN") "SN74LVC1G32DBVR")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C10096")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/gpn/sn74lvc1g32")
+				(field
+					(name "Description") "Single OR Gate, Low-Voltage CMOS")
+			)
+			(libsource
+				(lib "74xGxx")
+				(part "74LVC1G32")
+				(description "Single OR Gate, Low-Voltage CMOS")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Texas Instruments")
+			)
+			(property
+				(name "MPN")
+				(value "SN74LVC1G32DBVR")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C10096")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Single Gate OR LVC CMOS")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT* SG-*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6952a1a3-53aa-5938-99cb-494292cec361")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Y1")
+			(value "40MHz")
+			(footprint "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm")
+			(datasheet "https://jlcpcb.com/partdetail/C1670009")
+			(description "Crystal oscillator with standby, CMOS output, 3.2 x 2.5 mm (1 STBY, 2 GND, 3 OUT, 4 VDD)")
+			(fields
+				(field
+					(name "Manufacturer") "Abracon")
+				(field
+					(name "MPN") "ASE-40.000MHZ-L-C-T")
+				(field
+					(name "Supplier") "LCSC")
+				(field
+					(name "Supplier PN") "C1670009")
+				(field
+					(name "Footprint") "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm")
+				(field
+					(name "Datasheet") "https://jlcpcb.com/partdetail/C1670009")
+				(field
+					(name "Description") "Crystal oscillator with standby, CMOS output, 3.2 x 2.5 mm (1 STBY, 2 GND, 3 OUT, 4 VDD)")
+			)
+			(libsource
+				(lib "obd2_dongle")
+				(part "XO-STBY")
+				(description "Crystal oscillator with standby, CMOS output, 3.2 x 2.5 mm (1 STBY, 2 GND, 3 OUT, 4 VDD)")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Abracon")
+			)
+			(property
+				(name "MPN")
+				(value "ASE-40.000MHZ-L-C-T")
+			)
+			(property
+				(name "Supplier")
+				(value "LCSC")
+			)
+			(property
+				(name "Supplier PN")
+				(value "C1670009")
+			)
+			(property
+				(name "Sheetname")
+				(value "obd2_dongle")
+			)
+			(property
+				(name "Sheetfile")
+				(value "obd2_dongle.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f3daf745-efa3-588d-bc11-3c3de10c457b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "74xGxx")
+			(part "74LVC1G32")
+			(description "Single OR Gate, Low-Voltage CMOS")
+			(docs "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf")
+			(footprints
+				(fp "SOT*")
+				(fp "SG-*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LVC1G32")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf")
+				(field
+					(name "Description") "Single OR Gate, Low-Voltage CMOS")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector")
+			(part "Conn_ARM_JTAG_SWD_10")
+			(description "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface")
+			(docs "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf")
+			(footprints
+				(fp "PinHeader?2x05?P1.27mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_ARM_JTAG_SWD_10")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf")
+				(field
+					(name "Description") "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VTref")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "SWDIO/TMS")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "SWCLK/TCK")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "SWO/TDO")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "KEY")
+					(type "no_connect")
+				)
+				(pin
+					(num "8")
+					(name "NC/TDI")
+					(type "output")
+				)
+				(pin
+					(num "9")
+					(name "GNDDetect")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "~{RESET}")
+					(type "open_collector")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x05")
+			(description "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x05")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_02x08_Top_Bottom")
+			(description "Generic connector, double row, 02x08, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_2x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_02x08_Top_Bottom")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, double row, 02x08, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "Pin_8")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "Pin_9")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "Pin_10")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "Pin_11")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "Pin_12")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "Pin_13")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "Pin_14")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "Pin_15")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "Pin_16")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D")
+			(description "Diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Diode")
+				(field
+					(name "Sim.Device") "D")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D_Schottky")
+			(description "Schottky diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_Schottky")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Schottky diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D_TVS")
+			(description "Bidirectional transient-voltage-suppression diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_TVS")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Bidirectional transient-voltage-suppression diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D_TVS_Dual_AAC")
+			(description "Bidirectional dual transient-voltage-suppression diode, center on pin 3")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_TVS_Dual_AAC")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Bidirectional dual transient-voltage-suppression diode, center on pin 3")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "common")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "Fuse")
+			(description "Fuse")
+			(footprints
+				(fp "*Fuse*")
+			)
+			(fields
+				(field
+					(name "Reference") "F")
+				(field
+					(name "Value") "Fuse")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Fuse")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "L")
+			(description "Inductor")
+			(footprints
+				(fp "Choke_*")
+				(fp "*Coil*")
+				(fp "Inductor_*")
+				(fp "L_*")
+			)
+			(fields
+				(field
+					(name "Reference") "L")
+				(field
+					(name "Value") "L")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Interface_CAN_LIN")
+			(part "MCP2517FD-xSL")
+			(description "External CAN FD Controller with SPI Interface, SOIC-14")
+			(docs "https://ww1.microchip.com/downloads/en/DeviceDoc/MCP2517FD-External-CAN-FD-Controller-with-SPI-Interface-20005688B.pdf")
+			(footprints
+				(fp "SOIC*3.9x8.7mm*P1.27mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "MCP2517FD-xSL")
+				(field
+					(name "Footprint") "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
+				(field
+					(name "Datasheet") "https://ww1.microchip.com/downloads/en/DeviceDoc/MCP2517FD-External-CAN-FD-Controller-with-SPI-Interface-20005688B.pdf")
+				(field
+					(name "Description") "External CAN FD Controller with SPI Interface, SOIC-14")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "TXCAN")
+					(type "output")
+				)
+				(pin
+					(num "2")
+					(name "RXCAN")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "CLKO/SOF")
+					(type "output")
+				)
+				(pin
+					(num "4")
+					(name "~{INT}")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "OSC2")
+					(type "output")
+				)
+				(pin
+					(num "6")
+					(name "OSC1")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "8")
+					(name "~{INT1}/GPIO1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "~{INT0}/GPIO0/XSTBY")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "SCK")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "SDI")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "SDO")
+					(type "output")
+				)
+				(pin
+					(num "13")
+					(name "~{CS}")
+					(type "input")
+				)
+				(pin
+					(num "14")
+					(name "VDD")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Interface_CAN_LIN")
+			(part "TCAN334")
+			(description "High-Speed CAN Transceiver, 1Mbps, 3.3V supply, low power standby mode, shutdown mode, SOT-23-8/SOIC-8")
+			(docs "http://www.ti.com/lit/ds/symlink/tcan337.pdf")
+			(footprints
+				(fp "*TSOT?23*")
+				(fp "*SOIC*3.9x4.9mm*P1.27mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TCAN334")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/tcan337.pdf")
+				(field
+					(name "Description") "High-Speed CAN Transceiver, 1Mbps, 3.3V supply, low power standby mode, shutdown mode, SOT-23-8/SOIC-8")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "TXD")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "RXD")
+					(type "tri_state")
+				)
+				(pin
+					(num "5")
+					(name "SHDN")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "CANL")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "CANH")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "STB")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "Switch")
+			(part "SW_Push")
+			(description "Push button switch, generic, two pins")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW_Push")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, generic, two pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "obd2_dongle")
+			(part "ESP32-MINI-1")
+			(description "ESP32-U4WDH module, Wi-Fi + Bluetooth 4.2 BR/EDR + BLE, 4 MB flash, PCB antenna, 13.2 x 19 mm")
+			(docs "https://www.espressif.com/sites/default/files/documentation/esp32-mini-1_datasheet_en.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ESP32-MINI-1")
+				(field
+					(name "Footprint") "obd2_dongle:ESP32-MINI-1")
+				(field
+					(name "Datasheet") "https://www.espressif.com/sites/default/files/documentation/esp32-mini-1_datasheet_en.pdf")
+				(field
+					(name "Description") "ESP32-U4WDH module, Wi-Fi + Bluetooth 4.2 BR/EDR + BLE, 4 MB flash, PCB antenna, 13.2 x 19 mm")
+			)
+			(pins
+				(pin
+					(num "3")
+					(name "3V3")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "I36")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "I37")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "I38")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "I39")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "I34")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "I35")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "IO32")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "IO33")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "IO25")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "IO26")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "IO27")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "IO14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "IO12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "IO13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "IO15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "IO2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "21")
+					(name "IO0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "IO4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "23")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "24")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "25")
+					(name "IO9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "IO10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "29")
+					(name "IO5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "IO18")
+					(type "bidirectional")
+				)
+				(pin
+					(num "31")
+					(name "IO23")
+					(type "bidirectional")
+				)
+				(pin
+					(num "32")
+					(name "IO19")
+					(type "bidirectional")
+				)
+				(pin
+					(num "33")
+					(name "IO22")
+					(type "bidirectional")
+				)
+				(pin
+					(num "34")
+					(name "IO21")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "RXD0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "36")
+					(name "TXD0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "37")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "27")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "38")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "39")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "40")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "41")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "42")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "43")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "44")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "45")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "46")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "47")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "48")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "49")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "50")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "51")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "52")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "53")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "54")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "55")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "obd2_dongle")
+			(part "LM5163")
+			(description "6 V to 100 V, 0.5 A synchronous constant-on-time buck converter, SO PowerPAD-8")
+			(docs "https://www.ti.com/lit/gpn/lm5163")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "LM5163")
+				(field
+					(name "Footprint") "Package_SO:TI_SO-PowerPAD-8_ThermalVias")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/gpn/lm5163")
+				(field
+					(name "Description") "6 V to 100 V, 0.5 A synchronous constant-on-time buck converter, SO PowerPAD-8")
+			)
+			(pins
+				(pin
+					(num "2")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "EN/UVLO")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "RON")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "FB")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "PGOOD")
+					(type "open_collector")
+				)
+				(pin
+					(num "7")
+					(name "BST")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "SW")
+					(type "output")
+				)
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "9")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "obd2_dongle")
+			(part "TLV803S")
+			(description "3-pin voltage supervisor, 2.93 V threshold, 200 ms delay, open-drain active-low reset, SOT-23")
+			(docs "https://www.ti.com/lit/gpn/tlv803")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TLV803S")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/gpn/tlv803")
+				(field
+					(name "Description") "3-pin voltage supervisor, 2.93 V threshold, 200 ms delay, open-drain active-low reset, SOT-23")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "~{RESET}")
+					(type "open_collector")
+				)
+				(pin
+					(num "3")
+					(name "VDD")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "obd2_dongle")
+			(part "XO-STBY")
+			(description "Crystal oscillator with standby, CMOS output, 3.2 x 2.5 mm (1 STBY, 2 GND, 3 OUT, 4 VDD)")
+			(docs "https://abracon.com/Oscillators/ASEseries.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "XO-STBY")
+				(field
+					(name "Footprint") "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm")
+				(field
+					(name "Datasheet") "https://abracon.com/Oscillators/ASEseries.pdf")
+				(field
+					(name "Description") "Crystal oscillator with standby, CMOS output, 3.2 x 2.5 mm (1 STBY, 2 GND, 3 OUT, 4 VDD)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "~{ST}")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "OUT")
+					(type "output")
+				)
+				(pin
+					(num "4")
+					(name "VDD")
+					(type "power_in")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "74xGxx")
+			(uri "${KICAD10_SYMBOL_DIR}/74xGxx.kicad_sym")
+		)
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Interface_CAN_LIN")
+			(uri "${KICAD10_SYMBOL_DIR}/Interface_CAN_LIN.kicad_sym")
+		)
+		(library
+			(logical "Switch")
+			(uri "${KICAD10_SYMBOL_DIR}/Switch.kicad_sym")
+		)
+		(library
+			(logical "obd2_dongle")
+			(uri "${KIPRJMOD}/obd2_dongle.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "Default")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C20")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R33")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R34")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R35")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R37")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R38")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R39")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R42")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "3V3_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "VDD_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "14")
+				(pinfunction "VDD_14")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "3")
+				(pinfunction "VCC_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U6")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "Y1")
+				(pin "4")
+				(pinfunction "VDD_4")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "/CANH")
+			(class "CAN bus")
+			(node
+				(ref "D8")
+				(pin "2")
+				(pinfunction "A2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "7")
+				(pinfunction "CANH_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "3")
+			(name "/CANL")
+			(class "CAN bus")
+			(node
+				(ref "D8")
+				(pin "1")
+				(pinfunction "A1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "14")
+				(pinfunction "Pin_14_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "6")
+				(pinfunction "CANL_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "4")
+			(name "/CAN_INT")
+			(class "Default")
+			(node
+				(ref "R34")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "I35_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U4")
+				(pin "4")
+				(pinfunction "~{INT}_4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "5")
+			(name "/CAN_INT1")
+			(class "Default")
+			(node
+				(ref "R32")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "22")
+				(pinfunction "IO4_22")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U4")
+				(pin "8")
+				(pinfunction "~{INT1}/GPIO1_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "6")
+			(name "/CAN_RX")
+			(class "Default")
+			(node
+				(ref "R39")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "I37_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U4")
+				(pin "2")
+				(pinfunction "RXCAN_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "4")
+				(pinfunction "RXD_4")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "7")
+			(name "/CAN_SHDN")
+			(class "Default")
+			(node
+				(ref "R36")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "26")
+				(pinfunction "IO10_26")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "5")
+				(pinfunction "SHDN_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "8")
+			(name "/CAN_STB")
+			(class "Default")
+			(node
+				(ref "R35")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "IO27_15")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U5")
+				(pin "8")
+				(pinfunction "STB_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "9")
+			(name "/CAN_TX")
+			(class "Default")
+			(node
+				(ref "R42")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "1")
+				(pinfunction "TXCAN_1")
+				(pintype "output")
+			)
+			(node
+				(ref "U6")
+				(pin "1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "10")
+			(name "/CAN_TXD")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "1")
+				(pinfunction "TXD_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U6")
+				(pin "4")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "11")
+			(name "/DBG_RX")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R21")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "/DBG_RX_M")
+			(class "Default")
+			(node
+				(ref "R21")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "35")
+				(pinfunction "RXD0_35")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "/DBG_TX")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "/DBG_TX_M")
+			(class "Default")
+			(node
+				(ref "R20")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "36")
+				(pinfunction "TXD0_36")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "15")
+			(name "/EN")
+			(class "Default")
+			(node
+				(ref "C14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R22")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "EN_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "16")
+			(name "/EN_J")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "10")
+				(pinfunction "~{RESET}_10")
+				(pintype "open_collector")
+			)
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R22")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "/FB")
+			(class "Default")
+			(node
+				(ref "C8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "FB_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "18")
+			(name "/IO0")
+			(class "Default")
+			(node
+				(ref "R12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R23")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "21")
+				(pinfunction "IO0_21")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "19")
+			(name "/IO0_J")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R23")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "/LED_BT")
+			(class "Default")
+			(node
+				(ref "D5")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "IO25_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "21")
+			(name "/LED_CAN")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "33")
+				(pinfunction "IO22_33")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "22")
+			(name "/LED_LINK")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "IO26_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "23")
+			(name "/LED_PWR")
+			(class "Default")
+			(node
+				(ref "D6")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "34")
+				(pinfunction "IO21_34")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "24")
+			(name "/OSC_EN")
+			(class "Default")
+			(node
+				(ref "R29")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "20")
+				(pinfunction "IO2_20")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "Y1")
+				(pin "1")
+				(pinfunction "~{ST}_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "25")
+			(name "/PAIR_BTN")
+			(class "Default")
+			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "IO32_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "26")
+			(name "/SPI_CS")
+			(class "Default")
+			(node
+				(ref "R33")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "29")
+				(pinfunction "IO5_29")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U4")
+				(pin "13")
+				(pinfunction "~{CS}_13")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "27")
+			(name "/SPI_MISO")
+			(class "Default")
+			(node
+				(ref "R38")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "32")
+				(pinfunction "IO19_32")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U4")
+				(pin "12")
+				(pinfunction "SDO_12")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "28")
+			(name "/SPI_MOSI")
+			(class "Default")
+			(node
+				(ref "R41")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "31")
+				(pinfunction "IO23_31")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U4")
+				(pin "11")
+				(pinfunction "SDI_11")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "29")
+			(name "/SPI_SCK")
+			(class "Default")
+			(node
+				(ref "R40")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "30")
+				(pinfunction "IO18_30")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U4")
+				(pin "10")
+				(pinfunction "SCK_10")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "30")
+			(name "/SW")
+			(class "Power")
+			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "SW_8")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "31")
+			(name "/TCK")
+			(class "Default")
+			(node
+				(ref "R24")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "18")
+				(pinfunction "IO13_18")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "32")
+			(name "/TCK_J")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "SWCLK/TCK_4")
+				(pintype "output")
+			)
+			(node
+				(ref "R24")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "/TDI")
+			(class "Default")
+			(node
+				(ref "R26")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R27")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "17")
+				(pinfunction "IO12_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "34")
+			(name "/TDI_J")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "8")
+				(pinfunction "NC/TDI_8")
+				(pintype "output")
+			)
+			(node
+				(ref "R26")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "/TDO")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "6")
+				(pinfunction "SWO/TDO_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "19")
+				(pinfunction "IO15_19")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "36")
+			(name "/TMS")
+			(class "Default")
+			(node
+				(ref "R25")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "16")
+				(pinfunction "IO14_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "37")
+			(name "/TMS_J")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "SWDIO/TMS_2")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R25")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "38")
+			(name "/TX_INH")
+			(class "Default")
+			(node
+				(ref "R37")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "IO33_12")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U6")
+				(pin "2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "39")
+			(name "/UVLO")
+			(class "Default")
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "EN/UVLO_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "40")
+			(name "/VBAT")
+			(class "Power")
+			(node
+				(ref "F1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "16")
+				(pinfunction "Pin_16_16")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "/VBAT_SENSE")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "I34_9")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "42")
+			(name "/VIN")
+			(class "Power")
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "VIN_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "43")
+			(name "/VTREF")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "VTref_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "R19")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "44")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C19")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C20")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "3")
+				(pinfunction "common_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "GND_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "9")
+				(pinfunction "GNDDetect_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R27")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R28")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R29")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R31")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R32")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R36")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R40")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R41")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "GND_9")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "27")
+				(pinfunction "GND_27")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "38")
+				(pinfunction "GND_38")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "39")
+				(pinfunction "GND_39")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "40")
+				(pinfunction "GND_40")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "41")
+				(pinfunction "GND_41")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "42")
+				(pinfunction "GND_42")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "43")
+				(pinfunction "GND_43")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "44")
+				(pinfunction "GND_44")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "45")
+				(pinfunction "GND_45")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "46")
+				(pinfunction "GND_46")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "47")
+				(pinfunction "GND_47")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "48")
+				(pinfunction "GND_48")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "49")
+				(pinfunction "GND_49")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "50")
+				(pinfunction "GND_50")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "51")
+				(pinfunction "GND_51")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "52")
+				(pinfunction "GND_52")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "53")
+				(pinfunction "GND_53")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "54")
+				(pinfunction "GND_54")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "55")
+				(pinfunction "GND_55")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "7")
+				(pinfunction "VSS_7")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U6")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "Y1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "45")
+			(name "Net-(C7-Pad2)")
+			(class "Default")
+			(node
+				(ref "C7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "46")
+			(name "Net-(D1-A)")
+			(class "Power")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "A1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "47")
+			(name "Net-(D1-K)")
+			(class "Power")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "48")
+			(name "Net-(D3-A)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "49")
+			(name "Net-(D4-A)")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "50")
+			(name "Net-(D5-A)")
+			(class "Default")
+			(node
+				(ref "D5")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "51")
+			(name "Net-(D6-A)")
+			(class "Default")
+			(node
+				(ref "D6")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "52")
+			(name "Net-(D7-K)")
+			(class "Default")
+			(node
+				(ref "D7")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "53")
+			(name "Net-(L2-Pad2)")
+			(class "Power")
+			(node
+				(ref "L2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "54")
+			(name "Net-(U1-BST)")
+			(class "Power")
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "BST_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "55")
+			(name "Net-(U1-RON)")
+			(class "Default")
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "RON_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "56")
+			(name "Net-(U3-~{RESET})")
+			(class "Default")
+			(node
+				(ref "R14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "~{RESET}_2")
+				(pintype "open_collector")
+			)
+		)
+		(net
+			(code "57")
+			(name "Net-(U4-OSC1)")
+			(class "Default")
+			(node
+				(ref "R30")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "6")
+				(pinfunction "OSC1_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "58")
+			(name "Net-(U4-~{INT0}{slash}GPIO0{slash}XSTBY)")
+			(class "Default")
+			(node
+				(ref "R28")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "9")
+				(pinfunction "~{INT0}/GPIO0/XSTBY_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "59")
+			(name "Net-(Y1-OUT)")
+			(class "Default")
+			(node
+				(ref "R30")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R31")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Y1")
+				(pin "3")
+				(pinfunction "OUT_3")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "60")
+			(name "unconnected-(J1-Pin_1-Pad1)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "61")
+			(name "unconnected-(J1-Pin_2-Pad2)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "62")
+			(name "unconnected-(J1-Pin_3-Pad3)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "63")
+			(name "unconnected-(J1-Pin_7-Pad7)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "64")
+			(name "unconnected-(J1-Pin_8-Pad8)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "65")
+			(name "unconnected-(J1-Pin_9-Pad9)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "9")
+				(pinfunction "Pin_9_9")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "66")
+			(name "unconnected-(J1-Pin_10-Pad10)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "10")
+				(pinfunction "Pin_10_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "67")
+			(name "unconnected-(J1-Pin_11-Pad11)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "11")
+				(pinfunction "Pin_11_11")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "68")
+			(name "unconnected-(J1-Pin_12-Pad12)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "12")
+				(pinfunction "Pin_12_12")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(J1-Pin_13-Pad13)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "13")
+				(pinfunction "Pin_13_13")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "70")
+			(name "unconnected-(J1-Pin_15-Pad15)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "15")
+				(pinfunction "Pin_15_15")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "71")
+			(name "unconnected-(J2-KEY-Pad7)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "7")
+				(pinfunction "KEY_7")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "72")
+			(name "unconnected-(U1-PGOOD-Pad6)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "PGOOD_6")
+				(pintype "open_collector+no_connect")
+			)
+		)
+		(net
+			(code "73")
+			(name "unconnected-(U2-I36-Pad4)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "I36_4")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "74")
+			(name "unconnected-(U2-I38-Pad6)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "I38_6")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "75")
+			(name "unconnected-(U2-I39-Pad7)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "I39_7")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "76")
+			(name "unconnected-(U2-IO9-Pad25)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "25")
+				(pinfunction "IO9_25")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "77")
+			(name "unconnected-(U2-NC-Pad23)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "23")
+				(pinfunction "NC_23")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "78")
+			(name "unconnected-(U2-NC-Pad24)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "24")
+				(pinfunction "NC_24")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "79")
+			(name "unconnected-(U2-NC-Pad28)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "28")
+				(pinfunction "NC_28")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "80")
+			(name "unconnected-(U2-NC-Pad37)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "37")
+				(pinfunction "NC_37")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "81")
+			(name "unconnected-(U4-CLKO{slash}SOF-Pad3)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "3")
+				(pinfunction "CLKO/SOF_3")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "82")
+			(name "unconnected-(U4-OSC2-Pad5)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "5")
+				(pinfunction "OSC2_5")
+				(pintype "output+no_connect")
+			)
+		)
+	)
+)

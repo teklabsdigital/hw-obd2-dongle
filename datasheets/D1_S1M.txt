@@ -1,0 +1,268 @@
+
+===== page 1 =====
+DATA SHEET
+www.onsemi.com
+General-Purpose Rectifiers
+S1A - S1M
+1 2
+Cathode Anode
+Description
+In the world of commodity rectifiers, onsemi S1 family of 1 A,
+P−I−N, SMA rectifiers stand out for their optimized low leakage, low
+capacitance, and fast response time. This was achieved while
+maintaining the industry standard VF max of 1.1 V at 1 A and a 30 A
+surge rating. In today’s world, where system power efficiency is a
+critical differentiating feature, these advantages can be leveraged to
+support those higher efficiency goals.
+Features
+• 1 AIF(AV) Current Rating
+• Glass Passivated
+• Low Leakage:
+♦ 1 mA Maximum at 25°C
+♦ 50 mA Maximum at 125°C
+• Fast Response: 1.8 ms (Typical)
+• 30 A Surge Rating
+• 50 V to 1000 V Reverse Voltage Ratings
+• 6.6 pF Typical Capacitance
+• UL Certified, UL #E258596
+• These Devices are Pb−Free, Halogen Free/BFR Free and are RoHS
+Compliant
+1
+2
+SMA
+CASE 403AE
+MARKING DIAGRAM
+ON
+ZXYY
+DDDD
+Z = Assembly Plant Code
+X = Last Digit of Year of Manufacture
+YY = Weekly Code of Manufacture
+DDDD = Specific Device Code
+ORDERING INFORMATION
+Part Number Device Code Marking Package Shipping†
+S1A S1A DO−214AC (SMA)
+(Pb−Free)
+7500 / Tape & Reel
+S1B S1B 7500 / Tape & Reel
+S1D S1D 7500 / Tape & Reel
+S1G S1G 7500 / Tape & Reel
+S1J S1J 7500 / Tape & Reel
+S1K S1K 7500 / Tape & Reel
+S1M S1M 7500 / Tape & Reel
+†For information on tape and reel specifications, including part orientation and tape sizes, please refer to our Tape and Reel Packaging
+Specifications Brochure, BRD8011/D.
+© Semiconductor Components Industries, LLC, 2001
+August, 2021 − Rev. 3
+1 Publication Order Number:
+S1M/D
+===== page 2 =====
+S1A − S1M
+ABSOLUTE MAXIMUM RATINGS (TA = 25°C unless otherwise noted) (Note 1)
+Value
+Symbol Parameter
+S1A S1B S1D S1G S1J S1K S1M
+Unit
+VRRM Maximum Repetitive Reverse Voltage 50 100 200 400 600 800 1000 V
+IF(AV) Average Rectified Forward Current at
+TA = 100°C
+1.0 A
+IFSM Non−Repetitive Peak Forward Surge
+Current 8.3 ms Single Half−Sine−Wave
+30 A
+TSTG Storage Temperature Range−55 to +150 °C
+TJ Operating Junction Temperature−55 to +150 °C
+Stresses exceeding those listed in the Maximum Ratings table may damage the device. If any of these limits are exceeded, device functionality
+should not be assumed, damage may occur and reliability may be affected.
+1. These ratings are limiting values above which the serviceability of any semiconductor device maybe impaired.
+THERMAL CHARACTERISTICS (TA = 25°C unless otherwise noted) (Note 1)
+Symbol Characteristic Value Unit
+PD Power Dissipation 1.4 W
+RqJA Thermal Resistance, Junction to Ambient (Note 2) 85 °C/W
+RqJA Thermal Resistance, Junction to Ambient (Note 3) 170 °C/W
+ΨJL Junction−Lead Thermal Characteristics (Note 3) 25 °C/W
+2. 3. Device mounted on FR−4 PCB, land pattern size: 25 mm2 (5 x 5 mm).
+Device mounted on FR−4 PCB, land pattern size: 4.6375 mm2 (2.65 x 1.75 mm).
+ELECTRICAL CHARACTERISTICS (TA = 25°C unless otherwise noted)
+Symbol Parameter Conditions Min Typ Max Unit
+VF Forward Voltage IF = 1.0 A− − 1.1 V
+trr Reverse Recovery Time IF = 0.5 A, IR = 1.0 A
+Irr = 0.25 A
+− 1.8− ms
+IR Reverse Current at Rated VR TA = 25°C− − 1.0 mA
+TA = 125°C− − 50
+CJ Junction Capacitance VR = 4.0 V, f = 1.0 MHz− 6.6− pF
+Product parametric performance is indicated in the Electrical Characteristics for the listed test conditions, unless otherwise noted. Product
+performance may not be indicated by the Electrical Characteristics if operated under different conditions.
+www.onsemi.com
+2
+===== page 3 =====
+CT , Total Capacitance (pF)
+IFSM, Peak Forward Surge Current (A)
+IF , Average Rectified Forward Current (A)
+2
+1
+0
+30
+25
+20
+15
+10
+5
+0
+100
+50
+10
+5
+1
+S1A − S1M
+TYPICAL PERFORMANCE CHARACTERISTICS
+IF , Forward Current (A)
+100
+10
+1
+0.1
+0.01
+0 25 50 75 100 125 150 175
+Lead Temperature (°C)
+Figure 1. Forward Current Derating Curve 0.6 0.8 1 1.2 1.4 1.6 1.8
+VF , Forward Voltage (°C)
+Figure 2. Forward Voltage Characteristics
+8.3 ms Single Half Sine−Wave
+JEDEC Method
+IR, Reverse Current (mA)
+100
+10
+1
+0.1
+0.01
+0.001
+TJ = 125°C
+TJ = 75°C
+TJ = 25°C
+1 2 5 10 20 50 100
+Number of Cycles at 60 Hz
+Figure 3. Non−Repetitive Surge Current 0 20 40 60 80 100 120 140
+Percent of Rated Peak Reverse Voltage (%)
+Figure 4. Reverse Current vs. Reverse Voltage
+TJ = 25°C
+f = 1.0 MHz
+Vsig = 50 mV p−p
+Transient Thermal Impedance (°C/W)
+100
+50
+10
+5
+1
+Units Mounted 20” x 20” (5.4 inches (0.013 Thick Copper On
+mm2) + 0.5 mil
+mm)
+Land Areas
+0.01 0.1 1 10 100
+VR, Reverse Voltage (V)
+Figure 5. Total Capacitance 0.01 0.1 1 10 100
+Pulse Duration (s)
+Figure 6. Thermal Impedance Characteristics
+www.onsemi.com
+3
+===== page 4 =====
+MECHANICAL CASE OUTLINE
+PACKAGE DIMENSIONS
+SMA
+CASE 403AE
+ISSUE O
+DATE 31 AUG 2016
+B
+B 5.60
+4.80
+0.13 M C B A
+2.65
+2.95
+2.50
+B 1.65
+1.20
+1.75
+A
+2.50 MAX
+B 4.75
+4.00
+TOP VIEW
+A
+4.30
+LAND PATTERN RECOMMENDATION
+2.20
+1.90
+B 0.203
+0.050
+0.30
+0.05
+C
+2.05
+1.95
+SIDE VIEW
+0.13 M C B A
+NOTES:
+A. EXCEPT WHERE NOTED, CONFORMS
+TO JEDEC DO214 VARIATION AC.
+B DOES NOT COMPLY JEDEC STANDARD
+VALUE.
+C. ALL DIMENSIONS ARE IN MILLIMETERS.
+D. DIMENSIONS ARE EXCLUSIVE OF
+BURRS, MOLD FLASH AND TIE BAR
+PROTRUSIONS.
+E. DIMENSIONS AND TOLERANCE AS
+PER ASME Y14.5−2009.
+E. LAND PATTERN STD. DIOM5025X231M
+8
+0
+°
+°
+R0.15 4X
+GAGE PLANE
+0.45
+0.41
+0.15
+8
+0
+°
+°
+1.52
+0.75
+DETAIL A
+SCALE 20 : 1
+DOCUMENT NUMBER:
+98AON13440G
+Electronic versions are uncontrolled except when accessed directly from the Document Repository.
+Printed versions are uncontrolled except when stamped “CONTROLLED COPY” in red.
+DESCRIPTION:
+SMA
+PAGE 1 OF 1
+onsemi and are trademarks of Semiconductor Components Industries, LLC dba onsemi or its subsidiaries in the United States and/or other countries. onsemi reserves
+the right to make changes without further notice to any products herein. onsemi makes no warranty, representation or guarantee regarding the suitability of its products for any particular
+purpose, nor does onsemi assume any liability arising out of the application or use of any product or circuit, and specifically disclaims any and all liability, including without limitation
+special, consequential or incidental damages. onsemi does not convey any license under its patent rights nor the rights of others.
+© Semiconductor Components Industries, LLC, 2016 www.onsemi.com
+===== page 5 =====
+onsemi, , and other names, marks, and brands are registered and/or common law trademarks of Semiconductor Components Industries, LLC dba “onsemi” or its affiliates
+and/or subsidiaries in the United States and/or other countries. onsemi owns the rights to a number of patents, trademarks, copyrights, trade secrets, and other intellectual property.
+A listing of onsemi’s product/patent coverage may be accessed at www.onsemi.com/site/pdf/Patent−Marking.pdf. onsemi reserves the right to make changes at any time to any
+products or information herein, without notice. The information herein is provided “as−is” and onsemi makes no warranty, representation or guarantee regarding the accuracy of the
+information, product features, availability, functionality, or suitability of its products for any particular purpose, nor does onsemi assume any liability arising out of the application or use
+of any product or circuit, and specifically disclaims any and all liability, including without limitation special, consequential or incidental damages. Buyer is responsible for its products
+and applications using onsemi products, including compliance with all laws, regulations and safety requirements or standards, regardless of any support or applications information
+provided by onsemi. “Typical” parameters which may be provided in onsemi data sheets and/or specifications can and do vary in different applications and actual performance may
+vary over time. All operating parameters, including “Typicals” must be validated for each customer application by customer’s technical experts. onsemi does not convey any license
+under any of its intellectual property rights nor the rights of others. onsemi products are not designed, intended, or authorized for use as a critical component in life support systems
+or any FDA Class 3 medical devices or medical devices with a same or similar classification in a foreign jurisdiction or any devices intended for implantation in the human body. Should
+Buyer purchase or use onsemi products for any such unintended or unauthorized application, Buyer shall indemnify and hold onsemi and its officers, employees, subsidiaries, affiliates,
+and distributors harmless against all claims, costs, damages, and expenses, and reasonable attorney fees arising out of, directly or indirectly, any claim of personal injury or death
+associated with such unintended or unauthorized use, even if such claim alleges that onsemi was negligent regarding the design or manufacture of the part. onsemi is an Equal
+Opportunity/Affirmative Action Employer. This literature is subject to all applicable copyright laws and is not for resale in any manner.
+ADDITIONAL INFORMATION
+TECHNICAL PUBLICATIONS:
+Technical Library: www.onsemi.com/design/resources/technical−documentation
+onsemi Website: www.onsemi.com
+ONLINE SUPPORT: www.onsemi.com/support
+For additional information, please contact your local Sales Representative at
+www.onsemi.com/support/sales
+

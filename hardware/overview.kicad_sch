@@ -1,0 +1,720 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f3a9c2d4-6b1e-4a7c-8d5f-0e2b4c6a8d17")
+	(paper "A3")
+	(title_block
+		(title "Bluetooth OBD-II dongle (CAN / CAN FD)")
+		(date "2026-11-22")
+		(rev "A (not built)")
+		(company "Teklabs Digital")
+		(comment 1 "Circuit design copyright 2026 Trevor Attema, Teklabs Digital")
+	)
+	(lib_symbols)
+	(text "Overview: how the Bluetooth OBD-II dongle works"
+		(exclude_from_sim no)
+		(at 15 17 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left bottom)
+		)
+		(uuid "96ea2b41-803e-59ae-89ea-87c9a982554a")
+	)
+	(text "A plain-English guide to the schematic on page 1. Timings are datasheet values, not measurements: nothing here has been simulated or bench-tested. Page 3 is the quality-control report."
+		(exclude_from_sim no)
+		(at 15 22.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74a34e22-8b7c-5b67-b113-abca4f63adeb")
+	)
+	(text "1. What it is"
+		(exclude_from_sim no)
+		(at 15 31.5 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ef15d9b-9f00-521d-9a35-a497eae85177")
+	)
+	(text "A small dongle that plugs into the OBD-II (J1962) socket of a car or truck and links the vehicle CAN bus to a phone app over Bluetooth. It appears to"
+		(exclude_from_sim no)
+		(at 15 35.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5aed4ff-764f-56c4-8b86-cb177ef74500")
+	)
+	(text "   the app as a Bluetooth serial port (Classic SPP); BLE is also available in firmware."
+		(exclude_from_sim no)
+		(at 15 38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2a73930f-178a-5be6-b573-4bd11ad8879c")
+	)
+	(text "Vehicle side: CAN and CAN FD only (ISO 15765-4, the standard on cars since 2008). The older K-line protocols (ISO 9141-2, ISO 14230-4) are not fitted."
+		(exclude_from_sim no)
+		(at 15 43.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ac880d6-9315-56fc-b1b1-223ae156ef4c")
+	)
+	(text "Power comes from pin 16 of the socket, which is live even with the ignition off, on 12 V and 24 V vehicles. The dongle must therefore sleep when the"
+		(exclude_from_sim no)
+		(at 15 49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4528e77-fc10-55d0-9489-dd5e14bccd60")
+	)
+	(text "   bus is quiet."
+		(exclude_from_sim no)
+		(at 15 51.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "49e31b19-844f-50ac-be2b-012fb15f1326")
+	)
+	(text "2. Signal path in one line"
+		(exclude_from_sim no)
+		(at 15 58.75 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "136e011b-e2c1-587f-992a-793eb76c2e97")
+	)
+	(text "Power: J1 pin 16 > fuse F1 > TVS D2 > diode D1 > filter L2 / C2 / R3 > regulator U1 > +3V3."
+		(exclude_from_sim no)
+		(at 15 62.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "254d5661-67bd-5a27-a55b-970f98fccaeb")
+	)
+	(text "Data: J1 pins 6 / 14 > ESD diode D8 > transceiver U5 > CAN controller U4 > SPI > ESP32 U2 > Bluetooth."
+		(exclude_from_sim no)
+		(at 15 68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e262206d-986f-54d2-bd28-7094b2ff54e3")
+	)
+	(text "3. Key components"
+		(exclude_from_sim no)
+		(at 15 75 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "547cd182-2d30-5af0-bfa3-337face4c76e")
+	)
+	(text "J1: OBD-II connection. On this bench board it is a 5-pin 2.54 mm header carrying J1962 pins 16, 4, 5, 14 and 6. Pin 16 battery, pins 4 and 5 ground,"
+		(exclude_from_sim no)
+		(at 15 78.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2aa4c692-22b9-57fc-97af-fe8727bc0b8b")
+	)
+	(text "   pin 6 CAN-H, pin 14 CAN-L."
+		(exclude_from_sim no)
+		(at 15 81.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ac757db6-f99c-54c3-8112-320bf2e58bd5")
+	)
+	(text "F1: 2 A one-time fuse. Disconnects the dongle if something inside it shorts."
+		(exclude_from_sim no)
+		(at 15 87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dcb6dcdd-de63-527e-b03b-ae99f1a463f1")
+	)
+	(text "D2: 58 V TVS diode. Clamps voltage spikes in both directions, ahead of everything else."
+		(exclude_from_sim no)
+		(at 15 92.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d273db2-3b3f-5df2-a8e9-ec636e32e83d")
+	)
+	(text "D1: series diode. Blocks reverse battery; nothing behind it ever sees a negative voltage."
+		(exclude_from_sim no)
+		(at 15 98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0c212bd8-29be-55cd-af27-57aba9b92c07")
+	)
+	(text "L2, C2, R3: input filter. Keeps the 700 kHz regulator noise off the vehicle wiring. R3 (1 ohm) also limits the inrush current at plug-in and damps"
+		(exclude_from_sim no)
+		(at 15 103.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d13cde2-24aa-5385-8c4a-7aec7a4cb2dd")
+	)
+	(text "   ringing."
+		(exclude_from_sim no)
+		(at 15 106.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd81cf65-d354-5e84-88dd-40610036015f")
+	)
+	(text "U1 (LM5163) with L1: step-down regulator, 6 to 100 V in, 3.3 V out at up to 0.5 A. R4 / R5 / R6 set the under-voltage lockout: on above about 7.8 V,"
+		(exclude_from_sim no)
+		(at 15 111.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c4ba090-50dc-5cc4-90f6-0659de358650")
+	)
+	(text "   off below about 6.6 V."
+		(exclude_from_sim no)
+		(at 15 114.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a0185916-5bca-57ef-b4b7-ce00a8bb1086")
+	)
+	(text "R1 / R2: divider that lets the ESP32 measure battery voltage."
+		(exclude_from_sim no)
+		(at 15 120 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae71a456-5d1a-50be-b492-05d3c458f017")
+	)
+	(text "U3 (TLV803S): reset supervisor. Holds the ESP32 in reset until +3V3 is good, and again if it sags."
+		(exclude_from_sim no)
+		(at 15 125.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cb604526-30e1-5ff9-bc46-c22eb1c0c703")
+	)
+	(text "U2 (ESP32-MINI-1-H4): the microcontroller and Bluetooth radio, with a built-in antenna. Runs the firmware that translates between the app and the CAN"
+		(exclude_from_sim no)
+		(at 15 131 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56815bcf-84a0-5ecc-be80-6d6d87836c38")
+	)
+	(text "   bus."
+		(exclude_from_sim no)
+		(at 15 133.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d32806c-930e-5630-92dc-18b82f08d248")
+	)
+	(text "U4 (MCP2518FD): CAN FD controller. Builds and checks CAN frames; the ESP32 talks to it over SPI."
+		(exclude_from_sim no)
+		(at 15 139.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed069393-c610-5eca-a618-9800e673a301")
+	)
+	(text "Y1: 40 MHz clock for U4. A packaged oscillator with a standby pin, in place of a bare crystal. It is off until firmware drives OSC_EN high."
+		(exclude_from_sim no)
+		(at 15 144.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "68b7dff2-7a7d-5be0-8615-7dc987923d5c")
+	)
+	(text "U5 (TCAN3414): CAN transceiver. Converts logic levels to and from the two-wire bus; its bus pins survive shorts to +/-58 V. In standby it only"
+		(exclude_from_sim no)
+		(at 15 150.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3587c785-4d30-59ce-a7a6-9b46245661c5")
+	)
+	(text "   listens, and flags bus traffic so the ESP32 can wake up."
+		(exclude_from_sim no)
+		(at 15 153 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d6fe54f-282f-5b06-b8e3-30096cd93677")
+	)
+	(text "U6 (OR gate): transmit lock. While TX_INH is high, nothing can reach the transmit pin of U5, so the dongle cannot disturb the vehicle bus. TX_INH is"
+		(exclude_from_sim no)
+		(at 15 158.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9318755-639d-5b74-8e60-3f7b4a9288fe")
+	)
+	(text "   pulled high by a resistor."
+		(exclude_from_sim no)
+		(at 15 161.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d2dde1b2-aa05-5668-8a4c-ee0d13ca054f")
+	)
+	(text "D8: ESD protection on CAN-H and CAN-L, right at the connector."
+		(exclude_from_sim no)
+		(at 15 166.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db325c91-d337-5b04-a3f6-2072d681b88e")
+	)
+	(text "D3 to D6: status LEDs. PAIR button: Bluetooth pairing. There are no reset or boot buttons: a programmer on J2 / J3 drives EN and IO0 for reset and"
+		(exclude_from_sim no)
+		(at 15 172.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b81b8d91-9103-5837-b327-9fa39f2f25a2")
+	)
+	(text "   firmware download."
+		(exclude_from_sim no)
+		(at 15 175 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9f4361c3-38bf-55c8-864b-0f7856ed4412")
+	)
+	(text "J2 / J3: JTAG and serial headers for programming and debugging (1.27 mm through-hole)."
+		(exclude_from_sim no)
+		(at 15 180.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "75d5aeed-ea53-51e7-8ace-28feb48973c0")
+	)
+	(text "4. Why the vehicle bus is safe"
+		(exclude_from_sim no)
+		(at 15 187.5 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3840fe4-aa22-510c-b771-668b5d9c87a1")
+	)
+	(text "Every control pin of U4, U5 and U6 has a pull-up or pull-down resistor, so their state is fixed before the ESP32 runs: U6 output high (bus idle), U5"
+		(exclude_from_sim no)
+		(at 15 191.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "97976777-c13a-5b13-983d-f0dba6f500ef")
+	)
+	(text "   in standby with its driver off, U4 in Configuration mode (off the bus) with its clock stopped."
+		(exclude_from_sim no)
+		(at 15 194 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "664f83ac-7c49-52b3-95a5-1bddf979d734")
+	)
+	(text "The dongle can only transmit after firmware deliberately pulls TX_INH low. If firmware ever held the transmit line active by mistake, U5 cuts the"
+		(exclude_from_sim no)
+		(at 15 199.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "52337871-03c9-559f-b4e5-c529b9832390")
+	)
+	(text "   driver off by itself after 1.2 to 4 ms."
+		(exclude_from_sim no)
+		(at 15 202.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9e4664c7-eadc-57f9-9c52-fa544e64c43d")
+	)
+	(text "There is no 120 ohm termination: the dongle is a short stub on a bus that is already terminated."
+		(exclude_from_sim no)
+		(at 15 207.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc12d8c1-7d7e-57f8-9f82-5e6909d940bd")
+	)
+	(text "5. Start-up timing, from plug-in"
+		(exclude_from_sim no)
+		(at 15 214.75 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "8ccaab96-7ba5-59c5-b558-d00dbeae3b09")
+	)
+	(text "0 ms: plug in. The input capacitors charge through R3 in well under a millisecond."
+		(exclude_from_sim no)
+		(at 15 218.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "67349f05-207f-536c-bd44-e79c75eb5e23")
+	)
+	(text "VIN above about 7.8 V: U1 starts and ramps +3V3 up over about 3 ms (1.75 to 4.75 ms)."
+		(exclude_from_sim no)
+		(at 15 224 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6a0c7453-a11f-5577-b94a-11c619526580")
+	)
+	(text "+3V3 above about 2.5 V: U4 and U5 come out of their own power-on resets, into Configuration mode and standby. The bus pins are high-impedance below"
+		(exclude_from_sim no)
+		(at 15 229.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c4e408b-a62e-5ba7-92c3-b59885bf76cc")
+	)
+	(text "   that."
+		(exclude_from_sim no)
+		(at 15 232.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5df5a27c-0ef9-5bdb-a48d-5c114d70b697")
+	)
+	(text "+3V3 above 2.93 V: U3 starts its delay and releases the ESP32 reset 200 ms later (120 to 280 ms)."
+		(exclude_from_sim no)
+		(at 15 237.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "68dbe02c-b60c-5fd9-8da7-55eb1c3604ad")
+	)
+	(text "About 0.2 s: the ESP32 boot ROM reads the strapping pins (IO0 high, IO2 low, IO12 low, IO15 high, IO5 high) and loads the firmware. This takes a few"
+		(exclude_from_sim no)
+		(at 15 243.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c942e615-7981-5da9-b3eb-8775ed4c52be")
+	)
+	(text "   hundred milliseconds and depends on the firmware build."
+		(exclude_from_sim no)
+		(at 15 246 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "42c61489-a21f-5da4-a3be-3fcca88d038f")
+	)
+	(text "Firmware CAN start-up, TX_INH still high: OSC_EN high, wait 5 ms for Y1, up to 3 ms for U4 to accept the clock, reset and configure U4 over SPI,"
+		(exclude_from_sim no)
+		(at 15 251.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7636f3e-c6ec-5309-bc39-801e447483e4")
+	)
+	(text "   CAN_STB low, wait 30 microseconds, then TX_INH low."
+		(exclude_from_sim no)
+		(at 15 254.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "84012035-a1d6-51a8-9946-7922f4ed498a")
+	)
+	(text "Roughly 0.5 to 1 s after plug-in: on the bus and visible over Bluetooth. This total is an estimate."
+		(exclude_from_sim no)
+		(at 15 259.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "27ef179e-a5d1-5635-9ef9-7b056086b9f0")
+	)
+	(text "6. Sleep, wake and unplug"
+		(exclude_from_sim no)
+		(at 15 266.75 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0563728-3efe-57aa-97d2-d6c2b06d26b3")
+	)
+	(text "Sleep: when the bus goes quiet or the battery is low, firmware stops the clock, puts U5 in standby and the ESP32 in deep sleep. Estimated drain is"
+		(exclude_from_sim no)
+		(at 15 270.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "47b04db9-c6a3-5188-94bf-8b7c01bdd5a7")
+	)
+	(text "   about 60 microamps (up to about 100)."
+		(exclude_from_sim no)
+		(at 15 273.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c0c5d98c-a598-5524-85bd-c1bef0fd11ac")
+	)
+	(text "Wake: bus traffic makes U5 pull CAN_RX low, which wakes the ESP32 (pin I37). The PAIR button wakes it too. The ESP32 then boots as above, without the"
+		(exclude_from_sim no)
+		(at 15 278.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "094a9a29-965b-518e-acc3-92ac8c05792c")
+	)
+	(text "   200 ms supervisor delay."
+		(exclude_from_sim no)
+		(at 15 281.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b03800c-2c8f-56a9-89f7-dfb1a6c9eb8e")
+	)
+	(text "Cold crank or a supply dip: below about 6.6 V at VIN the regulator stops and the dongle restarts when the voltage returns. There is no ride-through."
+		(exclude_from_sim no)
+		(at 215 32.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "06ff1531-a719-58e7-9e9e-15012fca05b7")
+	)
+	(text "Unplug: +3V3 falls, U3 resets the ESP32 at about 2.93 V, TX_INH goes high and U5 releases the bus."
+		(exclude_from_sim no)
+		(at 215 38.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9181784-0c11-579e-9ed7-a0b94b53ef79")
+	)
+	(text "7. What firmware must do"
+		(exclude_from_sim no)
+		(at 215 45.25 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "02abe632-d298-5e50-836a-6b7f22a90944")
+	)
+	(text "Keep Wi-Fi off (the regulator is sized for Bluetooth only). Enable the ESP32 brown-out detector."
+		(exclude_from_sim no)
+		(at 215 49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "928face6-54f7-55b9-bf94-e767757371eb")
+	)
+	(text "Follow the CAN start-up order in section 5, and drive TX_INH high before any deliberate restart."
+		(exclude_from_sim no)
+		(at 215 54.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eaf149fa-c620-55d2-ad2e-be78a8cc163c")
+	)
+	(text "Sleep on bus silence and on low battery, so a parked vehicle is not drained."
+		(exclude_from_sim no)
+		(at 215 60 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd9fe809-ba00-5b14-926a-8966f48e51b9")
+	)
+	(text "The full list is in section 6 of the quality-control report (page 3)."
+		(exclude_from_sim no)
+		(at 215 65.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe7da1c6-a477-59a8-999e-f788e0dc90c3")
+	)
+	(embedded_fonts no)
+)
