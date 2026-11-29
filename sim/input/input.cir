@@ -1,0 +1,156 @@
+* input: circuit file written by spice.py netlist. Never edit it by hand; generate it again.
+* netlist: sim/input/input.net sha256 2f107cf95a1f2f385ec0f0d61b2f52537ec933466c9f99ba89d26318d63379ce
+* model table: design/sim-models.csv sha256 b60932c8dee052c8d4622f93d2dfdc95e958ed6d1f4a498af1925f9cb4b68cdd
+* ground: GND
+* edge nodes (nets that join parts on other sheets): /UVLO /VBAT /VBAT_SENSE /VIN
+C1 /VBAT_SENSE 0 1e-07
+XC2 Net-_D1-K_ 0 C_GCJ21BC72A105KE02L_SI
+XC3 /VIN 0 C_GCJ32DC72A475KE01L_SI
+XC4 /VIN 0 C_GCJ188R72A104KA01D_SI
+C5 /UVLO 0 1e-09
+XC21 /VIN Net-_C21-Pad2_ C_GRM32EC72A106KE05L_SI
+DD1 Net-_D1-A_ Net-_D1-K_ S1M_SI
+XD2 Net-_D1-A_ 0 SMDJ58CA_SI
+DD12 0 /VIN PMEG10010ELR_SI
+XF1 /VBAT Net-_D1-A_ F0680L1000_SI
+XL2 Net-_D1-K_ Net-_L2-Pad2_ LQH3NPZ4R7MMEL_SI
+R1 Net-_D1-K_ /VBAT_SENSE 1000000
+R2 /VBAT_SENSE 0 33000
+R3 Net-_L2-Pad2_ /VIN 1
+R4 /VIN /UVLO 1000000
+R5 /UVLO 0 249000
+R49 Net-_C21-Pad2_ 0 1
+* begin model file sim/models/C_input_MLCC_standin.lib
+* Input-stage ceramic capacitors: stand-in models, written for BR-02-46. Pins: 1 2 (symbol pins).
+* Each is a capacitance times a global parameter in series with an ESR.
+*   kc    the fraction of nominal capacitance left under DC bias, set by every scenario for C2, C3, C4.
+*   kc21  the same for the damper C21; 1e-9 stands for "C21 not fitted"; twice kc for two capacitors
+*         in parallel behind the one R49.
+* Nominal values: the MPN and the schematic value (C2 1 uF GCJ21BC72A105KE02L, C3 4.7 uF
+* GCJ32DC72A475KE01L, C4 100 nF GCJ188R72A104KA01D, C21 10 uF GRM32EC72A106KE05L; hardware/obd2_dongle.net).
+* DC bias: no per-part DC-bias curve is in datasheets/ (the Murata catalogues in C3_GCJ32DC72A475KE01.txt
+* and Cbulk_Murata_C02E_GRM-catalog.txt show only example curves). The derated fractions the scenarios
+* use are assumed, from memory, not verified.
+* ESR 10 mohm each: assumed, from memory, not verified (no ESR is printed for these parts in the files).
+* What they leave out: ESL and self-resonance (above about 10 MHz); the +/-10 % tolerance; temperature
+* (X7R/X7S); the change of capacitance with voltage during a run (each run uses one fixed fraction);
+* AC-voltage dependence; ageing.
+.subckt C_GCJ21BC72A105KE02L_SI 1 2
+C1 1 a {1u*kc}
+R1 a 2 10m
+.ends C_GCJ21BC72A105KE02L_SI
+.subckt C_GCJ32DC72A475KE01L_SI 1 2
+C1 1 a {4.7u*kc}
+R1 a 2 10m
+.ends C_GCJ32DC72A475KE01L_SI
+.subckt C_GCJ188R72A104KA01D_SI 1 2
+C1 1 a {100n*kc}
+R1 a 2 10m
+.ends C_GCJ188R72A104KA01D_SI
+.subckt C_GRM32EC72A106KE05L_SI 1 2
+C1 1 a {10u*kc21}
+R1 a 2 10m
+.ends C_GRM32EC72A106KE05L_SI
+* end model file sim/models/C_input_MLCC_standin.lib
+* begin model file sim/models/D12_PMEG10010ELR_standin.lib
+* D12 Nexperia PMEG10010ELR (100 V, 1 A low-leakage Schottky, CFP3): stand-in model, written for BR-02-51.
+* Pins of the model: anode, cathode (symbol pin 2 is the anode, pin 1 the cathode; D12 pin 1 is on VIN).
+* Figures and where they come from (datasheets/D12_PMEG10010ELR.pdf, product data sheet 1 January 2023):
+*   N 1.19, IS 7.9n: fitted through two 25 C typical points, VF 0.29 V at 0.1 mA (Fig. 4 p6, curve (5),
+*   read from graph) and VF 505 mV at 0.1 A (Table 7 p5, typ): 0.212 V over three decades.
+*   RS 0.137: fitted so that VF is 710 mV at 1 A (Table 7 p5, typ); the model then gives about 0.62 V at
+*   0.5 A (typ 640 mV, max 710 mV) and 0.52 V at 0.1 A (max 565 mV).
+*   BV 101, IBV 1m: V(BR)R minimum 100 V at IR = 1 mA (Table 7 p5); 1 V above it so that the reverse
+*   current at VR = 100 V stays under its 150 nA maximum (Table 7 p5), as the table asks of both.
+*   CJO 117p, VJ 0.5, M 0.47: fitted to Cd 70, 42 and 28 pF at 1, 4 and 10 V (Table 7 p5, typ; within 1 %);
+*   about 117 pF at 0 V against about 110 pF read from Fig. 6 p6.
+*   No TT: trr is 3.7 ns typ (Table 7 p5), immaterial at the time steps of these runs.
+* What it leaves out: temperature (the 25 C curve only: Fig. 4 shows VF falling as Tj rises); the rise of
+* the reverse current with VR (Fig. 5: about 4 nA at 10 V to 40 nA at 100 V typ, 25 C; the model gives
+* about IS, 8 nA, at every VR, and none of the 85 C or 125 C leakage); any maximum VF below 0.1 A (the
+* data sheet gives typical curves only there); self-heating and surge ratings.
+.model PMEG10010ELR_SI D(IS=7.9n N=1.19 RS=0.137 BV=101 IBV=1m CJO=117p VJ=0.5 M=0.47)
+* end model file sim/models/D12_PMEG10010ELR_standin.lib
+* begin model file sim/models/D1_S1M_standin.lib
+* D1 onsemi S1M (1 A, 1000 V rectifier, SMA): stand-in model, written for BR-02-46.
+* Pins of the model: anode, cathode (symbol pin 2 is the anode, pin 1 the cathode: DS-937).
+* Figures and where they come from (datasheets/D1_S1M.pdf, S1M/D Rev. 3):
+*   BV 1000 V: VRRM 1000 V (Absolute Maximum Ratings p2, DS-940).
+*   IS 7n, N 1.8, RS 0.04: assumed, from memory, not verified (a common 1 A silicon rectifier fit).
+*   They give VF about 0.91 V at 1 A, inside "VF Forward Voltage IF = 1.0 A ... Max 1.1 V"
+*   (Electrical Characteristics p2, DS-950). The typical curve (Figure 2, DS-955) was not read.
+*   CJO 14p, VJ 0.7, M 0.4: chosen so that CJ at 4 V is about 6.6 pF ("CJ ... VR = 4.0 V ... Typ 6.6 pF",
+*   DS-953); VJ and M assumed.
+*   TT 4.4u: from "trr ... IF = 0.5 A, IR = 1.0 A Irr = 0.25 A ... Typ 1.8 us" (DS-951) by
+*   trr = TT ln(1 + IF/IR), a textbook estimate (from memory).
+* What it leaves out: the reverse leakage the datasheet allows (IS gives a few nA; the maximum is
+* 1.0 uA at 25 C and 50 uA at 125 C at rated VR, DS-952): scenarios that need it add it as a corner;
+* temperature dependence of VF; self-heating; surge capability (IFSM 30 A, DS-942) is not a model term.
+.model S1M_SI D(IS=7n N=1.8 RS=0.04 BV=1000 IBV=1u CJO=14p VJ=0.7 M=0.4 TT=4.4u)
+* end model file sim/models/D1_S1M_standin.lib
+* begin model file sim/models/D2_SMDJ58CA_standin.lib
+* D2 MDD SMDJ58CA (3000 W bidirectional TVS, SMC): stand-in model, written for BR-02-46.
+* Pins: A1 A2 (symbol pins 1 and 2; bidirectional, no polarity: DS-972).
+* Figures and where they come from (datasheets/D2_SMDJ58CA_MDD.pdf):
+*   Two diodes back to back, cathodes joined. Current one way runs forward through one diode and in
+*   breakdown through the other.
+*   BV 70.4 V at IBV 1 mA, plus the forward drop of the other diode (about 0.54 V): about 71 V at
+*   1 mA, the top of "Breakdown Voltage VBR (Volts) @ IT MIN 64.40 MAX 71.20 ... IT (mA) 1"
+*   (Electrical Characteristics p2, DS-984). The top end is taken so the clamp is the highest the
+*   datasheet allows (cautious for the parts behind D2).
+*   RS 0.34 ohm in each diode: chosen so that the clamp is about 93.3 V at 32.1 A, inside
+*   "Maximum Clamping Voltage VC @ Ipp (V) 93.6 ... Maximum Peak Pulse Current Ipp (A) 32.1" (DS-985).
+*   IS 1e-12, N 1: assumed (from memory); they set only the forward drop of the conducting diode.
+*   Node e: v(e) in volts equals the energy taken by D2 in joules (the integral of v i dt).
+* What it leaves out: the low end of VBR (64.4 V: a part that clamps earlier); the reverse leakage
+* (maximum 1 uA at 58 V, DS-986); junction capacitance (Figure 4, DS-991, not read); temperature
+* (Figure 2 pulse derating, DS-989, not read); heating and failure; the pulse power rating curve
+* (Figure 1, DS-988, not read).
+.subckt SMDJ58CA_SI A1 A2
+Vs A1 x 0
+Da x m DTVS58_SI
+Db A2 m DTVS58_SI
+Be 0 e I = v(A1,A2) * i(Vs)
+Ce e 0 1
+Re e 0 1e15
+.model DTVS58_SI D(IS=1e-12 N=1 RS=0.34 BV=70.4 IBV=1m)
+.ends SMDJ58CA_SI
+* end model file sim/models/D2_SMDJ58CA_standin.lib
+* begin model file sim/models/F1_0680L1000-05_standin.lib
+* F1 Bel Fuse 0680L1000-05 (1 A slow blow, 2410): stand-in model, written for BR-02-46.
+* Pins: 1 2 (the symbol's pins 1 and 2; a fuse has no polarity).
+* What it holds:
+*   R1 0.175 ohm, the typical cold resistance (datasheets/F1alt_0680L_Bel.pdf, Electrical
+*   Specifications p2, DS-1173: "Typical Cold Resistance (ohms) 0.175"; only a typical is printed).
+*   Vs, a 0 V source that senses the fuse current.
+*   Node q: v(q) in volts equals the running integral of i^2 dt in A2s (Bq into a 1 F capacitor),
+*   to compare with "Melting I2T <10ms (A2 Sec) 1.3" (DS-1175).
+* What it leaves out: melting and opening (the element never opens here); the rise of resistance
+* as the element heats; arcing and interrupting behaviour; inductance of the part; any spread of the
+* cold resistance (no tolerance is printed). Bel publishes no simulation model (DS-1189).
+.subckt F0680L1000_SI 1 2
+Vs 1 a 0
+R1 a 2 0.175
+Bq 0 q I = i(Vs) * i(Vs)
+Cq q 0 1
+Rq q 0 1e15
+.ends F0680L1000_SI
+* end model file sim/models/F1_0680L1000-05_standin.lib
+* begin model file sim/models/L2_LQH3NPZ4R7MMEL_standin.lib
+* L2 Murata LQH3NPZ4R7MMEL (4.7 uH): stand-in model, written for BR-02-46.
+* Pins: 1 2 (symbol pins 1 and 2).
+* Figures and where they come from (datasheets/L2alt_LQH3NPZ4R7MMEL.pdf):
+*   L1 4.7 uH times the global parameter kl2: "Inductance Nominal value (uH) 4.7 Tolerance (%) +/-20"
+*   (3 Part Number and Rating; 7.1, p1, DS-1197). Every scenario sets kl2: 1 nominal; 0.7 for
+*   "inductance will be within +/-30% of initial inductance value" at the rated current (DS-1200);
+*   lower values are bounding cases for saturation, assumed (no saturation curve is in the file).
+*   R1 0.10 ohm: "DC resistance (ohm) 0.10+/-20%" (7.2, p1, DS-1198).
+* What it leaves out: saturation (the inductance does not fall with current here; scenarios bound it
+* with kl2); core loss and the rise of resistance with frequency; self-resonance (40 MHz minimum,
+* DS-1199) and the winding capacitance; the +/-20 % tolerances as corners; heating.
+.subckt LQH3NPZ4R7MMEL_SI 1 2
+L1 1 a {4.7u*kl2}
+R1 a 2 0.10
+.ends LQH3NPZ4R7MMEL_SI
+* end model file sim/models/L2_LQH3NPZ4R7MMEL_standin.lib
+.end

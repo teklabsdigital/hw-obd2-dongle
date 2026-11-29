@@ -1,0 +1,375 @@
+ESP32-C5 recommended land pattern, text extract of U2_ESP32-C5_land-pattern.asc
+Source: https://www.espressif.com/sites/default/files/chips-dxf/ESP32-C5.asc (the "source file (asc)" link on ESP32-C5 Series Datasheet v1.5, section 7, PDF page 88), fetched 2026-11-27 (BR-02-11). Espressif.
+File: PADS PowerPCB V9.3 ASCII database ("!PADS-POWERPCB-V9.3-BASIC-250L!"), job name ESP32-C5.pcb, one part U1 with decal QFN48_0P4_6_E4P7. No version or date inside the file. sha256 d1e386f61c74be65ebb53035554c127698cba0edb48e8d1b082601a0a41cd7b4.
+Made with a script written for BR-02-11 (.hwtmp only, not kept): it reads the decal and prints it in mm. Scale 1 mm = 1 500 000 file units, checked on this file: pin pitch 600 000 units against 0.40 mm in datasheet Figure 7-1.
+Readings below the line are the script's; the notes here are the BR-02-11 worker's reading, to be checked by the physical pass:
+- Coordinates: decal centre at 0,0, top view, y up. Pin 1 at x -2.95, y +2.20; pins run anti-clockwise (1-12 left side top to bottom, 13-24 bottom, 25-36 right side bottom to top, 37-48 top), as datasheet section 7 says.
+- Signal pads: 0.20 mm wide, 0.60 mm long (finger shape RF, corner radius 0.10 mm, so round-ended), centres on a 5.90 mm square (x or y = +/-2.95), pitch 0.40 mm, so 0.20 mm gap between pads. Pins 1-12 and 25-36 have the finger at 0 degrees (along x), pins 13-24 and 37-48 at 90 degrees (along y).
+- Exposed pad, pin 49: one 1.30 mm square pad at the centre plus eight 1.30 mm square copper pieces on level 1 (Top) tied to it (COPCLS pieces 1-8), in a 3 x 3 grid with 0.40 mm gaps, overall 4.70 mm square (matches the 4.70 mm pad of Figure 7-1). The outline width (0.1524 mm) is read as lying inside the outline, as checked on the reference design's Gerber for its antenna (see U2_ESP32-C5-MINI-1_antenna.txt); not checked for this file.
+- 28 circles of 0.40 mm diameter on level 127 (Assembly Drawing Top) sit in the gaps of that grid: read as the recommended ground-via positions. Centres: y = +/-0.85 at x = +/-2.10, +/-1.475, +/-0.85, +/-0.29; x = +/-0.85 at y = +/-2.10, +/-1.475, +/-0.29.
+- Seven KPTCLS pieces (keep-outs, restriction code C, level 1) cover the band of the signal pads on each side, from 2.523 to 3.377 mm from the centre: read as copper-pour keep-outs between the pins. The meaning of code C is from memory of the PADS format, not verified.
+- Corner lines at +/-3.00 mm (6.00 mm body) and a 0.40 mm circle at x -3.205, y +3.044 near pin 1, level 0, line width 0.1016 and 0.127 mm: read as the silkscreen outline and pin-1 mark.
+- Nothing in the file gives the solder-mask or paste openings separately; pad stacks name only levels -2, -1 and 0.
+-----
+decal QFN48_0P4_6_E4P7 units M origin 2.4087 -1.4987 mm; 48 pieces, 49 terminals, 26 pad stacks
+piece 1: COPCLS, 5 corners, line width 0.1524 mm, fields after width: 1 48
+   -2.3500 2.3500
+   -1.0500 2.3500
+   -1.0500 1.0500
+   -2.3500 1.0500
+   -2.3500 2.3500
+piece 2: COPCLS, 5 corners, line width 0.1524 mm, fields after width: 1 48
+   -0.6500 2.3500
+   0.6500 2.3500
+   0.6500 1.0500
+   -0.6500 1.0500
+   -0.6500 2.3500
+piece 3: COPCLS, 5 corners, line width 0.1524 mm, fields after width: 1 48
+   1.0500 2.3500
+   2.3500 2.3500
+   2.3500 1.0500
+   1.0500 1.0500
+   1.0500 2.3500
+piece 4: COPCLS, 5 corners, line width 0.1524 mm, fields after width: 1 48
+   1.0500 0.6500
+   2.3500 0.6500
+   2.3500 -0.6500
+   1.0500 -0.6500
+   1.0500 0.6500
+piece 5: COPCLS, 5 corners, line width 0.1524 mm, fields after width: 1 48
+   -2.3500 0.6500
+   -1.0500 0.6500
+   -1.0500 -0.6500
+   -2.3500 -0.6500
+   -2.3500 0.6500
+piece 6: COPCLS, 5 corners, line width 0.1524 mm, fields after width: 1 48
+   -2.3500 -1.0500
+   -1.0500 -1.0500
+   -1.0500 -2.3500
+   -2.3500 -2.3500
+   -2.3500 -1.0500
+piece 7: COPCLS, 5 corners, line width 0.1524 mm, fields after width: 1 48
+   -0.6500 -1.0500
+   0.6500 -1.0500
+   0.6500 -2.3500
+   -0.6500 -2.3500
+   -0.6500 -1.0500
+piece 8: COPCLS, 5 corners, line width 0.1524 mm, fields after width: 1 48
+   1.0500 -1.0500
+   2.3500 -1.0500
+   2.3500 -2.3500
+   1.0500 -2.3500
+   1.0500 -1.0500
+piece 9: CIRCLE, 2 corners, line width 0.1270 mm, fields after width: 0
+   -3.0053 3.0440
+   -3.4053 3.0440
+piece 10: OPEN, 3 corners, line width 0.1016 mm, fields after width: 0
+   -3.0000 -2.5000
+   -3.0000 -3.0000
+   -2.5000 -3.0000
+piece 11: OPEN, 3 corners, line width 0.1016 mm, fields after width: 0
+   2.5000 -3.0000
+   3.0000 -3.0000
+   3.0000 -2.5000
+piece 12: OPEN, 3 corners, line width 0.1016 mm, fields after width: 0
+   3.0000 2.5000
+   3.0000 3.0000
+   2.5000 3.0000
+piece 13: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -0.6500 0.8500
+   -1.0500 0.8500
+piece 14: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   1.0500 2.1000
+   0.6500 2.1000
+piece 15: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   1.0500 1.4750
+   0.6500 1.4750
+piece 16: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -0.6500 1.4750
+   -1.0500 1.4750
+piece 17: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -0.6500 2.1000
+   -1.0500 2.1000
+piece 18: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   2.3000 0.8500
+   1.9000 0.8500
+piece 19: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   1.0500 0.8500
+   0.6500 0.8500
+piece 20: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -0.0900 0.8500
+   -0.4900 0.8500
+piece 21: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   1.0500 -0.8500
+   0.6500 -0.8500
+piece 22: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   0.4900 0.8500
+   0.0900 0.8500
+piece 23: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   1.6750 0.8500
+   1.2750 0.8500
+piece 24: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -0.6500 -0.8500
+   -1.0500 -0.8500
+piece 25: KPTCLS, 7 corners, line width 0.0000 mm, fields after width: 1 C
+   -3.3770 1.6270
+   -2.7063 1.6270
+   -2.5230 1.4437
+   -2.5230 -2.2733
+   -2.6767 -2.4270
+   -3.3770 -2.4270
+   -3.3770 1.6270
+piece 26: KPTCLS, 7 corners, line width 0.0000 mm, fields after width: 1 C
+   -0.0270 2.7010
+   0.1510 2.5230
+   2.2507 2.5230
+   2.4270 2.6993
+   2.4270 3.3770
+   -0.0270 3.3770
+   -0.0270 2.7010
+piece 27: KPTCLS, 7 corners, line width 0.0000 mm, fields after width: 1 C
+   2.4270 -2.6843
+   2.2657 -2.5230
+   -2.2533 -2.5230
+   -2.4270 -2.6967
+   -2.4270 -3.3770
+   2.4270 -3.3770
+   2.4270 -2.6843
+piece 28: KPTCLS, 7 corners, line width 0.0000 mm, fields after width: 1 C
+   2.7073 2.4270
+   2.5230 2.2427
+   2.5230 -2.2597
+   2.6903 -2.4270
+   3.3770 -2.4270
+   3.3770 2.4270
+   2.7073 2.4270
+piece 29: OPEN, 4 corners, line width 0.1016 mm, fields after width: 0
+   -2.5000 3.0000
+   -2.7000 3.0000
+   -3.0000 2.7000
+   -3.0000 2.5000
+piece 30: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -1.9000 0.8500
+   -2.3000 0.8500
+piece 31: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -1.2750 0.8500
+   -1.6750 0.8500
+piece 32: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -1.9000 -0.8500
+   -2.3000 -0.8500
+piece 33: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -1.2750 -0.8500
+   -1.6750 -0.8500
+piece 34: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -0.6500 -2.1000
+   -1.0500 -2.1000
+piece 35: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -0.6500 -1.4750
+   -1.0500 -1.4750
+piece 36: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -0.0900 -0.8500
+   -0.4900 -0.8500
+piece 37: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   0.4900 -0.8500
+   0.0900 -0.8500
+piece 38: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   1.0500 -2.1000
+   0.6500 -2.1000
+piece 39: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   1.0500 -1.4750
+   0.6500 -1.4750
+piece 40: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   1.6750 -0.8500
+   1.2750 -0.8500
+piece 41: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   2.3000 -0.8500
+   1.9000 -0.8500
+piece 42: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -0.6500 0.2900
+   -1.0500 0.2900
+piece 43: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   -0.6500 -0.2900
+   -1.0500 -0.2900
+piece 44: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   1.0500 0.2900
+   0.6500 0.2900
+piece 45: CIRCLE, 2 corners, line width 0.0100 mm, fields after width: 127
+   1.0500 -0.2900
+   0.6500 -0.2900
+piece 46: KPTCLS, 7 corners, line width 0.0000 mm, fields after width: 1 C
+   -3.3770 2.4270
+   -2.7040 2.4270
+   -2.5230 2.2460
+   -2.5230 2.1237
+   -2.6737 1.9730
+   -3.3770 1.9730
+   -3.3770 2.4270
+piece 47: KPTCLS, 7 corners, line width 0.0000 mm, fields after width: 1 C
+   -1.6270 2.7027
+   -1.4473 2.5230
+   -0.5630 2.5230
+   -0.3730 2.7130
+   -0.3730 3.3770
+   -1.6270 3.3770
+   -1.6270 2.7027
+piece 48: KPTCLS, 7 corners, line width 0.0000 mm, fields after width: 1 C
+   -2.4270 2.6967
+   -2.2533 2.5230
+   -2.1497 2.5230
+   -1.9730 2.6997
+   -1.9730 3.3770
+   -2.4270 3.3770
+   -2.4270 2.6967
+terminal 1 at x -2.9500 y 2.2000 mm
+terminal 2 at x -2.9500 y 1.8000 mm
+terminal 3 at x -2.9500 y 1.4000 mm
+terminal 4 at x -2.9500 y 1.0000 mm
+terminal 5 at x -2.9500 y 0.6000 mm
+terminal 6 at x -2.9500 y 0.2000 mm
+terminal 7 at x -2.9500 y -0.2000 mm
+terminal 8 at x -2.9500 y -0.6000 mm
+terminal 9 at x -2.9500 y -1.0000 mm
+terminal 10 at x -2.9500 y -1.4000 mm
+terminal 11 at x -2.9500 y -1.8000 mm
+terminal 12 at x -2.9500 y -2.2000 mm
+terminal 13 at x -2.2000 y -2.9500 mm
+terminal 14 at x -1.8000 y -2.9500 mm
+terminal 15 at x -1.4000 y -2.9500 mm
+terminal 16 at x -1.0000 y -2.9500 mm
+terminal 17 at x -0.6000 y -2.9500 mm
+terminal 18 at x -0.2000 y -2.9500 mm
+terminal 19 at x 0.2000 y -2.9500 mm
+terminal 20 at x 0.6000 y -2.9500 mm
+terminal 21 at x 1.0000 y -2.9500 mm
+terminal 22 at x 1.4000 y -2.9500 mm
+terminal 23 at x 1.8000 y -2.9500 mm
+terminal 24 at x 2.2000 y -2.9500 mm
+terminal 25 at x 2.9500 y -2.2000 mm
+terminal 26 at x 2.9500 y -1.8000 mm
+terminal 27 at x 2.9500 y -1.4000 mm
+terminal 28 at x 2.9500 y -1.0000 mm
+terminal 29 at x 2.9500 y -0.6000 mm
+terminal 30 at x 2.9500 y -0.2000 mm
+terminal 31 at x 2.9500 y 0.2000 mm
+terminal 32 at x 2.9500 y 0.6000 mm
+terminal 33 at x 2.9500 y 1.0000 mm
+terminal 34 at x 2.9500 y 1.4000 mm
+terminal 35 at x 2.9500 y 1.8000 mm
+terminal 36 at x 2.9500 y 2.2000 mm
+terminal 37 at x 2.2000 y 2.9500 mm
+terminal 38 at x 1.8000 y 2.9500 mm
+terminal 39 at x 1.4000 y 2.9500 mm
+terminal 40 at x 1.0000 y 2.9500 mm
+terminal 41 at x 0.6000 y 2.9500 mm
+terminal 42 at x 0.2000 y 2.9500 mm
+terminal 43 at x -0.2000 y 2.9500 mm
+terminal 44 at x -0.6000 y 2.9500 mm
+terminal 45 at x -1.0000 y 2.9500 mm
+terminal 46 at x -1.4000 y 2.9500 mm
+terminal 47 at x -1.8000 y 2.9500 mm
+terminal 48 at x -2.2000 y 2.9500 mm
+terminal 49 at x 0.0000 y 0.0000 mm
+pad stack for all pins (default) (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 90.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 1 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 2 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 3 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 4 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 5 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 6 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 7 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 8 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 9 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 10 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 11 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 12 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 25 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 26 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 27 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 28 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 29 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 30 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 31 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 32 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 33 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 34 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 35 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 36 (3 lines)
+   level -2 (mounted side, Top): finger, width 0.2000, orientation 0.000 deg, length 0.6000, offset 0.0000, corner radius 0.1000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000
+pad stack for pin 49 (3 lines)
+   level -2 (mounted side, Top): square 1.3000, then 0.0000 0.0000
+   level -1 (inner layers): round 0.0000
+   level 0 (opposite side, Bottom): round 0.0000

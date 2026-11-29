@@ -1,0 +1,67 @@
+Hand transcription (BR-02-39, 2026-11-27). The PDF has no text layer (pdftext.swift: 4 pages, 80 characters).
+Read from page renders at scale 2.5. Source: https://datasheet.lcsc.com/datasheet/pdf/59950255efca2f8b573029002ac76a55.pdf
+(the one datasheet LCSC links for C48888237, C48888236 and C45986585), fetched 2026-11-27. No document number,
+revision or date is printed on the sheet. Footer: www.yxc.hk.
+
+===== page 1 =====
+Temperature Compensated Crystal Oscillator YSO510TP TCXO
+Applications: Networking; Industrial
+Features: Frequency Stability as Tight as +/-1.0 ppm Over -40C to 85C; Ultra Small SMD Seam Sealed Crystal Oscillator;
+Package Size: 2.0*1.6, 2.5*2.0, 3.2*2.5, 5.0*3.2, 7.0*5.0mm
+Specifications (Item/Type | Clipped Sine Wave or CMOS)
+Package Size: 2.0 x 1.6 | 2.5 x 2.0 | 3.2 x 2.5 | 5.0 x 3.2 | 7.0 x 5.0
+Frequency Range: 26~52MHz | 13~52MHz | 13~52MHz | 6.4~52MHz | 6.4~52MHz
+Supply Voltage: 1.8V, 2.5V, 3V, 3.3V
+Operating Temperature Range: -30~+85C, or specify
+Storage Temperature Range: -40C to +85C
+Output Type: Clipped Sine wave or CMOS
+Current Consumption (max.): Clipped Sine Wave: 3.5mA (Max); CMOS: 1.8V/2.5V: 10mA (Max); 3V/3.3V: 13mA (Max)
+Duty Cycle: 40~60%
+Output Voltage Level (peak to peak): Clipped Sine Wave: 0.8 Vp-p Min.; CMOS: VOH = 80%Vdd(Min.)/VOL = 20%Vdd(Max.)
+Start-up Time: 2.0msec(Typ.), 5.0msec(Max.) @+25+/-2C
+Initial Calibration Tolerance: +/-2.0 ppm (Max.) at +25C+/-2C (at the shipment)
+Output Load: Clipped Sine Wave: 10KOhm // 10pF +/- 10%; CMOS: 15pF
+Frequency Stability:
+  vs Aging at Ta = +25C: +/-1.0 ppm / year (Max)
+  vs Voltage Change: +/-0.2 ppm (Max.), for a +/-5% input voltage change
+  vs Load Change: +/-0.2 ppm (Max.), for a +/-10% load condition change
+  vs Reflow: +/-2.5 ppm (Max.)
+  vs Temperature Change: 5ppm / +/-2.5ppm   [as printed; the slash is not explained]
+Phase Noise [dBc/Hz; (typ.)]: Offset 10 Hz | 100 Hz | 1 KHz | 10 KHz | 100 KHz
+  13.0 MHz: -80 (max) | -115 | -135 | -148 | -148(Min)   [as printed: "(max)" and "(Min)" inside a typ. table]
+
+===== page 2 =====
+Pin Description-CMOS: #1 Output Enable; #2 Ground; #3 Output; #4 Supply Voltage
+Pin Assignments-CMOS (top view): OE 1 (top left), VDD 4 (top right), GND 2 (bottom left), Output 3 (bottom right)
+Pin Description-Clipped sine wave: #1 No Connect; #2 Ground; #3 Output; #4 Supply Voltage
+Pin Assignments-Clipped sine wave (top view): NC 1, VDD 4, GND 2, Output 3 (same places as CMOS)
+Notes:
+1. Please keep the NC pin floating during use. Do not connect it to any network (power, ground, or signal).
+2. The provided pinout is for reference purposes only. The definitive material specification document must
+   be obtained by contacting a sales representative.
+Dimensions and Recommended Land Pattern (Unit: mm)
+2.0*1.6mm: body 2.05+/-0.15 x 1.65+/-0.15; height 0.8Max (side view).
+  Top view: 4 top left, 3 top right, 1 bottom left, 2 bottom right (pin 1 corner marked on the bottom view by a notched pad).
+  Bottom view: pads 0.4 wide, 0.4 between pad rows (dimension "0.4"), 0.625 pad height dimension, 1.2+/-0.1 pad spacing.
+  Recommended soldering pattern: pads 0.6 x 0.8, 0.4 gap between the rows, 1.1+/-0.1 between the columns (as drawn).
+
+===== page 3 =====
+2.5*2.0mm: body 2.5+/-0.15 x 2.0+/-0.15; height 0.9Max. Bottom view 0.5, 0.6, 1.3, 1.9. Land: pad 0.6 wide, 0.5,
+  2.1 overall, 1.3 row pitch, 1.9 column pitch.
+3.2*2.5mm: body 3.2+/-0.15 x 2.5+/-0.15; side view 1.2+/-0.1 with "0.4typ" (as printed). Bottom view: pad 0.6,
+  0.7, 1.7, 2.4. Land: pad 1.0 wide x 0.8 high, 3.0 overall height, 1.9 row pitch, 2.6 column pitch.
+5.0*3.2mm: body 5.0+/-0.15 x 3.2+/-0.15; height 1.2+/-0.1. Land: 1.4 x 1.1 pads, 2.3, 3.8.
+
+===== page 4 =====
+7.0*5.0mm: body 7.0+/-0.20 x 5.0+/-0.2; height 2.3+/-0.1. Land: 2.2 x 2.0 pads, 5.08.
+Notes:
+1. A capacitor of value 0.01uf~0.1uf or higher between Vdd and GND is required.
+2. The package outlines are for reference purposes only. The definitive material specification document must be
+   obtained by contacting a sales representative.
+Output Waveform and Test Circuit
+CMOS: waveform with 90% / 50% / 10% Vcc levels, Tr, Tf, Ts = 1/Fout. Test circuit: power supply, 10uF and 0.01uF
+  across VDD-GND, OE pin 1, OUT pin 3 to T.P with L-CMOS (15pF) "Total Fixture and Probe Capacitance".
+Clipped Sine Wave: waveform sketch. Test circuit: power supply, 10uF and 0.1uF across VDD-GND, pin 1 NC (left open),
+  OUT pin 3 to T.P with 10pF // 10kOhm to GND.
+
+No part-number decode, no ordering code table, no per-frequency figures and no 48 MHz phase noise are given.

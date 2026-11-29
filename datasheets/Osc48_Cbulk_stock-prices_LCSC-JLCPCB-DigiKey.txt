@@ -1,0 +1,50 @@
+Stock, price and listing attributes read 2026-11-27 for BR-02-39 (48 MHz oscillator and bulk input capacitor).
+LCSC: public page https://www.lcsc.com/product-detail/<C>.html (data the page embeds). JLCPCB: public page
+https://jlcpcb.com/partdetail/<C> ("expand" = Extended, "base" = Basic). DigiKey: public product page.
+Prices in USD, "q+ price" is the ladder step. Attributes are the distributor's, a lead only, not the maker's data.
+
+== Oscillators (YXC, one series datasheet for all three: Osc48_YXC_YSO510TP.pdf)
+C48888237 OW7EL89CENUXK7YLC-48M | YXC | SMD2016-4P | LCSC stock 3828 | productCycle "normal"
+  LCSC ladder: 1+ 0.6253, 10+ 0.5046, 30+ 0.4434, 100+ 0.3822, 500+ 0.3474, 1000+ 0.3276
+  JLCPCB: Extended, overseas stock 3828; ladder 1+ 0.6195, 10+ 0.4999, 100+ 0.3786
+  LCSC attributes: Operating Temperature -30C~+85C; Frequency Stability +/-500ppb; Output Type Clipped sine wave;
+  Frequency 48MHz; Voltage - Supply 3.3V; Current - Supply "-"
+C48888236 OW7EL89CANUXK7YLC-48M | YXC | SMD2016-4P | LCSC stock 3035 | productCycle "normal"
+  LCSC ladder: 1+ 0.6399, 10+ 0.5162, 30+ 0.4535, 100+ 0.3909, 500+ 0.3546, 1000+ 0.3348
+  JLCPCB: Extended, overseas stock 3035; ladder 1+ 0.6359, 10+ 0.513, 100+ 0.3885
+  LCSC attributes: Operating Temperature -30C~+85C; Frequency Stability +/-500ppb; Output Type Clipped sine wave;
+  Frequency 48MHz; Voltage - Supply 1.8V; Current - Supply "-"
+C45986585 OW2EL89CEIUDCPYLC-48M | YXC | SMD3225-4P | LCSC stock 2255 | productCycle "sold_out"
+  LCSC ladder: 1+ 1.2247, 10+ 1.1206, 30+ 1.0561, 100+ 0.9884, 500+ 0.9586, 1000+ 0.9454
+  JLCPCB: Extended, overseas stock 2255; ladder 1+ 1.2144, 10+ 1.1112, 100+ 0.9801
+  LCSC attributes: Operating Temperature -40C~+85C; Frequency Stability +/-2ppm; Output Type Clipped sine wave;
+  Frequency 48MHz; Voltage - Supply 3.3V
+All three: LCSC links the same PDF, https://datasheet.lcsc.com/datasheet/pdf/59950255efca2f8b573029002ac76a55.pdf
+
+== Crystal-option parts, re-read for the cost comparison
+C70579 X322548MSB4SI | YXC | SMD3225-4P | stock 3965 | min 5 | LCSC 5+ 0.1161, 50+ 0.0908 | JLCPCB Extended
+C426031 GJM1555C1H330JB01D | Murata | 0402 33pF C0G | stock 19850 | min 50 | 50+ 0.0159 | JLCPCB Extended
+C404641 MLG1005S24NHTD25 | TDK | 0402 24nH | stock 37450 | min 50 | 50+ 0.0129 | JLCPCB Extended
+
+== Oscillator-option support parts
+C14663 CC0603KRX7R9BB104 | Yageo | 0603 100nF X7R 50V | stock 4400 | min 100 | 100+ 0.0048 | JLCPCB Basic
+C1671 CL10C470JB8NNNC | Samsung | 0603 47pF C0G 50V | stock 467000 | min 100 | 100+ 0.0054 | JLCPCB Basic
+
+== Bulk input capacitor candidates
+C576517 GRM32EC72A106KE05L | Murata | 1210 10uF +/-10% 100V X7S | stock 17146 | min 1
+  LCSC ladder: 1+ 0.6874, 10+ 0.5965, 30+ 0.5321, 100+ 0.4792 | JLCPCB Extended, overseas 139418
+C5444485 GRM32EC72A106KE05K | Murata | 1210 10uF 100V X7S | stock 0 | 10+ 0.9569 | JLCPCB Extended, 0
+C5156756 FS32X106K101EGG | PSA | 1210 10uF +/-10% 100V X7R | stock 467750 | min 5 | 5+ 0.3486, 50+ 0.2758 | JLCPCB Extended
+C342282 C5750X7S2A106KT000N | TDK | 2220 10uF 100V X7S | stock 547 | 10+ 1.3000 | JLCPCB Extended
+C437430 GCJ32DC72A475KE01L | Murata | 1210 4.7uF 100V X7S (the part drawn as C3) | stock 1485 | 10+ 0.6725 | JLCPCB Extended
+C2168848 CGA6M3X7S2A475K200AB | TDK | 1210 4.7uF 100V X7S | stock 0 | 10+ 1.5766 | JLCPCB Extended, 0
+C338088 CGA6M3X7S2A475KT0Y3S | TDK | 1210 4.7uF 100V X7S | stock 20 | 10+ 0.5982 | JLCPCB Extended
+C264044 ECWU1105KCV | Panasonic | film 1uF 100V, "SMD 6.3x9.8mm" | stock 0 | 10+ 1.8465 | JLCPCB Extended, 0
+C131397 RC0805FR-071RL | Yageo | 0805 1 ohm 1% 125mW 150V | stock 61100 | min 50 | 50+ 0.0110 | JLCPCB Extended
+DigiKey, https://www.digikey.com/en/products/detail/tdk-corporation/CGA6P1X7R2A106K250AC/25982695 :
+  TDK CGA6P1X7R2A106K250AC, 10uF 100V X7R 1210, thickness max 2.80 mm, -55 to 125C, AEC-Q200, Active;
+  0 in stock (1,000 expected 14-Dec-2026); cut tape 1+ 1.72, 10+ 1.14, 100+ 0.8392
+DigiKey, https://www.digikey.com/en/products/detail/kyocera-avx/TCMV106M100R0050/5323795 :
+  KYOCERA AVX TCMV106M100R0050, tantalum polymer 10uF +/-20% 100V, 2924 (7.30 x 6.10 mm), seated height max 3.75 mm,
+  ESR 50 mOhm at 100 kHz, -55 to 105C, Active; 0 in stock (400 expected 14-Dec-2026); 1+ 26.43, 10+ 21.109;
+  lead time 33 weeks. Datasheet named on the page: https://datasheets.kyocera-avx.com/TCM.pdf (not fetched)

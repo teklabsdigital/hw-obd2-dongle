@@ -1,0 +1,15 @@
+* D1 onsemi S1M (1 A, 1000 V rectifier, SMA): stand-in model, written for BR-02-46.
+* Pins of the model: anode, cathode (symbol pin 2 is the anode, pin 1 the cathode: DS-937).
+* Figures and where they come from (datasheets/D1_S1M.pdf, S1M/D Rev. 3):
+*   BV 1000 V: VRRM 1000 V (Absolute Maximum Ratings p2, DS-940).
+*   IS 7n, N 1.8, RS 0.04: assumed, from memory, not verified (a common 1 A silicon rectifier fit).
+*   They give VF about 0.91 V at 1 A, inside "VF Forward Voltage IF = 1.0 A ... Max 1.1 V"
+*   (Electrical Characteristics p2, DS-950). The typical curve (Figure 2, DS-955) was not read.
+*   CJO 14p, VJ 0.7, M 0.4: chosen so that CJ at 4 V is about 6.6 pF ("CJ ... VR = 4.0 V ... Typ 6.6 pF",
+*   DS-953); VJ and M assumed.
+*   TT 4.4u: from "trr ... IF = 0.5 A, IR = 1.0 A Irr = 0.25 A ... Typ 1.8 us" (DS-951) by
+*   trr = TT ln(1 + IF/IR), a textbook estimate (from memory).
+* What it leaves out: the reverse leakage the datasheet allows (IS gives a few nA; the maximum is
+* 1.0 uA at 25 C and 50 uA at 125 C at rated VR, DS-952): scenarios that need it add it as a corner;
+* temperature dependence of VF; self-heating; surge capability (IFSM 30 A, DS-942) is not a model term.
+.model S1M_SI D(IS=7n N=1.8 RS=0.04 BV=1000 IBV=1u CJO=14p VJ=0.7 M=0.4 TT=4.4u)

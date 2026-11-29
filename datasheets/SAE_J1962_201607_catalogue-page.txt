@@ -1,0 +1,73 @@
+URL: https://saemobilus.sae.org/standards/j1962_201607-diagnostic-connector
+Fetched: 2026-11-27 (curl, no browser identity, HTTP 200)
+Extract: HTML tags removed by a script; only lines containing 'j1962', '15031-3', 'electrical requirements', 'revised', 'historical', with two lines before and one after, are kept.
+
+...
+J1962_201607: Diagnostic Connector - Technical Standard
+Skip to Main Content
+...
+Technical Standard
+file_downloadlibrary_addnotifications_nonesharemore_vert
+J1962_201607 Diagnostic Connector
+Revised
+7/1/2016
+...
+Scope
+Content
+This document supersedes SAE J1962 200204, and is technically equivalent to ISO/DIS 15031-3: December 14, 2001.
+This document is intended to satisfy the requirements of an OBD connector as required by U.S. On-Board Diagnostic (OBD) regulations. The diagnostic connection specified in this document consists of two mating connectors, the vehicle connector and the external test equipment connector.
+This document specifies:
+a
+The functional requirements for the vehicle connector. These functional requirements are separated into four principal areas: connector location/access, connector design, connector contact allocation, and electrical requirements for connector and related electrical circuits,
+b
+The functional requirements for the external test equipment connector. These functional requirements are separated into three principal areas: connector design, connector contact allocation, and electrical requirements for connector and related electrical circuits.Meta Tags
+Topics
+...
+Medium trucks
+Electrical systemsDetails
+DOI https://doi.org/10.4271/J1962_201607
+CitationSAE International Technical Standard, Diagnostic Connector, SAE Standard J1962_201607, Revised July 2016, Issued June 1992, https://doi.org/10.4271/J1962_201607. Additional Details
+Publisher
+SAE International
+Published7/1/2016
+Product CodeJ1962_201607
+Content TypeTechnical Standard
+StatusRevised
+LanguageEnglish
+...
+Revisions
+verified
+J1962_201607
+2016-07-01
+Historical
+history
+J1962_201509
+2015-09-01
+compare_arrows
+history
+J1962_201207
+2012-07-01
+compare_arrows
+history
+J1962_200204
+2002-04-01
+compare_arrows
+history
+J1962_199802
+1998-02-01
+compare_arrows
+history
+J1962_199501
+1995-01-01
+compare_arrows
+history
+J1962_199406
+1994-06-30
+compare_arrows
+history
+J1962_199306
+1993-06-30
+compare_arrows
+history
+J1962_199206
+1992-06-01

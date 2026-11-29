@@ -1,0 +1,5 @@
+id,scenario,corner,measure,value,limit_low,limit_high,result,source
+P1,VBR at 1 mA,25C,final v(a),70.9819255,64.4,71.2,pass,DS-984 (VBR 64.40 to 71.20 V at IT 1 mA)
+P2,VC at Ipp 32.1 A,25C,final v(a),93.3451491,,93.6,pass,DS-985 (VC 93.6 V max at Ipp 32.1 A)
+P3,current at the 58 V standoff,25C,final i(v1) scale -1,5.83801243e-11,,1u,pass,DS-986 (IR 1 uA max at VR 58 V)
+P4,VBR at 1 mA reverse (bidirectional),25C,final v(a),70.9605628,64.4,71.2,pass,DS-984

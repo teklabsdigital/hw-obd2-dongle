@@ -1,0 +1,5 @@
+id,scenario,corner,setup,measure,limit_low,limit_high,source
+P1,VBR at 1 mA,25C,X1 a 0 SMDJ58CA_SI;I1 0 a DC 1m;.op,final v(a),64.4,71.2,DS-984 (VBR 64.40 to 71.20 V at IT 1 mA)
+P2,VC at Ipp 32.1 A,25C,X1 a 0 SMDJ58CA_SI;I1 0 a DC 32.1;.op,final v(a),,93.6,DS-985 (VC 93.6 V max at Ipp 32.1 A)
+P3,current at the 58 V standoff,25C,X1 a 0 SMDJ58CA_SI;V1 a 0 DC 58;.op,final i(v1) scale -1,,1u,DS-986 (IR 1 uA max at VR 58 V)
+P4,VBR at 1 mA reverse (bidirectional),25C,X1 0 a SMDJ58CA_SI;I1 0 a DC 1m;.op,final v(a),64.4,71.2,DS-984

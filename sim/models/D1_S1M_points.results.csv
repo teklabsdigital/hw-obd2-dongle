@@ -1,0 +1,3 @@
+id,scenario,corner,measure,value,limit_low,limit_high,result,source
+P1,VF at 1 A,25C,final v(a),0.914214673,,1.1,pass,DS-950 (VF 1.1 V max at IF 1.0 A)
+P2,reverse current at 28.8 V,25C,final i(v1) scale -1,7.02879996e-09,,1u,pass,DS-952 (IR 1.0 uA max at rated VR 25 C)

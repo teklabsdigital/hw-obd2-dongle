@@ -1,0 +1,58 @@
+Stock, price and listing attributes read 2026-11-27 for BR-02-48 (VIN clamp diode candidates, R2 33k, R22 10k,
+L3 2.4 nH, the fitted 48 MHz crystal and 48 MHz crystal candidates rated over temperature).
+LCSC: public page https://www.lcsc.com/product-detail/<C>.html (data the page embeds), read with plain curl.
+Prices in USD, "q+ price" is the ladder step. Attributes are the distributor's, a lead only, not the maker's data.
+The maker's data wins where they differ (for example LQG15HS2N4S02D: LCSC lists DCR 150 mohm, the maker 0.11 ohm max).
+The Jauch part (C6958074) MPN, from its LCSC page text: Q 48,0-JXS32-9-10/10-FU-WA-LF.
+
+== VIN clamp diode, 100 V Schottky (chosen: C179426)
+C179426 PMEG10010ELRX | Nexperia | SOD-123W | stock 31525 | cycle normal
+  ladder: 5+ 0.1141, 50+ 0.0896, 150+ 0.0774, 500+ 0.0682, 3000+ 0.0598, 6000+ 0.0561
+  Voltage - DC Reverse (Vr) (Max): 100V; Voltage - Forward(Vf@If): 770mV@1A; Reverse Leakage Current (Ir): 150nA@100V; Non-Repetitive Peak Forward Surge Current: 50A; Current - Rectified: 1A
+C2971165 STPS2H100ZF | ST | SOD-123F | stock 1450 | cycle normal
+  ladder: 5+ 0.1615, 50+ 0.1301, 150+ 0.1144, 500+ 0.1026, 3000+ 0.0932, 6000+ 0.0885
+  Operating Junction Temperature Range: -40C~+175C; Voltage - DC Reverse (Vr) (Max): 100V; Voltage - Forward(Vf@If): 960mV@4A; Reverse Leakage Current (Ir): 1uA@100V; Current - Rectified: 2A
+C14099 BAT46W-E3-08 | VISHAY | SOD-123 | stock 15170 | cycle normal
+  ladder: 5+ 0.1920, 50+ 0.1511, 150+ 0.1335, 500+ 0.1116, 3000+ 0.1019, 6000+ 0.0960
+  Operating Junction Temperature Range: -55C~+125C; Voltage - DC Reverse (Vr) (Max): 100V; Voltage - Forward(Vf@If): 1V@250mA; Reverse Leakage Current (Ir): 5uA@75V; Current - Rectified: 150mA
+C235757 MBR1H100SFT3G | onsemi | SOD-123FL | stock 16625 | cycle normal
+  ladder: 5+ 0.2434, 50+ 0.1931, 150+ 0.1715, 500+ 0.1341, 2500+ 0.1221, 5000+ 0.1149
+  Operating Junction Temperature Range: -65C~+175C; Voltage - DC Reverse (Vr) (Max): 100V; Voltage - Forward(Vf@If): 760mV@1A; Reverse Leakage Current (Ir): 40uA@100V; Current - Rectified: 1A
+C20033885 STPST1H100ZFY | ST | SOD-123F | stock 120 | cycle normal
+  ladder: 5+ 0.3085, 50+ 0.2449, 150+ 0.2177, 500+ 0.1837, 3000+ 0.1685, 6000+ 0.1594
+  Voltage - DC Reverse (Vr) (Max): 100V; Operating Junction Temperature Range: -55C~+150C; Voltage - Forward(Vf@If): 750mV@1A; Reverse Leakage Current (Ir): 100uA@100V; Current - Rectified: 1A
+
+== Resistors and inductor (values changed by DC-176 and DC-178)
+C126359 RC0603FR-0733KL | YAGEO | 0603 | stock 1309800 | cycle normal
+  ladder: 100+ 0.0027, 1000+ 0.0021, 5000+ 0.0018, 10000+ 0.0016, 50000+ 0.0014
+  Power(Watts): 100mW; Resistance: 33kOhm; Voltage Rating: 75V; Temperature Coefficient: +/-100ppm/C; Tolerance: +/-1%
+C98220 RC0603FR-0710KL | YAGEO | 0603 | stock 2719100 | cycle normal
+  ladder: 100+ 0.0023, 1000+ 0.0018, 5000+ 0.0015, 10000+ 0.0013, 50000+ 0.0011
+  Power(Watts): 100mW; Resistance: 10kOhm; Voltage Rating: 75V; Tolerance: +/-1%
+C97997 LQG15HS2N4S02D | muRata | 0402 | stock 10340 | cycle normal
+  ladder: 20+ 0.0356, 200+ 0.0305, 600+ 0.0277, 2000+ 0.0260, 10000+ 0.0214, 20000+ 0.0206
+  Current Rating: 850mA; Inductance: 2.4nH; Frequency - Self Resonant: 6GHz; DC Resistance(DCR): 150mOhm; Q @ Frequency: 8@100MHz
+
+== 48 MHz crystals, 3225 four-pad
+C70579 X322548MSB4SI | YXC | SMD3225-4P | stock 3950 | cycle normal   (the fitted part, Y1)
+  ladder: 5+ 0.1161, 50+ 0.0908, 150+ 0.0781, 500+ 0.0686, 3000+ 0.0598, 6000+ 0.0560
+  Normal temperature Frequency Tolerance: +/-10ppm; Frequency Stability: +/-20ppm; Operating Temperature: -40C~+85C; Load Capacitance: 20pF; ESR: 40Ohm
+C1985618 CX3225SB48000D0FPJC1 | Kyocera AVX | SMD3225-4P | stock 1 | cycle normal
+  ladder: 1+ 2.5621, 10+ 2.1494, 30+ 1.8903, 100+ 1.6261, 500+ 1.5056, 1000+ 1.4544
+  Normal temperature Frequency Tolerance: +/-10ppm; Frequency Stability: +/-15ppm; Operating Temperature: -40C~+85C; Load Capacitance: 8pF; ESR: 50Ohm
+C1985803 RH100-48.000-8-F-1015-EXT-TR | Raltron | SMD3225-4P | stock 0 | cycle normal
+  ladder: 1+ 0.1349, 200+ 0.0522, 500+ 0.0504, 1000+ 0.0495
+  Normal temperature Frequency Tolerance: +/-10ppm; Frequency Stability: +/-15ppm; Operating Temperature: -40C~+85C; Load Capacitance: 8pF; ESR: 50Ohm
+C362344 TXM48M0004322LBCDO00T | Yajingxin | SMD3225-4P | stock 2170 | cycle normal
+  ladder: 5+ 0.1122, 50+ 0.0884, 150+ 0.0766, 500+ 0.0677, 3000+ 0.0561, 6000+ 0.0525
+  Normal temperature Frequency Tolerance: +/-10ppm; Frequency Stability: +/-20ppm; Operating Temperature: -40C~+85C; Load Capacitance: 20pF; ESR: 35Ohm
+C409257 7M48000029 | TXC | SMD3225-4P | stock 3095 | cycle normal
+  ladder: 5+ 0.1139, 50+ 0.0990, 150+ 0.0926, 500+ 0.0846, 3000+ 0.0739, 6000+ 0.0718
+  Normal temperature Frequency Tolerance: +/-10ppm; Operating Temperature: -40C~+105C; Load Capacitance: -
+  (TXC 7M series sheet, LCSC copy, Rev. A 2023.10.12: stability +/-20 ppm at -40~85 C, +/-30 ppm at -40~105 C)
+C6958074 Q 48,0-JXS32-9-10/10-FU-WA-LF | Jauch Quartz | SMD3225-4P | stock 0 | cycle normal
+  ladder: 1+ 1.4533, 200+ 0.5804, 500+ 0.5607, 1000+ 0.5517
+  Normal temperature Frequency Tolerance: +/-10ppm; Frequency Stability: +/-10ppm; Operating Temperature: -20C~+70C; Load Capacitance: 9pF; ESR: 35Ohm
+C2450644 ECS-480-10-33B-CKM-TR | ECS | SMD3225-4P | stock 0 | cycle normal
+  ladder: 1+ 0.3403, 200+ 0.1317, 500+ 0.1271, 1000+ 0.1248
+  Normal temperature Frequency Tolerance: +/-10ppm; Frequency Stability: +/-10ppm; Operating Temperature: -20C~+70C; Load Capacitance: 10pF; ESR: 40Ohm

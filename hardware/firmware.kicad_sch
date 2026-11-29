@@ -1,0 +1,1391 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c4de0f1a-6b8a-4a99-9319-3eba008baf6b")
+	(paper "A3")
+	(title_block
+		(title "Bluetooth OBD-II dongle (CAN / CAN FD)")
+		(date "2026-11-29")
+		(rev "A (not built)")
+		(company "Teklabs Digital")
+		(comment 1 "Circuit design copyright 2026 Trevor Attema, Teklabs Digital")
+	)
+	(lib_symbols)
+	(text "Firmware duties: what firmware must and can do with this hardware (from firmware/README.md)"
+		(exclude_from_sim no)
+		(at 15 17 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left bottom)
+		)
+		(uuid "6ad4bc58-e89a-513b-9f79-414f29918eae")
+	)
+	(text "Built from firmware/README.md each time the schematic is built (scripts/firmware_page.py): one entry per line, with its references and the first clause of its status; the reasoning stays in that file. There is no firmware yet. An entry is decided with the user"
+		(exclude_from_sim no)
+		(at 15 22.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b38e5d96-9c80-5e6a-aa4e-38485cf7704c")
+	)
+	(text "only where its status says so. Kinds: MUST, CAN, OPEN (a bench test), PROPOSED (not decided). Values marked from memory are not verified."
+		(exclude_from_sim no)
+		(at 15 25.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4f3147d-beb7-53e1-b7c0-3c66ed621f2f")
+	)
+	(text "CAN"
+		(exclude_from_sim no)
+		(at 15 31.5 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "1f38543e-ac2f-5313-8e8b-0e2064c25a09")
+	)
+	(text "MUST: clock the chip's CAN FD controller (TWAI_CLK) from the 80 MHz PLL clock (PLL_F80M_CLK) when the CAN FD data bit rate is 5 Mbit/s. Threshold: 5"
+		(exclude_from_sim no)
+		(at 15 35.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2de42744-7686-5f28-995f-36547bcd9416")
+	)
+	(text "   Mbit/s data. When: at CAN set-up, before the controller joins the bus. Refs: DC-052, DC-072. Status: decided with the user (DC-052). (Sources"
+		(exclude_from_sim no)
+		(at 15 38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a83ea215-9f67-5c88-9133-2139d0a15be2")
+	)
+	(text "   disagree: see firmware/README.md.)"
+		(exclude_from_sim no)
+		(at 15 40.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d792529-efe8-59d3-ad0f-2c502b2a7369")
+	)
+	(text "MUST: set the CAN FD controller's secondary sample point (SSP, transmitter delay compensation) when the CAN FD data bit rate is 5 Mbit/s. Threshold: 5"
+		(exclude_from_sim no)
+		(at 15 46.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87e676b5-8a5e-51c3-ab03-fe198a6a3e86")
+	)
+	(text "   Mbit/s data, where the sample point at 160 ns comes before the 205 ns loop delay (BR-01-03 section 4, table row 5, a calculation); which lower data"
+		(exclude_from_sim no)
+		(at 15 49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b971db77-86a1-54a9-8086-24203cc552bb")
+	)
+	(text "   rates need it too is missing from DC-052 (BR-01-03 section 4, table row 4, says 4 Mbit/s 'Needs SSP'). When: at CAN set-up, before the controller"
+		(exclude_from_sim no)
+		(at 15 51.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "baae46f0-a608-58a9-8666-58cd06b7a323")
+	)
+	(text "   joins the bus. Refs: DC-052. Status: decided with the user (DC-052)."
+		(exclude_from_sim no)
+		(at 15 54.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0164ccc-19da-5ce7-8313-e5775cb499eb")
+	)
+	(text "MUST: route the CAN FD controller's transmit to GPIO8 (chip pad 17, /CAN_TX) and its receive to GPIO0 (chip pad 9, /CAN_RX) through the GPIO matrix."
+		(exclude_from_sim no)
+		(at 15 60 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a2e68b12-0326-5524-8f40-be28214bbc72")
+	)
+	(text "   When: at CAN set-up, before the controller joins the bus. Refs: DS-017, DC-151. Status: stated by a worker, not decided; the pins themselves are"
+		(exclude_from_sim no)
+		(at 15 62.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1ac7993-e902-54ec-921b-e5a0f65af62b")
+	)
+	(text "   decided with the user (DC-151, the pin plan of BR-02-34 section 1.2)."
+		(exclude_from_sim no)
+		(at 15 65.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2fadbb09-1166-5e21-8c8c-f94ba09884ff")
+	)
+	(text "MUST: drive CAN_STB (GPIO27, chip pad 37) high, or return it to input so R35 holds it high, before any sleep entry, as GPIO27 cannot be driven in"
+		(exclude_from_sim no)
+		(at 15 71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bfff56cf-2caa-5339-8614-1091dc5318af")
+	)
+	(text "   Deep-sleep and keeps its level in Light-sleep. When: before sleep entry. Refs: DC-115, DS-015. Status: stated by a worker, not decided."
+		(exclude_from_sim no)
+		(at 15 73.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c7601ed6-454f-5912-b77c-7c17c1627fc0")
+	)
+	(text "Sleep and wake"
+		(exclude_from_sim no)
+		(at 15 80.75 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "b720b7e2-4083-520e-ab99-d389e5bd1b51")
+	)
+	(text "CAN: wake the chip from Deep-sleep on a pin: only GPIO0 to GPIO6, the LP GPIOs (pins 9 to 15); triggers rising edge, falling edge or both edges, each"
+		(exclude_from_sim no)
+		(at 15 84.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1694fd84-bfd8-51d4-b175-307ede56ff73")
+	)
+	(text "   latched until LP_GPIO_PINx_EDGE_WAKEUP_CLR is set, or a low or high level, cleared when the level ends; not available when the LP peripherals are"
+		(exclude_from_sim no)
+		(at 15 87.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "66a8e08f-4237-5fb4-a1ff-f6ea235f8e65")
+	)
+	(text "   powered down, which the preset Deep-sleep does (TRM Table 13.5-1 p612 against Table 13.4-1 p607: a datasheet inconsistency, FD-274, open); the CAN"
+		(exclude_from_sim no)
+		(at 15 90 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "148931d9-f80a-5b8b-9e6c-2d9c55401f76")
+	)
+	(text "   FD controller is not itself a wake-up source, so a wake on CAN activity comes through such a pin; net and pin not assigned. Refs: FD-274, DS-527,"
+		(exclude_from_sim no)
+		(at 15 92.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ed14825-5af4-50a7-9225-df811585798a")
+	)
+	(text "   DS-526, DS-727, DS-728, FD-189, DC-107, DC-124. Status: stated by a worker; its use for the CAN wake is decided with the user: /CAN_RX on one of"
+		(exclude_from_sim no)
+		(at 15 95.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36ea7784-e1e1-5da2-b593-81d136932a1d")
+	)
+	(text "   GPIO0 to GPIO6 (DC-107), woken by this latched edge wake with no added part (DC-124), confirmed by the bench test below before it is relied on."
+		(exclude_from_sim no)
+		(at 15 98.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd3bceb8-0434-5e0a-b7a5-f266850995d8")
+	)
+	(text "CAN: wake the chip from Light-sleep on a pin: GPIO0 to GPIO14 and GPIO23 to GPIO28, level triggers only (low level or high level, no edge), cleared"
+		(exclude_from_sim no)
+		(at 15 103.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d4775668-c619-5350-aaab-e54da578c33d")
+	)
+	(text "   when the level ends; not available when the HP system is powered down; net and pin not assigned. Sources differ on the pins: TRM 8.11.1 p317 says"
+		(exclude_from_sim no)
+		(at 15 106.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8616682d-d9fc-59b7-a2db-1852e3b41bee")
+	)
+	(text "   all pins can wake the chip from Light-sleep, against the list above in 8.4.6.1 (FD-289; 8.11.1 read from the text extract only). Refs: FD-289,"
+		(exclude_from_sim no)
+		(at 15 109.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "165cffbd-8fd7-5772-8dd6-6c0c11192fbb")
+	)
+	(text "   DS-725, DS-726. Status: stated by a worker, not decided. (Sources disagree: see firmware/README.md.)"
+		(exclude_from_sim no)
+		(at 15 112 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9378925f-ac70-5e68-a363-8292a8970070")
+	)
+	(text "MUST: hold the state of every GPIO other than the LP GPIOs that must keep a level in sleep (the reports name CAN TX recessive, transceiver standby and"
+		(exclude_from_sim no)
+		(at 15 117.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "edfc8f41-5314-5e98-8877-f48509124eee")
+	)
+	(text "   the LEDs) by the PMU pin hold before the Peripherals domain is powered down, unless an external pull keeps that level; never hold the CAN TX pin"
+		(exclude_from_sim no)
+		(at 15 120.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "277e1977-dfcd-5a5b-b1a3-8fc8e9e05841")
+	)
+	(text "   dominant, as a held level survives a watchdog reset. When: before sleep entry. Refs: DS-530, DS-531, DS-037, DS-038, DS-015, FD-111, DS-529."
+		(exclude_from_sim no)
+		(at 15 123 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cfa47743-e316-5a47-b4fa-063940ecd5c3")
+	)
+	(text "   Status: stated by a worker, not decided. (Sources disagree: see firmware/README.md.)"
+		(exclude_from_sim no)
+		(at 15 125.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "34d2d5c7-f217-52d3-839c-bd2ce6203118")
+	)
+	(text "MUST: keep the LP sys regulator on. When: in every power mode. Refs: DS-532, DC-100. Status: stated by a worker, not decided."
+		(exclude_from_sim no)
+		(at 15 131.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "334a45dc-92c5-50cd-b136-6f8d8769f0e7")
+	)
+	(text "MUST: enable the PLL clock only once the crystal clock is stable. Threshold: missing. When: before PLL_CLK is enabled. Refs: DS-533, DC-100. Status:"
+		(exclude_from_sim no)
+		(at 15 136.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e50191c5-0984-5ea3-b761-c5befabbf4a9")
+	)
+	(text "   stated by a worker, not decided."
+		(exclude_from_sim no)
+		(at 15 139.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3aa096f7-dcf5-5da6-ab14-f4224e348e0e")
+	)
+	(text "MUST: if RTC boot (a Deep-sleep wake that starts from LP SRAM) is used, follow the five steps of TRM 13.6; when the CRC does not match, the CPU enters"
+		(exclude_from_sim no)
+		(at 15 145 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0af00edd-99e5-529d-8bb9-48f5e887b78d")
+	)
+	(text "   the SPI boot process. Refs: DS-536, DS-537, DC-100. Status: stated by a worker, not decided."
+		(exclude_from_sim no)
+		(at 15 147.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a8a312ed-8c40-54d5-8d5c-9b618be6e6ae")
+	)
+	(text "OPEN (a bench test, not a duty): before the CAN wake is relied on, show on an ESP32-C5 dev kit that the chip wakes, from the sleep mode the strategy"
+		(exclude_from_sim no)
+		(at 15 153.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a17f6fb-c9b9-52c1-8f34-5081f7c41539")
+	)
+	(text "   will use, on the TCAN3414's standby RXD pulses through the latched LP GPIO edge wake on one of GPIO0 to GPIO6, every time, down to the shortest"
+		(exclude_from_sim no)
+		(at 15 156 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8165856-7f21-5f49-94fa-be5b5239f9b2")
+	)
+	(text "   pulse (about 0.2 us at 500 kbit/s, a hand reading of SLLSFS8A Figure 7-5, FD-275), with the LP peripherals in the state that strategy sets"
+		(exclude_from_sim no)
+		(at 15 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "27fae4e3-80a5-5b32-a26c-ab88867664e0")
+	)
+	(text "   (FD-274); no ESP32-C5 document states a minimum wake pulse (FD-275; the UART wake chapter states none either, DS-754, FD-316). Refs: FD-275,"
+		(exclude_from_sim no)
+		(at 15 161.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9bfc514d-c7d4-58d8-aee1-cdd4599dacd0")
+	)
+	(text "   FD-274, DS-754, FD-316, DC-124, DC-107. Status: decided with the user that the test is done before the wake is relied on (DC-124)."
+		(exclude_from_sim no)
+		(at 15 164.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bff89bb7-b9c9-5554-9b81-809dd3f3b4f0")
+	)
+	(text "MUST: set the LP GPIO wake on GPIO0 (chip pad 9, /CAN_RX, falling edge, latched) and on GPIO6 (chip pad 15, /PAIR_BTN, low level or falling edge), and"
+		(exclude_from_sim no)
+		(at 15 169.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7aef0ef-4d25-5a7e-a5c7-38121481023a")
+	)
+	(text "   clear the edge latch before sleep entry. When: before sleep entry. Refs: DS-727, DS-728, DC-107, DC-124. Status: stated by a worker, not decided."
+		(exclude_from_sim no)
+		(at 15 172.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a4d4f6a-d431-5c6d-b128-6e108d807655")
+	)
+	(text "Debug (USB Serial/JTAG)"
+		(exclude_from_sim no)
+		(at 15 179.5 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "caa681a5-fa9b-51fe-bf36-be645b605ee1")
+	)
+	(text "CAN: USB Serial/JTAG on GPIO13 (USB_D-) and GPIO14 (USB_D+): a CDC-ACM serial console, chip reset and entry into download mode from the computer by"
+		(exclude_from_sim no)
+		(at 15 183.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb44fa80-39ee-5459-8027-edab4180f90d")
+	)
+	(text "   RTS and DTR, and JTAG; range and speed not stated in the rows. It is lost: in Deep-sleep, where the controller is entirely powered down (DS-538);"
+		(exclude_from_sim no)
+		(at 15 186 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff5961c0-1906-588f-997d-2a949417f8a9")
+	)
+	(text "   whenever the BBPLL is off, which Table 13.5-1 allows in Light-sleep and makes so in Deep-sleep (DS-539, DS-529); and when firmware reconfigures"
+		(exclude_from_sim no)
+		(at 15 188.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d3e1e3a4-8333-5895-bde7-2dc048b72d41")
+	)
+	(text "   GPIO13 or GPIO14 as GPIOs or for another peripheral, or disables the USB PHY (DS-025; guidelines v1.4 1.5 p29 and datasheet v1.5 p26, as quoted in"
+		(exclude_from_sim no)
+		(at 15 191.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "297dc5ae-93d9-5ef8-aa46-711cce1eee1b")
+	)
+	(text "   BR-02-11 section 4, idea 1 points 3 and 4), after which a download needs the Joint Download Boot strapping (FD-197). Debug across Deep-sleep is"
+		(exclude_from_sim no)
+		(at 15 194.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0baa04e5-00e8-5c4c-bc63-8d43973d1331")
+	)
+	(text "   open (FD-190). Refs: DS-538, DS-539, DS-529, DS-025, FD-197, FD-190, DC-086, DS-540, FD-191. Status: stated by a worker, not decided (the debug"
+		(exclude_from_sim no)
+		(at 15 197 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd5d4ff4-b919-5d6b-b060-939b42cc56ba")
+	)
+	(text "   route itself is decided, DC-086)."
+		(exclude_from_sim no)
+		(at 15 199.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3d5b0185-d95a-5157-ae13-a8edecb5b288")
+	)
+	(text "MUST: time out writes to the USB serial port when no host has it open, as the send buffer then never empties. Threshold: missing (TRM 37.5 gives no"
+		(exclude_from_sim no)
+		(at 15 205.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aa2fcbeb-d7ba-5d3f-86d3-9970b6c77b68")
+	)
+	(text "   timeout value). Refs: DS-541, DC-100. Status: stated by a worker, not decided."
+		(exclude_from_sim no)
+		(at 15 208 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9538f55-92fd-5952-862f-f940b279c131")
+	)
+	(text "MUST: never reconfigure GPIO13 (chip pad 22, USB D-) or GPIO14 (chip pad 23, USB D+) away from USB, or else the USB console, reset, download and JTAG"
+		(exclude_from_sim no)
+		(at 15 213.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "704816e0-8151-5b24-98a3-99afacb3c952")
+	)
+	(text "   are lost and a download needs the GPIO28 strap. When: at all times. Refs: DS-025, FD-197. Status: stated by a worker, not decided."
+		(exclude_from_sim no)
+		(at 15 216.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f009001-39ad-524a-919f-91a6dcd17358")
+	)
+	(text "CAN transceiver (U5 TCAN3414)"
+		(exclude_from_sim no)
+		(at 15 223.25 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "eca64ec0-2b92-5b32-a32a-9973ce9b05a0")
+	)
+	(text "MUST: after a bus wake in standby, return the transceiver to normal mode by driving STB (/CAN_STB, U5 pin 8) low. Threshold: a falling edge on RXD."
+		(exclude_from_sim no)
+		(at 15 227 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0237188-f233-50fc-973a-29e4fb6ff16c")
+	)
+	(text "   Refs: DS-563, DS-581, DS-584, DS-580, DS-728, FD-244, DC-116, DC-107, FD-275, DC-124. Status: decided with the user (DC-116); the wake path,"
+		(exclude_from_sim no)
+		(at 15 229.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "97d4a376-dc0a-5664-af75-8d9498f35625")
+	)
+	(text "   /CAN_RX on one of GPIO0 to GPIO6, is decided with the user, DC-107."
+		(exclude_from_sim no)
+		(at 15 232.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8b15c7a-398a-52c4-b0be-a3c4caedc5b0")
+	)
+	(text "MUST: drive SHDN (/CAN_SHDN, U5 pin 5) low before STB, as SHDN outranks STB. When: at every mode change out of shutdown. Refs: DS-565, DC-169, DC-171,"
+		(exclude_from_sim no)
+		(at 15 238 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3af61e99-1fd8-5437-bff3-445868e974c1")
+	)
+	(text "   DC-116. Status: decided with the user (DC-116)."
+		(exclude_from_sim no)
+		(at 15 240.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "38a38397-30d8-5936-aac3-22cdd6d44e57")
+	)
+	(text "PROPOSED MUST: drive GPIO5 (chip pad 14, /CAN_SHDN) as a push-pull output, low in normal running and in standby; drive it high only to put U5 in"
+		(exclude_from_sim no)
+		(at 15 246.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6219eb9-b640-5e8b-9633-c4bbabf31530")
+	)
+	(text "   shutdown, which gives up the bus wake (SLLSFS8A 7.4.4 p22); before Deep-sleep, set it to the level wanted in sleep (low, to keep the bus wake) and"
+		(exclude_from_sim no)
+		(at 15 249 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c956903-464b-5df6-8f3d-defb0bde0fbc")
+	)
+	(text "   hold it with the LP GPIO hold, and release the hold after wake before driving it again. Threshold: SHDN VIH 0.7 VCC, VIL 0.3 VCC (DS-640); a level"
+		(exclude_from_sim no)
+		(at 15 251.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "657b3a40-4db4-5b44-880d-798306798bfe")
+	)
+	(text "   must last more than 2 us to act (Tfilter(SHDN), DS-648). When: at start-up, at each mode change and before sleep entry. Refs: DS-640, DS-648,"
+		(exclude_from_sim no)
+		(at 15 254.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60c85590-e834-569e-9e14-5352192b6517")
+	)
+	(text "   DC-169, DC-171. Status: proposed by a worker (BR-02-41), not decided."
+		(exclude_from_sim no)
+		(at 15 257.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f79d2a7a-e88e-5bbd-85a9-15010c4f8ace")
+	)
+	(text "MUST: wait before transmitting after a mode change or power-up: after STB goes low, tMODE; after SHDN goes low, tSHDN2; after VCC has cleared the"
+		(exclude_from_sim no)
+		(at 15 262.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aaa065be-28be-57dd-812b-4fc45f5a83af")
+	)
+	(text "   undervoltage threshold, Tstartup. Threshold: tMODE 30 us max, tSHDN2 200 us max, Tstartup 1.5 ms max. When: before the first frame after the"
+		(exclude_from_sim no)
+		(at 15 265.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "006f2778-8fd8-5fa6-a2b9-5a3d4914ba69")
+	)
+	(text "   change. Refs: DS-644, DS-645, DS-647, DC-116. Status: decided with the user (DC-116)."
+		(exclude_from_sim no)
+		(at 15 268.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "164d0856-c2be-51f2-889a-d544d6e08d80")
+	)
+	(text "MUST: set the CAN FD controller's secondary sample point at 5 Mbit/s data. Threshold: U5's loop delay TXD to RXD is 180 ns max, 0.9 of the 200 ns bit"
+		(exclude_from_sim no)
+		(at 15 273.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "16203f0b-50d5-5f22-97d3-dc7782e9cc72")
+	)
+	(text "   (DS-641, DS-642, 5.9 p8). When: at CAN set-up. Refs: DS-641, DS-642, DS-643, FD-261, DS-047, DS-128, DS-130, DC-052, DC-116. Status: decided with"
+		(exclude_from_sim no)
+		(at 15 276.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4b56f7b-d0b6-54af-871b-dc93fbe821d9")
+	)
+	(text "   the user (DC-116; the duty: DC-052). (Sources disagree: see firmware/README.md.)"
+		(exclude_from_sim no)
+		(at 15 279.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cada418b-5313-5999-bd82-c1aaee304aa4")
+	)
+	(text "MUST: keep TXD (U5 pin 1) from resting low in sleep: high or high impedance, never low, as TXD held low draws up to 200 uA through U5's internal pull-"
+		(exclude_from_sim no)
+		(at 215 30 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "437d6bdc-a631-52fd-b3c8-6f9b81604351")
+	)
+	(text "   up. Threshold: TXD IIL -200 uA min at TXD = 0 V (DS-637, 5.8 p7). When: before sleep entry. U5 TXD is on /CAN_TX, chip pad 17 (GPIO8), held high by"
+		(exclude_from_sim no)
+		(at 215 32.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e0e0274-6d13-5d2b-a6dd-2956f35046f3")
+	)
+	(text "   R42 10k when the pin is not driven (hardware/obd2_dongle.net, a948d8a; U6 removed, DC-151; R42 value DC-161 item 3). Refs: DS-637, DC-151, DC-161,"
+		(exclude_from_sim no)
+		(at 215 35.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9428b26-8b72-5412-8250-316c5f35423c")
+	)
+	(text "   FD-259, DC-116. Status: decided with the user (DC-116)."
+		(exclude_from_sim no)
+		(at 215 38.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "055ff037-d1f4-5b44-8b8a-70f7fe4083ea")
+	)
+	(text "MUST: keep the CAN TX output push-pull, not open drain. When: at CAN set-up. Refs: DS-668, DC-116. Status: decided with the user (DC-116)."
+		(exclude_from_sim no)
+		(at 215 43.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f1490e8c-f609-5993-b942-7ce7c7e77656")
+	)
+	(text "MUST: stop transmitting on repeated bus errors. Threshold: missing (no error count or time is given). Refs: FD-256, DS-625, DS-605, DC-116. Status:"
+		(exclude_from_sim no)
+		(at 215 49.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "98a214da-ea95-55b1-b60a-e01de58cfc83")
+	)
+	(text "   decided with the user (DC-116); missing: the error threshold and the response time."
+		(exclude_from_sim no)
+		(at 215 52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0340d1d5-d798-5c07-9bc6-fcccf63e95a5")
+	)
+	(text "Across modules"
+		(exclude_from_sim no)
+		(at 215 59 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3485721-78aa-58f6-afeb-3e0387704333")
+	)
+	(text "MUST: cap the Bluetooth LE transmit power so the +3V3 load stays inside the LM5163's rating. Threshold: missing: the cap value is not yet set (hand-"
+		(exclude_from_sim no)
+		(at 215 62.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f89c0efe-8d46-5889-9790-e0522dba9b71")
+	)
+	(text "   calculated loads 0.404 A at 20 dBm and 0.253 A at 9 dBm, against the LM5163's 0.5 A, DC-113; DS-381). When: at radio set-up, before the first"
+		(exclude_from_sim no)
+		(at 215 65.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "531d6ed8-53c2-5f98-b086-63fac23befd7")
+	)
+	(text "   transmission. Refs: DC-113, DS-381, DS-073, DS-075, DS-076, FD-116. Status: decided with the user (DC-113); missing: the cap value."
+		(exclude_from_sim no)
+		(at 215 68.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74b405de-d6c2-520f-8c85-f1e29eb075f7")
+	)
+	(text "Supervisor (U3)"
+		(exclude_from_sim no)
+		(at 215 75.25 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "182e472b-f62f-5054-9d55-532dbe01a556")
+	)
+	(text "CAN: none. U3 has no input and no output to firmware; its RESET line holds the controller enable (CHIP_PU after the chip change) low while +3V3 is"
+		(exclude_from_sim no)
+		(at 215 79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e406c1de-c4ef-535c-bcc0-96ed81d0596e")
+	)
+	(text "   below VIT- (2.87 to 2.99 V) and for td 120 to 280 ms after +3V3 is at least VIT- + 0.2 V. Refs: DS-801, DS-807. Status: stated by a worker, not"
+		(exclude_from_sim no)
+		(at 215 81.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a07650ec-bea7-5e6c-a514-6a5a0be9bd51")
+	)
+	(text "   decided."
+		(exclude_from_sim no)
+		(at 215 84.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e1957f0e-71af-52a2-b683-40b2477a4802")
+	)
+	(text "MUST: none from the U3 datasheet. Whether the ESP32-C5 brown-out detector is also enabled is a firmware setting of the controller, not in this"
+		(exclude_from_sim no)
+		(at 215 90 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ccbe6636-50d4-5908-a55b-d0bf8346c6f8")
+	)
+	(text "   datasheet; no note on the circuit sheet asks for it (the sheet note this line once cited is gone, FD-512); only the QC page (page 3) asks for it:"
+		(exclude_from_sim no)
+		(at 215 92.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f7aaf25-23e2-5b6c-bf24-be0ca8ba48a5")
+	)
+	(text "   section 4 ('Enable the chip brown-out detector too.') and section 6, which lists 'brown-out detector on' among the firmware duties. Refs: FD-512."
+		(exclude_from_sim no)
+		(at 215 95.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "39798a5f-0d1a-52f1-99b1-02c8362ca827")
+	)
+	(text "   Status: stated by a worker, not decided; missing: the controller's brown-out figure and the user's choice of supervisor or RC for CHIP_PU."
+		(exclude_from_sim no)
+		(at 215 98.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "700e2be4-c5e3-5043-8c6c-a13694663148")
+	)
+	(text "CAN transmit inhibit (U6): lapsed"
+		(exclude_from_sim no)
+		(at 215 105.25 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6fbb167-8650-528d-8da2-ef69f7a5d1c9")
+	)
+	(text "LAPSED: 3 lines, no duty of this design; kept in firmware/README.md for the record (DC-151)."
+		(exclude_from_sim no)
+		(at 215 109 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6025beb6-3184-5c1a-8b6c-0a2786995e51")
+	)
+	(text "UART wake"
+		(exclude_from_sim no)
+		(at 215 116 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "01e8fe75-1540-572f-9975-e5482fd4db7c")
+	)
+	(text "MUST: if the chip is woken by a UART wake, clear the wake_up signal afterwards by transmitting data to UART in Active mode or by resetting the whole"
+		(exclude_from_sim no)
+		(at 215 119.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e390c16-537b-5306-95ca-a8cc61702112")
+	)
+	(text "   UART. Refs: DS-750, DC-144, DC-124. Status: decided with the user (DC-144): a duty only if a UART wake is used."
+		(exclude_from_sim no)
+		(at 215 122.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "46026251-d145-57b5-8188-4a5ca0703b8a")
+	)
+	(text "CAN transmit order"
+		(exclude_from_sim no)
+		(at 215 129.5 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c652cd8-f01a-56e7-98b6-c524185f0844")
+	)
+	(text "MUST: set the CAN TX pin to the CAN FD controller's output, push-pull and recessive, before driving STB (/CAN_STB, U5 pin 8) low; drive STB high"
+		(exclude_from_sim no)
+		(at 215 133.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e2668faf-b1b7-5e48-a5b1-5e466b5fe5c9")
+	)
+	(text "   (standby) before releasing or reconfiguring the CAN TX pin, before a software reset, and before any sleep mode in which the CAN FD controller or"
+		(exclude_from_sim no)
+		(at 215 136 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aec53d46-66b5-58d9-8430-e7d775e85d68")
+	)
+	(text "   the CAN TX pin is not kept. When: before each such step, and tMODE (30 us max, DS-644) before a frame after STB goes low. Refs: DS-644, DS-586,"
+		(exclude_from_sim no)
+		(at 215 138.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cab976af-47ff-56cc-a481-6c2422b1c6ea")
+	)
+	(text "   DS-651, FD-411, DS-012, DS-564, DC-151. Status: stated by a worker, not decided."
+		(exclude_from_sim no)
+		(at 215 141.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "23f3c85c-56b0-51ae-b896-b6d1727b0345")
+	)
+	(text "UI"
+		(exclude_from_sim no)
+		(at 215 148.5 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c6f12d2-7d15-50e2-906c-4f1446651a56")
+	)
+	(text "MUST: light an LED by driving its pin low, at the default 20 mA drive or less: /LED_PWR on GPIO9 (chip pad 18), /LED_CAN on GPIO10 (pad 19), /LED_LINK"
+		(exclude_from_sim no)
+		(at 215 152.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3cc44cb-faab-5236-9427-51d9992ff35e")
+	)
+	(text "   on GPIO23 (pad 33), /LED_PAIR on GPIO24 (pad 34); leave the pins high or input before sleep. Threshold: 20 mA default drive (DS-107). Refs: DS-107,"
+		(exclude_from_sim no)
+		(at 215 155 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "edb85d14-cea2-5420-9fdf-a4a91baaec44")
+	)
+	(text "   DC-152. Status: stated by a worker, not decided."
+		(exclude_from_sim no)
+		(at 215 157.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ecc54a5-d0c8-5be6-b1b5-821639602718")
+	)
+	(text "Power"
+		(exclude_from_sim no)
+		(at 215 164.75 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "28adf3fa-5fd4-55fd-977d-4deea9401686")
+	)
+	(text "CAN: read the battery voltage on GPIO1 (chip pad 10, /VBAT_SENSE, ADC1 channel 0) through the 1 M / 33 k divider: pin voltage = voltage at the D1"
+		(exclude_from_sim no)
+		(at 215 168.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d4e9c276-2532-5278-9398-34502c214213")
+	)
+	(text "   cathode / 31.3 (DC-178 (1)); add the D1 drop back for the battery voltage; attenuation chosen for the divider's range (ATTEN0 0 to 1000 mV, ATTEN1"
+		(exclude_from_sim no)
+		(at 215 171.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1965a418-5769-55f6-9c22-0137782d7890")
+	)
+	(text "   0 to 1300 mV, ATTEN2 0 to 1900 mV, DS-147; 58 V gives 1.85 V). Threshold: missing (the low-battery level is FR-12, proposed); speed missing. Refs:"
+		(exclude_from_sim no)
+		(at 215 174 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c81bfc5-03d6-5283-9af6-af0c20310c83")
+	)
+	(text "   DC-178, DS-147. Status: stated by a worker, not decided."
+		(exclude_from_sim no)
+		(at 215 176.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9da4b854-6681-5075-9a77-ec251dc426b2")
+	)
+	(text "MUST: disable the digital input buffer of GPIO1 (chip pad 10, /VBAT_SENSE) while the pin is used as an ADC input, as an analog input that rests at"
+		(exclude_from_sim no)
+		(at 215 182.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "537f2947-757d-5db5-9391-69e75b387398")
+	)
+	(text "   mid-supply may draw extra current through the buffer (from memory, not verified: no ESP32-C5 row covers it). When: at ADC set-up. Refs: FD-507,"
+		(exclude_from_sim no)
+		(at 215 185 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78fc73ac-d9db-5ce2-8e12-c9dbf209ad32")
+	)
+	(text "   DC-178. Status: stated by a worker, not decided."
+		(exclude_from_sim no)
+		(at 215 187.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f36161ad-251c-56de-ae42-e12089615773")
+	)
+	(text "Processor"
+		(exclude_from_sim no)
+		(at 215 194.75 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "ea5f3746-37f0-5d34-8d0f-0202cba8c632")
+	)
+	(text "MUST: configure every unused pin to GPIO function with an internal pull: GPIO2, GPIO3, GPIO15, GPIO25, GPIO26, and GPIO4 (GPIO5 is no longer unused:"
+		(exclude_from_sim no)
+		(at 215 198.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "42e64ef7-48f6-50ca-a694-36729747737e")
+	)
+	(text "   it drives /CAN_SHDN, DC-169, BR-02-41) (/WAKE_DET) while the wake fallback detector is not fitted. When: at start-up. Refs: DC-169, DS-013, DS-014,"
+		(exclude_from_sim no)
+		(at 215 201.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2eada2ef-02d9-5aa2-8077-5604f15a4f73")
+	)
+	(text "   DS-111, DC-151. Status: decided with the user (DC-151)."
+		(exclude_from_sim no)
+		(at 215 204 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "71e21ba0-87db-5336-bf78-fa405e80deb9")
+	)
+	(text "Radio"
+		(exclude_from_sim no)
+		(at 215 211 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "92cdba6e-0419-588d-b23d-f304a630ea3f")
+	)
+	(text "MUST: never start the 5 GHz radio while ANT_5G (chip pad 48) is unconnected ('if RF function is enabled, make sure an antenna is connected'). When: at"
+		(exclude_from_sim no)
+		(at 215 214.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "043d0ac1-6e65-5ad8-a200-27643f64cea1")
+	)
+	(text "   radio set-up. Refs: DS-056, DS-139, DC-151. Status: decided with the user (DC-151: ANT_5G unconnected, question 15 option A, which carries this"
+		(exclude_from_sim no)
+		(at 215 217.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9988c33e-0386-5823-9869-3fbbc8abb346")
+	)
+	(text "   duty)."
+		(exclude_from_sim no)
+		(at 215 220.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "95d1864c-1e46-5e61-bcd8-07f1d4b0caa3")
+	)
+	(text "Coverage of firmware/README.md"
+		(exclude_from_sim no)
+		(at 215 227.25 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left bottom)
+		)
+		(uuid "40a7778e-5268-5aea-af05-9a6a434f002d")
+	)
+	(text "This page shows 33 lines of firmware/README.md; 3 lapsed lines are counted, not shown. Topics with no line yet: pin states at reset and their order"
+		(exclude_from_sim no)
+		(at 215 231 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed4ca8fc-f2db-588b-a528-5aedfaa40058")
+	)
+	(text "   (with lines: CAN SHDN and STB sequencing, drive strengths, ADC scale and attenuation, brown-out detector, sleep and wake, strapping pins). A topic"
+		(exclude_from_sim no)
+		(at 215 233.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "32b43e0f-c5cc-513d-bb25-bb60f9106f03")
+	)
+	(text "   with no line is not a duty yet: the firmware-instructions work adds it, not this page."
+		(exclude_from_sim no)
+		(at 215 236.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2094eadc-157f-5a65-b65d-55b38af5e984")
+	)
+	(embedded_fonts no)
+)

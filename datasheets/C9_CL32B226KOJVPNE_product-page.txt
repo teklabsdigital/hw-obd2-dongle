@@ -1,0 +1,80 @@
+Text of the maker product page https://product.samsungsem.com/mlcc/CL32B226KOJVPN.do, fetched 2026-11-27 with curl (no browser identity); HTML tags and script removed. The page offers its PDF only through a script, so no PDF was saved.
+artners 
+ Korea 
+ Greater China 
+ Japan 
+ Southeast Asia 
+ Americas 
+ Europe 
+ Sales Representatives 
+ Americas 
+ About Us 
+ Company 
+ Company Information 
+ CEO Message 
+ Global Network 
+ History & Awards 
+ IR 
+ Earnings Release 
+ Financial Information 
+ Shareholder 
+ Corporate Governance 
+ IR Archives 
+ Stocks 
+ Sustainable Management 
+ Newsroom 
+ ENG 
+ ENG 
+ CHN 
+ close 
+ MLCC
+ CL32B226KOJVPN#
+ Mass Production 
+ Automotive 
+ AEC-Q200 
+ 2T 
+ Lineup Normal 
+ 125 
+ N/A 
+ RoHS 
+ REACH 
+ open guide 
+ "#" indicates a package code.
+ List of part numbers with package codes open guide 
+ CL32B226KOJVPNE
+ CL32B226KOJVPNF
+ ※ If the packaging code is Z or R, the horizontal package type (HMC) is applied to reduce the acoustic noise.
+ Simulation 
+ Inquiry 
+ Size
+ inch(mm)
+ Size table 
+ Size Code
+ 1210 (3225)
+ L Size
+ 3.20±0.30mm
+ W Size
+ 2.50±0.20mm
+ T Size
+ 2.50±0.20mm
+ Features Normal 
+ Characteristics
+ Size table 
+ Temperature Characteristic
+ X7R(-55 ~ +125)
+ Capacitance
+ 22.0uF
+ Tolerance
+ ±10%
+ Rated Voltage
+ 16.0Vdc
+ Status
+ Mass Production
+ Any data in this page are subject to change, modify or discontinue without notice.
+ This page includes the typical data for design reference only.
+ If there is any question regarding the data, please contact our sales personnel or application engineers.
+ Created : 
+ 2026/11/26 23:10:42 
+ KST (Korea Standard Time), UTC/GMT +9 hours
+ Download This Page (.PDF) 
+ Da

@@ -1,0 +1,543 @@
+Text of the web page https://jlcpcb.com/blog/castellated-pcbs-introduction-and-design-requirements, fetched 2026-11-27 with curl (no browser identity); HTML tags, scripts and styles removed, nothing else changed.
+Castellated PCBs: Introduction and Design Requirements - JLCPCB
+
+Account Restriction Notice
+
+Get Coupon Here
+
+Coupons
+Country / Region
+
+Language
+undefined
+
+Currency
+USD $
+
+The currency you select is for reference only, payments must be made in US dollars.
+
+Save
+
+Language Coming Soon
+
+Ship to
+
+JLCPCB PCB Service
+
+FR-4 PCBs
+
+Flexible PCBs
+
+Metal Core PCBs
+
+High-Frequency PCBs
+
+PCBA Service
+
+PCB Assembly
+
+Parts Library
+
+More
+
+SMT Stencil
+
+PCB Layout
+
+Mechanical Services
+JLC3DP - 3D Printing
+JLCCNC - CNC Machining
+JLCCNC - Sheet Metal
+JLCMC - Mechanical Components
+
+Tools
+EasyEDA - PCB Design Tool
+JLCDFM - DFM Check
+Impedance Calculator
+PI Stiffener Calculator
+
+More
+OSHWLAB - Open Source Hardware
+JLCPCB - Flexible Heater
+
+Services
+
+Rigid PCB Capabilities
+
+Stencil Capabilities
+
+Flex PCB Capabilities
+
+PCB Layout Capabilities
+
+PCBA Capabilities
+
+Flexible Heaters Capabilities
+
+Capabilities Contact Us
+
+Online Chat>
+Mon-Fri: 24 hours, Sat: 9am-6pm, GMT+8
+
+Email Us>
+Mon-Fri: 24 hours, Sat: 9am-6pm, GMT+8
+
+WhatsApp>
+Mon-Fri: 24 hours, Sat: 9am-6pm, GMT+8
+
+Support
+Help Center Get instant answers. 24/7 Available.
+
+Blog
+Community
+
+Support
+About Us
+JLCPCB delivers one-stop electronic and mechanical manufacturing solutions to empower hardware innovators worldwide.
+
+Explore Us
+Why JLCPCB?
+Quality Assurance
+How We Work
+Certifications
+Company News
+
+About Us
+
+Search
+
+0
+Order Now
+
+Sign In
+
+Sign In
+
+Blog PCB Engineering & Fundamentals PCB Design PCB Manufacturing Advanced PCB PCB Assembly SMT Stencil PCB Layout Flexible Heater Case Studies
+Blog
+
+Blog
+
+PCB Engineering & Fundamentals Essential PCB engineering principles, materials, and structural basics for beginners.
+
+PCB Materials Science Explore PCB materials, FR-4, metals, Rogers, PTFE characteristics.
+
+PCB Structures & Fundamentals Understand PCB layers, stackups, and structural basics.
+
+PCB Engineering & Fundamentals
+
+PCB Design Comprehensive PCB design concepts, schematic rules, and design workflow.
+
+Design Fundamentals & Schematics Learn core schematic rules and design basics.
+
+High-Speed & RF Design Key principles for GHz and RF routing.
+
+Design Tools & Best Practices Effective workflows, tool usage, and design guidelines.
+
+Signal & Power Integrity Solve SI/PI issues using design principles.
+
+PCB Design
+
+PCB Manufacturing Fabrication workflows, materials, and manufacturing techniques.
+
+Design for Manufacturing Design Rules for Manufacturability & Yield Improvement
+
+Quality & Reliability Testing Learn inspection, testing, and reliability steps.
+
+Fabrication Processes Key steps in PCB manufacturing workflows.
+
+Surface Finishes & Coating Compare ENIG, HASL, OSP, and more.
+
+PCB Sourcing & Procurement Tips for selecting reliable PCB suppliers.
+
+PCB Manufacturing
+
+Advanced PCB High-performance PCB concepts, HDI, RF, and advanced materials.
+
+Flexible PCBs Learn flex materials and bending rules.
+
+HDI PCBs Microvias, sequential lamination, fine-pitch routing.
+
+Advanced Packaging & Integration HDI, embedded components, and advanced stackups.
+
+Advanced PCB
+
+PCB Assembly SMT/THT/Mixed assembly, electronic components, process control, and quality insights.
+
+Quality Control & Testing SPI, AOI, X-ray, electrical and functional testing basics.
+
+Components & Sourcing Choose and source components effectively.
+
+Assembly Services How PCB assembly services work and what affects manufacturing outcomes.
+
+Industry Applications PCBA applications and requirements across industries.
+
+Basics & Tips PCB assembly basics, workflows, soldering methods, and practical tips
+
+Cost Management Key factors that drive PCB assembly and PCBA manufacturing costs.
+
+Assembly Techniques SMT and THT techniques, soldering processes, and profiles
+
+PCB Assembly
+
+SMT Stencil Solder paste stencil design, printing, cleaning, and manufacturing — for better paste transfer and S
+
+SMT Repair & Rework Bench guides to desoldering, replacing, and repairing SMD and through-hole parts on populated PCBs.
+
+SMT Stencil Design Aperture geometry, foil thickness, and fiducials for reliable solder paste deposition.
+
+Stencil Selection & Ordering Choose the right stencil — framed vs frameless, thickness, cost — and how to order one.
+
+Solder Paste for Stencil Printing Guides to choosing, storing, and printing solder paste for clean, reliable SMT stencil work.
+
+Hand Soldering & Stencils Hand soldering and rework techniques — and where a stencil makes SMT easier.
+
+SMT Stencil Cleaning & Maintenance How to clean, wipe, store, and extend the life of your SMT stencil.
+
+SMT Stencil Application & Printing Expert techniques for solder paste printing and SMT defect prevention.
+
+SMT Stencil Types & Manufacturing Stencil types and coatings, and how SMT stencils are laser-cut, formed, and finished.
+
+SMT Stencil
+
+PCB Layout PCB layer planning, routing rules, and layout optimization.
+
+Routing Techniques Key methods for effective PCB routing.
+
+Layout Guide Learn layout rules and placement strategies.
+
+Power & Ground Layout Improve stability with proper grounding design.
+
+Layout for Manufacturing Ensure manufacturable, efficient PCB layout designs.
+
+High-Speed Layout Design rules for fast, reliable signals.
+
+PCB Layout
+
+Flexible Heater Technical insights on flexible heaters, including fundamentals, design guides and others.
+
+Flexible Heater Basics Learn the essentials. Discover how flexible heaters work and materials.
+
+Heating Tips & Troubleshooting Find practical tips for improving heating performance and solving common heater problems.
+
+Applications & Industries Explore flexible heater applications across batteries, 3D printing, medical devices, and more.
+
+Heating Technology & Trends Explore heating technologies, thermal management, industry developments, and related topics.
+
+Design & Engineering Learn about heater design, sizing, power, temperature control, materials, and installation.
+
+Flexible Heater
+
+Case Studies Engineering cases demonstrating PCB design, manufacturing, and assembly.
+
+PCB Fabrication Case Real fabrication examples showcasing practical challenges and solutions.
+
+PCB Assembly Case Practical assembly cases illustrating techniques, issues, and resolutions.
+
+Case Studies
+
+Blog
+Blog
+
+Home
+
+Blog
+
+PCB Manufacturing
+
+Design for Manufacturing
+
+Castellated PCBs: Introduction and Design Requirements
+
+Published May 10, 2023,
+
+updated Nov 10, 2026
+10 min
+
+Table of Contents
+
+Explanation of Castellated Holes
+
+Challenges with Castellated Holes
+
+Design Requirements
+
+FAQ: Castellated PCBs Design & Manufacturing
+
+Conclusion
+
+With the rapid development of electronic technology, electronic products are moving towards miniaturization, portability, multi-functionality, high integration, and high reliability. Consequently, printed circuit boards (PCBs) are frequently designed to integrate pre-existing, off-the-shelf modules. For example, IoT Bluetooth modules or NB-IoT modules, which are indispensable communication modules, can be soldered onto PCBs just like chips. These carrier boards are characterized by their small size and a row of metalized castellated holes along some edges, allowing them to be soldered to a main PCB. This PCB assembly process is referred to as the castellated hole process in the industry.
+
+Explanation of Castellated Holes
+The following is a close-up photo of a castellated edge on a PCB:
+
+This type of PCB has a row of metalized half-holes along its edge. These holes are relatively small and are mainly used on carrier boards. They serve as a daughter board to a main PCB and are soldered to the main PCB and component pins through these metalized half-holes.
+Challenges with Castellated Holes
+How to control the product quality effectively after forming the half-metalized holes along the edge of the board, such as preventing copper burrs, peeling, and residues, has always been a challenge in the manufacturing process. If there are copper burrs left inside these half-metalized holes, it can lead to weak solder joints and poor connections during component assembly, and potentially causing short circuits between pins.
+
+In conventional production, castellated holes are first drilled as round holes, and then copper is plated into them. The challenge is to remove the other half of the hole while ensuring that the remaining half's copper wall remains intact and doesn't peel or lift.
+
+Whether it's drilling or milling, the spindle's rotation direction is clockwise. When the tool reaches point A, the copper plating on the hole wall is pushed against the substrate by the tool bit, ensuring that there won't be any copper burrs, peeling, or residues at this point. On the other hand, when the tool reaches point B, there is no support for the copper from the hole wall. As the tool rotates forward, its forces cause the copper to curl in the direction of tool rotation, leading to copper burrs and residues. These factors directly affect the customer's installation and use.
+To achieve the above goals, JLCPCB has conducted numerous exploratory experiments and have become proficient in the castellated hole process. After drilling and copper plating, we use a two-step drilling/milling process to ensure that half of the metalized hole (slot) is retained. In simple terms, the castellated hole is cut in half along the board's edge while ensuring the integrity of its plating, allowing customers to solder and use it. At present, the castellated hole process is well-established at JLCPCB.
+Reasons for Increased Costs for Castellated Boards: The castellated hole is a special process. To guarantee that the copper barrel inside the half-hole remains flawlessly intact, the factory executes a specialized two-step mechanical drilling and synchronized CNC profile milling sequence during the final routing phase. This highly controlled path prevents copper from lifting, thereby incurring extra manufacturing and optimization costs.
+Design Requirements
+Basic Dimensions
+Dimension
+Minimum
+
+Board size
+10 mm × 10 mm
+
+Board edge to castellated pad (A)
+1.0 mm
+
+Castellated pad drill diameter (B)
+0.6 mm
+
+Hole-to-hole clearance (C)
+0.6 mm
+
+Annular ring (D)
+0.25 mm (absolute minimum 0.18 mm)
+
+A. Castellated pad edge to board edge distance ≥ 1 mm.
+B. Castellated hole diameter size ≥ 0.6 mm.
+C. Castellated hole edge to hole edge ≥ 0.6 mm.
+D. Castellated hole annular ring 0.25 mm (absolute limit 0.18 mm). Engineering will change any values below this. If there are special requirements for pad-to-pad distance, please specify when ordering and confirm the production files.
+Table 2: Expanded JLCPCB Castellated Hole Manufacturing Capabilities (Rigid PCB)
+Feature / Parameter
+Minimum Specification
+Recommended Value
+Engineering Remarks
+
+Castellated Hole Diameter
+0.6 mm
+0.8 mm - 1.0 mm
+Standard rigid mechanical drill constraints.
+
+Hole-to-Hole Edge Clearance
+0.6 mm
+≥ 0.8 mm
+Prevents web cracking and solder bridging.
+
+Distance from Hole to Board Corner
+≥ 3.0 mm
+≥ 5.0 mm
+Critical to prevent stress fractures during V-cut/milling.
+
+Pad Inward Extension Length
+≥ 0.5 mm
+0.8 mm
+Ensures robust mechanical anchoring to the substrate.
+
+Preferred Surface Finish
+ENIG (Gold)
+ENIG
+Highly recommended; mandatory if castellated slot length ≥ 5mm.
+
+Minimum Single Board Dimensions
+10 mm × 10 mm
+Panelization required if < 20 mm
+Ensures safe handling and clamping during profile routing.
+
+Note: If widths smaller than 0.25 mm are required, please leave a note with your order, and select “confirm production files” to later confirm any adjustments made.
+
+Pad Shape and Placement
+Castellated holes can be designed as round or oval (with round or square solder pads), but attention should be paid to positioning the solder pads in the internal area of the board outline . For designs with only one-third of the holes inside the board, as shown in the corresponding design diagrams, this layout cannot meet manufacturing constraints , this design cannot meet the production process; at least the holes must be positioned on the centerline of the board outline. In addition, as shown in the diagrams below, oval castellated holes , oval castellated holes parallel to the board edge can only proceed if the hole extends 1/2 into the board. When the length is greater than or equal to 5mm, ENIG surface finish process is required.
+
+EDA Design & Gerber Generation Guidelines for Castellated Holes
+To ensure JLCPCB’s CAM system recognizes your castellated holes correctly and automatically, please strictly follow these EDA layout configurations:
+Layer Overlap : The board outline (typically on the Mechanical 1 or Keep-Out layer in Altium; Edge.Cuts in KiCad) must precisely bisect (cut through the centerline of) the plated-through holes (PTH).
+Hole Attribute : The holes must be set as PTH (Plated Through Hole) . If they are accidentally set as NPTH (Non-Plated Through Hole), the factory will mill away the copper, leaving no plating inside.
+Copper Pad Requirement : Top and Bottom copper pads associated with the castellated hole must extend inward by at least 0.5 mm from the board edge to ensure adequate mechanical adhesion and prevent delamination during routing.
+Panelising Castellated Boards
+For castellated boards, the panel dimension should be ≥ 10 mm , and castellated boards can also use the V-cut and mouse bite panelization methods.
+One point to emphasize is that V-cut shaping should not be used on castellated edges (because the V-cut tool will pull on the copper, causing it to detach from the hole). Instead, CNC milling should be used for shaping.
+
+V-Cut Panels (Non-Castellated Edges Only)
+
+Mouse Bite Panels
+
+Technical Specifications for Mouse Bite (Stamp Hole) Panelization
+When opting for Mouse Bite panelization on edges with castellated holes, you must comply with JLCPCB’s structural density standards to avoid panel breakage during transport or routing:
+Stamp Hole Diameter : Use a drill size between 0.5 mm and 0.8 mm (0.6 mm is highly recommended).
+Pitch/Spacing : The center-to-center spacing between neighboring stamp holes must be maintained at 1.0 mm to 1.2 mm .
+Array Quantity : Each structural breakout tab should ideally consist of 4 to 6 holes depending on the sub-board weight.
+Clearance to Castellated Pads : The distance between the edge of the nearest stamp hole and the edge of any castellated pad must be ≥ 1.0 mm to prevent stress-induced cracks on the plated barrel during manual board separation.
+Four-sided castellated hole panel
+
+Ensuring high-quality PCBs is essential to bring your PCB designs to life. At JLCPCB, we are committed to maintaining top-notch production standards by investing in cutting-edge equipment and collaborating with leading raw material suppliers worldwide. With five intelligent self-owned production bases, we are able to lower production costs resulting from large-scale effects on manufacturing so that to provide affordable hardware innovation opportunities to our customers.
+
+Affordable, High-Quality PCB Manufacturing
+
+Save time and money with an all-in-one solution for fabrication, assembly, and parts.
+Reduce vendor coordination, avoid split shipments, and get consistent, reliable quality—without stretching your budget.
+
+Get Free Quote >
+
+FAQ: Castellated PCBs Design & Manufacturing
+
+Q: What is a castellated PCB, and what are its primary applications?
+
+A castellated PCB features a row of metalized half-holes (or slots) along its outer edges, allowing it to act as a daughter board or carrier module that can be directly soldered flat onto a main system PCB just like a surface-mount chip. This design is highly favored for compact, multi-functional, and highly integrated devices, making it the industry standard for production-ready wireless communication modules such as IoT Bluetooth, Wi-Fi, and NB-IoT sub-boards.
+
+Q: What is the minimum drill diameter and hole-to-hole clearance required by JLCPCB for rigid castellated boards?
+
+For standard rigid PCBs, JLCPCB requires both the minimum castellated hole drill diameter and the minimum hole-to-hole edge clearance to be at least 0.6 mm. Designing these parameters below the 0.6 mm threshold can compromise the structural integrity of the copper plating inside the half-hole during fabrication or trigger an engineering query (EQ) before production begins.
+
+Q: Why does ordering a castellated PCB incur extra manufacturing costs compared to standard boards?
+
+Castellated holes demand a specialized, multi-step production routine where standard plated-through holes must be drilled and electroplated first, followed by a precise, highly controlled CNC profile milling path during the final shaping stage to cleanly cut the holes in half without peeling or lifting the delicate inner copper walls. Additionally, castellated modules are generally very small in size, which requires complex panelization layouts and extra tool path optimizations, resulting in non-standard pricing.
+
+Q: Can I use V-cut scoring on the panel edges that contain castellated holes?
+
+No, V-cut scoring must never be applied to any board edge featuring castellated holes because the physical pulling and tearing forces exerted by the V-grooving blade will rip the thin copper plating away from the hole wall. Instead, CNC mechanical milling must be utilized to shape and route these specific castellated edges, while V-cuts remain reserved exclusively for the non-castellated outer frames of the panel assembly.
+
+Q: When is the ENIG surface finish mandatory for castellated designs at JLCPCB?
+
+JLCPCB mandates the ENIG (Electroless Nickel Immersion Gold) surface finish process whenever oval castellated holes run parallel to the board edge and their extended slot length reaches or exceeds 5 mm. This standard ensures uniform plating thickness and optimal solderability across long half-hole cutouts, eliminating the copper burrs or oxidation defects that are common when using standard HASL or OSP finishes on complex edge geometries.
+
+Q: How should I properly align the board outline and pads in my EDA software for castellated holes?
+
+To ensure the factory's CAM system automatically and correctly interprets your intent, your board outline layer (such as the Mechanical or Keep-Out layer) must precisely bisect or pass directly through the center line of the plated-through holes (PTH). Furthermore, the associated top and bottom copper pads must be securely positioned inside the board outline, extending into the internal area of the board by at least 0.5 mm to guarantee strong physical anchoring to the substrate.
+
+Conclusion
+In conclusion, castellated holes are vital for modular, compact designs, but manufacturing success relies on strict DFM compliance. Aligning your layout with JLCPCB’s rigid PCB capabilities—specifically maintaining a minimum 0.6 mm hole size/spacing , using CNC milling instead of V-cuts on castellated edges, and choosing ENIG for extended slots—effectively eliminates engineering queries (EQs) and ensures a high-yield, reliable production run.
+
+Popular Articles
+
+The Ultimate Guide to PCB Panelization: Tools and Techniques
+
+• The Ultimate Guide to PCB Panelization: Tools and Techniques
+
+Castellated PCBs: Introduction and Design Requirements
+
+• Castellated PCBs: Introduction and Design Requirements
+
+Keep Learning
+
+Common Design Issues and Recommendations for PCB Optimized Design
+
+To help customers avoid common issues that may arise during the PCB production process due to design problems, we' ve summarized the most frequent cases below. These issues have been detailed on our website to assist customers in identifying and addressing them more effectively. The following points include important design considerations and suggested modifications: 1. Missing Slots, Cutouts, Millings and V-Cut Issue: Missing Slots, Cutouts, Millings and V-Cut due to improper design. Recommendation: ......
+
+How to Run a Design Rule Check (DRC) for Your PCBs
+
+Any time you design a PCB, and you want to turn it into a real product, you will have to make sure the design obeys all the constraints within the standard PCB manufacturing process. These constraints in the PCB design are known as Design rules and to check these rules in a CAD software we have to run the DRC(Design Rule Check) algorithm. The ever-increasing complexity of boards has made it nearly impossible to carry out the design rule verification process manually, so designers have to program the r......
+
+Thermal Vias in PCB Design for Heat Management
+
+Thermal vias are specialized vias designed to transfer heat from one layer of a PCB to another. These vias are placed near heat-generating components to create a thermal pathway, helping to dissipate heat and reduce the risk of overheating. They are often used with heat sinks, thermal pads, or copper planes to enhance their effectiveness. They are simply plated through holes (PTHs) that are located under a surface-mounted heat source component in a printed circuit board (PCB) that allow heat transfer.......
+
+The Ultimate Guide to PCB Panelization: Tools and Techniques
+
+Printed circuit boards (PCBs) are the backbone of modern electronics. One critical aspect of PCB manufacturing is panelization — the process of arranging multiple PCBs onto a single larger panel for efficient manufacturing and assembly. This technique allows multiple boards to be processed simultaneously, significantly reducing costs and improving production efficiency. In this article, we will provide a comprehensive guide to PCB panelization, covering the tools and techniques required for successful......
+
+PCB File Formats
+
+Ordering printed circuit boards (PCBs) involves providing precise and detailed information about the design and specifications of the board. This is why specific PCB file formats are necessary. Manufacturing can only take place successfully with a completed PCB file. Designing a PCB and communicating those design decisions depends on files such as circuit schematic designs, Bill-of-Materials, PCB layouts, and stack-up design information. To ensure interoperability among various electronics design soft......
+
+Using Via-in-Pad Technology: What You Need to Know, Design Guidelines, and More…
+
+In the world of multi-layer PCB (Printed Circuit Board) design, vias are essential parts that connect different layers of a board. As electronic devices become more compact and complex, designers must employ advanced technologies to optimize board space and performance. One such technology is via-in-pad technology, which has become increasingly popular in high-density and high-performance PCB designs. This article explores the essentials of via-in-pad technology, including guidelines for its implement......
+
+Table of Contents
+
+Explanation of Castellated Holes
+
+Challenges with Castellated Holes
+
+Design Requirements
+
+FAQ: Castellated PCBs Design & Manufacturing
+
+Conclusion
+
+Popular Articles
+
+The Ultimate Guide to PCB Panelization: Tools and Techniques
+
+• The Ultimate Guide to PCB Panelization: Tools and Techniques
+
+Castellated PCBs: Introduction and Design Requirements
+
+• Castellated PCBs: Introduction and Design Requirements
+
+Online Chat >
+
+Chat with our live agent for fast reply.
+Mon-Fri: 24 hours, Sat: 9am-6pm, GMT+8
+
+Email Us >
+Contact us at support jlcpcb.com
+Typically reply within hours.
+
+Help Center >
+Get instant answers.
+24/7 Available.
+
+Products
+FR-4 PCBs
+Flexible PCBs
+Metal Core PCBs
+High-Frequency PCBs
+PCBA Service
+PCB Layout
+SMT Stencil
+Flex Heater
+
+Support
+Help Center
+Contact Us
+Community
+Shipping & Delivery
+Payment Methods
+How to Order
+How to Track
+After-Sales Service
+Blog
+
+Company
+About Us
+Quality Assurance
+How We Work
+Certifications
+Security
+Environment
+JLCAPI
+News
+Cooperation
+
+Electronics
+EasyEDA
+JLCPCB
+JLCDFM
+LCSC
+OSHWLAB
+
+Mechanical
+JLC3DP
+JLCCNC
+JLCMC
+
+CONNECT WITH US
+
+© 2026 JLCPCB.COM All Rights Reserved.
+Privacy Policy
+
+Terms & Conditions
+
+Cookies Policy
+
+Get Coupon >
+
+Live Chat >
+
+Home
+
+Cart
+
+Files
+
+Message
+
+Me

@@ -1,0 +1,20 @@
+
+===== page 1 =====
+[The PDF has no text layer (tools/pdftext.swift: 20 characters). Transcribed by hand by BR-02-37 on 2026-11-27 from a page render at scale 3; check against the PDF.]
+Crystal Unit YSX321SL (YXC)
+Features: Dimensions 3.20 x 2.50 x 0.70 mm; Standard Frequency 8 ~ 64 MHz; High Precision and Tight Frequency Stability; EMI Reduction.
+Specifications:
+Nominal Frequency Range f_nom: 8 ~ 64 MHz
+Vibration Mode: AT Fundamental
+Load Capacitance CL: 10pF, 20pF, or specify
+Frequency Tolerance (at 25 C) f_tol: +/-10ppm, +/-20ppm, or specify
+Frequency Versus Temperature Characteristics f_tem: +/-20ppm, or specify
+Operating Temperature T_use: -40 ~ +85 C or specify
+Storage Temperature T_stg: -55 ~ +125 C
+Shunt Capacitance C0: 3pF Max
+Level of Drive DL: 10~200 uW Max (100 uW typical)
+Aging (at 25 C) f_age: +/-3ppm/year Max
+Equivalent Series Resistance (ESR): 8 ~ 11.2892 MHz 180 ohm Max; 12 ~ 15 MHz 80 ohm Max; 16 ~ 31 MHz 50 ohm Max; 32 ~ 64 MHz 40 ohm Max
+Dimensions: 3.20 +/-0.1 x 2.50 +/-0.1, height 0.7 +/-0.1; pads #1 to #4; #2 and #4 GND (Top View Crystal Connection: #1 and #3 crystal, #2 and #4 GND).
+Top View Suggested Layout: pads 1.4 wide, 0.8 gap, 1.4 wide; 1.2 high, 0.5 gap, 1.2 high.
+The sheet does not decode the orderable code X322548MSB4SI; the LCSC listing gives 48 MHz, +/-10 ppm, 20 pF for it.

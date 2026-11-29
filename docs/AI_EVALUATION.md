@@ -2,6 +2,8 @@
 
 > **Status: design only. Never built, simulated or tested.** See the [README](../README.md).
 
+> **Note (2026-11-28).** This evaluation covers the **first board**: the ESP32-MINI-1-H4 module with an MCP2518FD CAN FD controller, on a 50 x 36 mm bench board. That board is in the git history under the tag `v1-esp32-mini`. The board in this repository now is a redesign around the ESP32-C5 chip with a printed antenna; the [README](../README.md) describes it. The evaluation below stays as written. Its part names, designators and figures are the first board's, and the redesign is not evaluated here.
+
 This project set out to test one question: how well can an AI assistant do schematic and PCB design? This page records what happened, using evidence from the session logs, the quality-control (QC) report (page 3 of the schematic, text in `scripts/qc_report.py`) and the code. The session logs are not published, so the numbers taken from them cannot be checked from this repository. Where we are guessing rather than reading a record, we say "we think".
 
 The short answer is at the end, under [Verdict](#verdict).
@@ -31,7 +33,7 @@ The first six rows come from the session logs of the design work. They are appro
 | Tool calls | About 1,200 shell commands, 250 file reads, 115 file edits and writes, 55 web searches |
 | Regeneration | Shell commands mentioning `gen_obd.py`: about 135. Mentioning `gen_pcb.py`: about 208. ERC runs: about 50. DRC runs: about 30. |
 | Code at the end | About 3,700 lines of Python for the dongle, including the build, project-settings, KiCad-lookup and image scripts added while preparing the publication. About 40 lines of Swift. The router has about 1,730 lines of library (C and Python) and 1,350 lines of tests and benchmark. |
-| Board | 84 parts, 50 x 36 mm, 4 layers, about 984 mm of track, 125 vias. Routes in about 11 to 17 seconds. A full build, from schematic to JLCPCB files, takes about 39 seconds. |
+| Board (first version) | 84 parts, 50 x 36 mm, 4 layers, about 984 mm of track, 125 vias. Routes in about 11 to 17 seconds. A full build, from schematic to JLCPCB files, takes about 39 seconds. |
 
 ## What went well
 
@@ -43,7 +45,7 @@ The first six rows come from the session logs of the design work. They are appro
   - a CAN wire too close to a pin of U5.
 
   All three were fixed.
-- **A fast router, tested properly.** The first router was pure Python. It took 16 to 38 minutes per run and often left 1 to 10 nets unrouted. A builder agent rewrote its core in C, and the full board now routes in about 11 to 17 seconds. The C version was tested against the old Python code as a reference: 10,000 random searches gave identical paths and costs. The speed changed how the work went: the AI could re-run after every small change. That is how several placement problems and router bugs were found.
+- **A fast router, tested properly.** The first router was pure Python. It took 16 to 38 minutes per run and often left 1 to 10 nets unrouted. A builder agent rewrote its core in C, and the full first board then routed in about 11 to 17 seconds. The C version was tested against the old Python code as a reference: 10,000 random searches gave identical paths and costs. The speed changed how the work went: the AI could re-run after every small change. That is how several placement problems and router bugs were found.
 - **Reviews against datasheets.** Separate reviewer agents checked the schematic against the netlist and the manufacturer datasheets. They covered pin assignments, start-up and reset behaviour, supply faults, buck converter design and logic levels. Their findings led to real changes, listed in section 3 of the QC report. For example: R5 changed to 249k so the regulator always switches off before the input falls to 6 V; R10 changed to 140k because the feedback ripple was too small; pull resistors were added so no input floats during reset.
 - **Correcting its own claims.** The AI had said it was fine to rely on the TCAN3414's internal pull resistors. After reading the datasheet, it withdrew this: the datasheet says not to rely on them. It also corrected an LM5163 price it had first given too low.
 - **Honest about limits.** The schematic carries a list of what is not verified, and the AI repeated the "nothing simulated or bench-tested" warning in its reports.
@@ -132,7 +134,7 @@ Some changes came from new requirements or cost. Others came from problems found
 
 ## Still unverified
 
-From the QC report and the last session notes:
+For the first board, from its QC report and the last session notes:
 
 - Nothing has been built, simulated or measured.
 - Buck converter stability, ripple, start-up, lockout thresholds, heat, EMC and transient immunity.

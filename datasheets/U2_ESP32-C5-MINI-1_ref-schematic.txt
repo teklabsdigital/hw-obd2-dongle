@@ -1,0 +1,339 @@
+
+===== page 1 =====
+5
+4
+3
+2
+1
+Hardware Block:
+D D
+48MHz
+XTAL
+VDD33
+IN
+OUT
+C C
+Antenna
+5G
+RF Matching
+2.4G
+EN
+ESP32-C5HF4
+(QFN48)
+Diplexer
+RF Matching
+RF Matching
+GPIOs
+QSPI FLASH
+GND
+B B
+A A
+Title
+Title
+Title
+ESP32-C5-MINI-1-N4
+ESP32-C5-MINI-1-N4
+ESP32-C5-MINI-1-N4
+Size Size Size A3
+A3
+A3
+Page Name Page Name Page Name <01_DesignBlock> <01_DesignBlock> <01_DesignBlock> Rev
+Rev
+Rev
+V1.3
+V1.3
+V1.3
+Proprietary
+Proprietary
+Proprietary
+Date: Date: Date: Wednesday, December 03, 2025
+Wednesday, December 03, 2025
+Wednesday, December 03, 2025
+Sheet o f
+Sheet o f
+Sheet o f
+1 2
+1 2
+1 2
+5
+4
+3
+2
+1
+===== page 2 =====
+5
+4
+3
+2
+1
+GND
+D D
+GND
+GND GND 4
+XIN
+Y1
+2 XOUT 3
+GND
+The values of C1 and C2 vary with the selection of
+the crystal.
+The value of R1 varies with the
+actual PCB board. R1 must be an inductor, the initial
+value is suggested to be 24 nH.
+VDD33
+VDD33
+C1
+C2
+TBD
+C20
+C6
+1uF
+10uF
+VDD33
+GND
+1
+GND
+48MHz(±10ppm)
+VDD33
+C26
+1uF
+GND
+C16
+0.6pF
+C17
+1.0pF
+GND
+GND GND
+C21
+10uF
+VDD33
+MTDI 12
+MTMS 11
+XTAL_32K_N 10
+XTAL_32K_P 9
+VDDPST1 8
+CHIP_PU 7
+VDDA8 6
+XTAL_P 5
+XTAL_N 4
+VDDA7 3
+GND 2
+VDDA6 1
+ANT_5G
+VDD33
+IO2
+R1 TBD
+GND
+C C
+GND
+ESD
+D1
+GND
+XTAL_P
+XTAL_N
+TBD
+EN
+IO0
+IO1
+C19
+IO3
+1uF
+GND
+Dual Band Diplexer
+IO4
+13
+1
+IO5
+14
+IO6
+15
+IO7
+16
+IO8
+17
+IO9
+18
+IO10
+19
+TX0
+R2 499
+20
+RX0
+21
+IO13
+22
+IO14
+23
+24
+MTCK
+MTDO
+GPIO6
+GPIO7
+GPIO8
+GPIO9
+GPIO10
+U0TXD
+U0RXD
+GPIO13
+GPIO14
+VDDPST2
+SPICS1
+NC
+NC
+NC
+NC
+NC
+NC
+NC
+GPIO23
+GPIO24
+GPIO25
+GPIO26
+GND ANT_5G GND VDDA5 VDDA4 VDDA3 GND ANT_2G VDDA2 VDDA1 VDDPST3 GPIO28 GPIO27 49
+48
+47
+46
+45
+44
+43
+42
+41
+40
+39
+38
+37
+ANT_2G
+C14
+C15
+10nF
+0.1uF
+GND
+L3 TBD
+C24
+GND
+RF_ANT_5G
+C25
+TBD
+TBD
+GND
+GND
+L2 TBD
+C23
+GND
+RF_ANT_2G
+C22
+TBD
+TBD
+2
+3
+RF 2.4G&5G: Single-ended 50ohm.
+H_PORT
+GND
+L_PORT
+U3 4 NC 8
+NC
+GND 7
+GND
+ANT1
+CM 6
+COM_ANT_D
+L5 TBD
+COM_ANT
+1
+2
+C27
+C28
+C30
+D2
+GND 5
+GND
+TBD
+TBD
+NC
+Dual Band Diplexer
+ESD(NC)
+ANT
+GND GND
+Add a stub to the ground pad.
+GND GND GND
+The values of C23, L2, C22, C24, L3, C25, C27, L5 and C28
+vary with the actual PCB board.
+GND
+GND
+VDD33
+B B
+GND
+U1 ESP32-C5HF4
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+L7 2.4nH
+C11
+C10
+C8
+C29
+NC
+2.7pF
+0.1uF
+10uF
+GND
+GND
+GND GND
+C4
+VDD33
+IO15
+0.1uF
+IO23
+IO24
+IO25
+IO26
+IO27
+IO28
+C7
+C12
+VDD33
+2.7pF
+0.1uF
+GND
+GND
+A A
+Title
+Title
+Title
+<ESP32-C5-MINI-1-N4>
+<ESP32-C5-MINI-1-N4>
+<ESP32-C5-MINI-1-N4>
+Size Size Size A3
+A3
+A3
+Page Name Page Name Page Name <02_ESP32-C5-MINI-1-N4> <02_ESP32-C5-MINI-1-N4> <02_ESP32-C5-MINI-1-N4> Rev
+Rev
+Rev
+V1.3
+V1.3
+V1.3
+Proprietary
+Proprietary
+Proprietary
+Date: Date: Date: Wednesday, December 03, 2025
+Wednesday, December 03, 2025
+Wednesday, December 03, 2025
+Sheet o f
+Sheet o f
+Sheet o f
+2 2
+2 2
+2 2
+5
+4
+3
+2
+1

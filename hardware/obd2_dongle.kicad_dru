@@ -1,36 +1,79 @@
 (version 1)
-# JLCPCB 4-layer, 1 oz outer copper (jlcpcb.com/capabilities/pcb-capabilities, read 2026-11-20).
-# Written by gen_pcb.py - edit RULES in project_settings.py, not here.
+# JLCPCB 4-layer, 1.0 mm JLC04101H-7628, 1 oz outer copper (datasheets/JLCPCB_pcb-capabilities_2026-11-28.txt,
+# read 2026-11-28; DC-193).  Written by gen_pcb.py - edit RULES in project_settings.py, not here.
+# KiCad applies the last matching rule of a kind, so the exceptions follow the general rules.
 (rule "JLC track width"
 	(condition "A.Type == 'track'")
-	(constraint track_width (min 0.127mm)))
+	(constraint track_width (min 0.09mm)))
 (rule "JLC copper clearance"
-	(constraint clearance (min 0.127mm)))
+	(constraint clearance (min 0.1mm)))
+(rule "JLC SMD pad to pad, different nets"
+	(condition "A.Type == 'pad' && B.Type == 'pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD' && A.Net != B.Net")
+	(constraint clearance (min 0.15mm)))
 (rule "JLC via size"
 	(condition "A.Type == 'via'")
 	(constraint via_diameter (min 0.45mm))
 	(constraint hole_size (min 0.2mm))
-	(constraint annular_width (min 0.125mm)))
+	(constraint annular_width (min 0.05mm)))
 (rule "JLC hole to hole"
-	(constraint hole_to_hole (min 0.25mm)))
+	(constraint hole_to_hole (min 0.2mm)))
+(rule "JLC pad hole to pad hole"
+	(condition "A.Type == 'pad' && B.Type == 'pad' && A.Pad_Type == 'Through-hole' && B.Pad_Type == 'Through-hole'")
+	(constraint hole_to_hole (min 0.45mm)))
 (rule "JLC via hole to copper"
 	(condition "A.Type == 'via'")
 	(constraint hole_clearance (min 0.2mm)))
 (rule "JLC plated component hole to copper"
 	(condition "A.Type == 'pad' && A.Pad_Type == 'Through-hole'")
 	(constraint hole_clearance (min 0.28mm)))
+(rule "JLC plated component hole to copper, inner layers"
+	(layer inner)
+	(condition "A.Type == 'pad' && A.Pad_Type == 'Through-hole'")
+	(constraint hole_clearance (min 0.3mm)))
 (rule "JLC copper to board edge"
-	(constraint edge_clearance (min 0.3mm)))
+	(constraint edge_clearance (min 0.2mm)))
+# DC-198: J1's castellated half-holes and their strips run onto the board edge (only J1's pads)
+(rule "J1 castellated pads on the board edge"
+	(condition "A.Type == 'pad' && A.memberOfFootprint('J1')")
+	(constraint edge_clearance (min 0mm)))
 (rule "JLC silkscreen"
 	(layer outer)
 	(condition "A.Type == 'text'")
-	(constraint text_height (min 0.8mm))
+	(constraint text_height (min 1.0mm))
 	(constraint text_thickness (min 0.15mm)))
+# DC-217 waiver (FD-573): the six named pairs' own silkscreen outlines only, 0.11 mm, not the fab's 0.15 mm
+(rule "DC-217 silk outline waiver, six named pairs"
+	(layer "F.SilkS")
+	(condition "(A.memberOfFootprint('C39') && B.memberOfFootprint('Y1')) || (A.memberOfFootprint('Y1') && B.memberOfFootprint('C39')) || (A.memberOfFootprint('C40') && B.memberOfFootprint('C42')) || (A.memberOfFootprint('C42') && B.memberOfFootprint('C40')) || (A.memberOfFootprint('C46') && B.memberOfFootprint('R44')) || (A.memberOfFootprint('R44') && B.memberOfFootprint('C46')) || (A.memberOfFootprint('C47') && B.memberOfFootprint('R44')) || (A.memberOfFootprint('R44') && B.memberOfFootprint('C47')) || (A.memberOfFootprint('R20') && B.memberOfFootprint('R37')) || (A.memberOfFootprint('R37') && B.memberOfFootprint('R20')) || (A.memberOfFootprint('D1') && B.memberOfFootprint('D2')) || (A.memberOfFootprint('D2') && B.memberOfFootprint('D1'))")
+	(constraint silk_clearance (min 0.11mm)))
 (rule "JLC plated component hole annular ring"
 	(condition "A.Type == 'pad' && A.Pad_Type == 'Through-hole'")
 	(constraint annular_width (min 0.15mm)))
+# Vias drawn inside a footprint (U2's exposed pad, the antenna's stitching vias) are plated
+# holes of pads, not component holes: the JLCPCB via figures apply, not the component-hole ones
+# (via diameter 0.1 mm more than the hole; a 0.2 mm hole at 0.45 mm costs nothing extra; via holes
+# 0.2 mm apart; via hole to copper 0.2 mm, outer and inner: capabilities lines 195-203, 219-220,
+# 301-302, 312-313).  These rules come after the component-hole rules, so they win for these pads.
+(rule "Vias inside U2 and AE1"
+	(condition "A.Type == 'pad' && A.Pad_Type == 'Through-hole' && (A.memberOfFootprint('U2') || A.memberOfFootprint('AE1'))")
+	(constraint annular_width (min 0.1mm))
+	(constraint hole_size (min 0.2mm))
+	(constraint hole_clearance (min 0.2mm)))
+(rule "Vias inside U2 and AE1, inner layers"
+	(layer inner)
+	(condition "A.Type == 'pad' && A.Pad_Type == 'Through-hole' && (A.memberOfFootprint('U2') || A.memberOfFootprint('AE1'))")
+	(constraint hole_clearance (min 0.2mm)))
+(rule "Vias inside U2: via hole spacing"
+	(condition "A.memberOfFootprint('U2') && B.memberOfFootprint('U2')")
+	(constraint hole_to_hole (min 0.2mm)))
+(rule "Antenna stitching vias: the maker's 0.4 mm pitch"
+	(condition "A.memberOfFootprint('AE1') && B.memberOfFootprint('AE1')")
+	(constraint hole_to_hole (min 0.2mm)))
 
 # ---- Design rules of this board (not factory limits) ----
+(rule "Supply nets: tracks at least 0.2 mm"
+	(condition "A.Type == 'track' && (A.NetName == 'GND' || A.NetName == '+3V3' || A.NetName == '/+3V3_U1' || A.NetName == '/VDDA_RF')")
+	(constraint track_width (min 0.2mm)))
 (rule "Copper necks in fills and planes"
 	(severity warning)
 	(condition "A.Type == 'zone'")
@@ -55,14 +98,15 @@
 	(condition "A.hasNetclass('Power') && !B.hasNetclass('Power')")
 	(constraint creepage (min 0.4mm)))
 
-# CAN: the bus wires keep 0.4 mm from everything (net class "CAN bus") and never change layer;
-# the logic-side CAN signals should not either (the router may only give way on CAN_RX).
+# CAN: the bus wires (and the legs of the not-fitted a.c. termination, which carry the bus)
+# keep 0.4 mm from everything (net class "CAN bus") and never change layer; the logic-side
+# CAN signals should not either (the router may only give way on CAN_RX).
 (rule "CAN bus wires without vias"
-	(condition "A.NetName == '/CANH' || A.NetName == '/CANL'")
+	(condition "A.hasNetclass('CAN bus')")
 	(constraint via_count (max 0)))
 (rule "CAN logic signals without vias"
 	(severity warning)
-	(condition "A.NetName == '/CAN_TX' || A.NetName == '/CAN_TXD' || A.NetName == '/CAN_RX'")
+	(condition "A.NetName == '/CAN_TX' || A.NetName == '/CAN_RX'")
 	(constraint via_count (max 0)))
 
 # LM5163 converter (datasheet 7.4.1): short, single-layer switching and sense nets.
@@ -82,21 +126,67 @@
 	(condition "A.NetName == 'Net-(U1-RON)'")
 	(constraint length (max 4mm))
 	(constraint via_count (max 0)))
-(rule "Converter: enable divider and ripple network"
-	(condition "A.NetName == '/UVLO' || A.NetName == 'Net-(C7-Pad2)'")
+(rule "Converter: enable divider"
+	(condition "A.NetName == '/UVLO'")
 	(constraint length (max 12mm))
 	(constraint via_count (max 0)))
+# BR-02-81: the ripple-injection node runs from R10/C7 beside L1 to C8 at the FB pin under the
+# output copper, on the bottom layer (two vias), as the user allowed for the feedback path.
+(rule "Converter: ripple-injection node"
+	(condition "A.NetName == 'Net-(C7-Pad2)'")
+	(constraint length (max 12mm))
+	(constraint via_count (max 2)))
 (rule "Converter: feedback away from switch node and bootstrap"
 	(condition "A.NetName == '/FB' && (B.NetName == '/SW' || B.NetName == 'Net-(U1-BST)')")
 	(constraint clearance (min 1.5mm)))
 (rule "Converter: only its own nets under the inductor"
-	(condition "A.Type == 'track' && A.intersectsCourtyard('L1') && A.NetName != '/SW' && A.NetName != '+3V3'")
+	(condition "A.Type == 'track' && A.intersectsCourtyard('L1') && A.NetName != '/SW' && A.NetName != '/+3V3_U1'")
 	(constraint disallow track))
 
-# Fast digital nets
-(rule "SPI length"
-	(condition "A.NetName == '/SPI_*'")
-	(constraint length (max 40mm)))
-(rule "40 MHz clock length"
-	(condition "A.NetName == 'Net-(U4-OSC1)' || A.NetName == 'Net-(Y1-OUT)'")
-	(constraint length (max 6mm)))
+# ESP32-C5 (Espressif hardware design guidelines 1.4.3 and 1.4.4)
+(rule "Crystal: no vias on the clock traces"
+	(condition "A.NetName == 'Net-(U2-XTAL_P)' || A.NetName == 'Net-(U2-XTAL_N)' || A.NetName == 'Net-(C39-Pad1)'")
+	(constraint via_count (max 0)))
+(rule "RF line: outer layer, no vias"
+	(condition "A.hasNetclass('RF')")
+	(constraint via_count (max 0)))
+
+# Antenna (QC-13; maker's keep-outs, datasheets/U2_ESP32-C5-MINI-1_antenna.txt): the rule areas
+# keep tracks, vias and fills out; no other part may put a pad in them either.
+(rule "Antenna areas: no pads but the antenna's"
+	(condition "A.Type == 'pad' && !A.memberOfFootprint('AE1') && (A.intersectsArea('antenna area') || A.intersectsArea('antenna area, inner and bottom layers') || A.intersectsArea('antenna keep-out, top layer'))")
+	(constraint disallow pad))
+# DC-197: AE1's ground point (pad 2) is one piece of copper with the antenna's ground leg (pad 1,
+# net tie).  The top ground fill joins pad 2 solid at the area's notch; it may come within
+# 0.1 mm of the leg's end (the same copper), not the fill's own 0.25 mm.
+(rule "Antenna ground point: fill to the ground leg"
+	(condition "A.memberOfFootprint('AE1') && A.Type == 'pad' && B.Type == 'zone' && B.NetName == 'GND'")
+	(constraint clearance (min 0.1mm)))
+
+# RF line (DC-195, DC-229): 0.508 mm from the line to any other copper (JLCPCB calculator, 50 ohm
+# coplanar on JLC04101H-7628: 20.0 mil to copper beside the line).  The line is every RF track wider
+# than 0.2 mm (the series path, its necks and the pad entries at L5 and L6); between the RF nets
+# themselves (across L5 and L6, the line's own series parts) the default clearance holds.  The user's side
+# branches to the shunt parts (0.15 mm, BR-02-80, and their drawn 0.3058 mm pad entries in the shunt parts'
+# courtyards) keep their drawn 0.31 mm, with the match-part
+# exception they were drawn to (DC-206 (b)), now only at the ground pads that force it
+# (C45.2, D9.1, RF_BRANCH_PADS; BR-02-83): the default clearance there.  At U2's pins the 0.4 mm pitch leaves less: inside U2's
+# courtyard (its pins and the copper at them, not the fills) the default clearance holds (last rule).
+(rule "RF line clearance"
+	(condition "A.Type == 'track' && A.hasNetclass('RF') && A.Width > 0.2mm && A.Net != B.Net && !B.hasNetclass('RF')")
+	(constraint clearance (min 0.508mm)))
+(rule "RF side branches clearance"
+	(condition "A.Type == 'track' && A.hasNetclass('RF') && (A.Width <= 0.2mm || (A.Width < 0.3387mm && (A.intersectsCourtyard('C42') || A.intersectsCourtyard('C43') || A.intersectsCourtyard('C44') || A.intersectsCourtyard('C45') || A.intersectsCourtyard('D9')))) && A.Net != B.Net && !B.hasNetclass('RF')")
+	(constraint clearance (min 0.31mm)))
+(rule "RF side branches at the match parts' ground"
+	(condition "A.Type == 'track' && A.hasNetclass('RF') && (A.Width <= 0.2mm || (A.Width < 0.3387mm && (A.intersectsCourtyard('C42') || A.intersectsCourtyard('C43') || A.intersectsCourtyard('C44') || A.intersectsCourtyard('C45') || A.intersectsCourtyard('D9')))) && B.NetName == 'GND' && B.Type == 'pad' && (B.memberOfFootprint('C45') || B.memberOfFootprint('D9'))")
+	(constraint clearance (min 0.127mm)))
+# DC-206 (b), BR-02-83: against the ground pads named in RF_MATCH_PADS (C42.2, C44.2)
+# the default clearance holds: the user's line passes them nearer than 0.508 mm.  Pads only:
+# vias, tracks and the fill keep 0.508 mm.
+(rule "RF line at the match parts' ground pads"
+	(condition "A.Type == 'track' && A.hasNetclass('RF') && !(A.Width <= 0.2mm || (A.Width < 0.3387mm && (A.intersectsCourtyard('C42') || A.intersectsCourtyard('C43') || A.intersectsCourtyard('C44') || A.intersectsCourtyard('C45') || A.intersectsCourtyard('D9')))) && B.NetName == 'GND' && B.Type == 'pad' && (B.memberOfFootprint('C42') || B.memberOfFootprint('C44'))")
+	(constraint clearance (min 0.127mm)))
+(rule "RF line at U2's pins"
+	(condition "A.Type == 'track' && A.hasNetclass('RF') && B.Type != 'zone' && B.intersectsCourtyard('U2')")
+	(constraint clearance (min 0.127mm)))

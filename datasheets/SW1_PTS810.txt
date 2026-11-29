@@ -1,0 +1,134 @@
+
+===== page 1 =====
+PTS 810 Series
+Microminiature SMT Top Actuated
+Features/Benefits
+•
+•
+•
+•
+4.2 x 3.2 mm footprint
+2.5 mm thickness
+High number of cycles
+Color coded actuators
+Typical Applications
+•
+Control panels
+•
+Nomad devices
+•
+•
+Remote controls
+Keyless entry system
+Specifications
+FUNCTION: momentary action
+CONTACT ARRANGEMENT: 1 make contact = SPST N.O.
+TERMINALS: J type for SMT
+TRAVEL: 160 & 260 gf: 0.15mm ± 0.1mm
+400 & 600 gf: 0.20mm ± 0.1mm
+Operating Operating Life
+Force (gf) (operations)
+PTS810 SJM 250 SMTR LFS 160 ± 50 150,000
+PTS810 SJK 250 SMTR LFS 260 ± 70 50,000
+PTS810 SJG 250 SMTR LFS 400 ± 100 100,000
+PTS810 SJS 250 SMTR LFS 600 ± 150 150,000
+Packaging
+Switches in reels of 2,900 pieces.
+Dimensions of reels according to EIA 481B
+External diameter 330 mm
+Electrical
+MAXIMUM VOLTAGE: 16 VDC
+MAXIMUM CURRENT DC: 50 mA
+DIELECTRIC STRENGTH: 250 VA C (1mn)
+CONTACT RESISTANCE: ≤ 500 mΩ
+INSULATION RESISTANCE: ≥ 100 MΩ
+BOUNCE TIME: ≤ 10 ms
+Environmental
+OPERATING TEMPERATURE: -40˚C to 85˚C
+Process
+SOLDERING: This component is suited to the following methods:
+Infrared Reflow Soldering in accordance with IEC61760-1
+NOTE: Specifications listed above are for switches with standard options.
+For information on specific and custom switches, consult Customer Service Center.
+Tactile Switches
+How To Order
+Our easy build-a-switch concept allows you to mix and match options to create the switch you need. To order, select
+desired option from each category and place it in the appropriate box.
+For any part number different from those listed above, please consult your local representative.
+P T S S M
+8 1 0 J S
+2 5 0 T R
+L F S
+Actuator Type
+S Standard
+LFS RoHS, silver plated
+Termination
+J J bend SMT
+Actuation Force
+M 160 gf; gray actuator
+K 260 gf; white actuator
+G 400 gf; blue actuator
+S 600 gf; gray actuator
+Packaging
+SMTR Tape & reel
+Height
+250 2.5 mm height
+Dimensions are shown: mm
+Specifications and dimensions subject to change
+www.ckswitches.com
+B–31
+===== page 2 =====
+PTS 810 Series
+Microminiature SMT Top Actuated
+PTS810
+3
+B
+0,5±0,2
+1,6
+2,5 +0.2
+-0.1
+Tactile Switches
+1,8±0,2
+2
+4,6±0,2
+4,2
+1
+3 4
+1,6
+2,7
+3,2
+2,2
+TAPE & REEL
+1,5
+330
+12,4+2 0
+Max 18,4
+3 , 9
+r e v o C
+e p a t
+13± 0,5
+SEE DETAIL A DETAIL A
+SCALE 0,5
+REEL
+CARRIER TAPE
+2±0,5
+21± 0,8
+B–32
+SCHEMATIC
+1 2
+3 4
+RECOMMENDED PCB LAYOUT
+1 2
+3 4
+3,1
+5,2
+1,5
+2,8
+4
+2
+6 , 5 5 7 , 1
+3 , 0 ± 2 1
+8
+Dimensions are shown: mm
+Specifications and dimensions subject to change
+www.ckswitches.com

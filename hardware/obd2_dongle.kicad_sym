@@ -2,6 +2,231 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
+	(symbol "OBD_HEADER_1x8"
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -5.08 7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OBD_HEADER_1x8"
+			(at -5.08 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "obd2_dongle:PinHeader_1x08_P2.54mm_Horizontal_NoPin4"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "OBD interface: 8-pin 2.54 mm right-angle header to the OBD plug daughter board (DC-154, DC-165)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "OBD_HEADER_1x8_0_1"
+			(rectangle
+				(start -5.08 5.08)
+				(end 5.08 -10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "OBD_HEADER_1x8_1_1"
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 2.54)
+				(name "CANH"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "CANL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -5.08 180)
+				(length 2.54)
+				(name "VBAT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -12.7 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at -7.62 -5.08 0)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "LM5163"
 		(pin_names
 			(offset 0.254)
@@ -227,7 +452,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "ESP32-MINI-1"
+	(symbol "ESP32-C5HF4"
 		(pin_names
 			(offset 0.254)
 		)
@@ -237,7 +462,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -15.24 25.4 0)
+			(at -15.24 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -247,8 +472,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESP32-MINI-1"
-			(at -15.24 24.13 0)
+		(property "Value" "ESP32-C5HF4"
+			(at -15.24 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -258,7 +483,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "obd2_dongle:ESP32-MINI-1"
+		(property "Footprint" "obd2_dongle:QFN-48-1EP_6x6mm_P0.4mm_EP4.7x4.7mm_ESP32-C5"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -269,7 +494,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-mini-1_datasheet_en.pdf"
+		(property "Datasheet" "https://documentation.espressif.com/esp32-c5_datasheet_en.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -280,7 +505,7 @@
 				)
 			)
 		)
-		(property "Description" "ESP32-U4WDH module, Wi-Fi + Bluetooth 4.2 BR/EDR + BLE, 4 MB flash, PCB antenna, 13.2 x 19 mm"
+		(property "Description" "ESP32-C5HF4 chip v1.2: RISC-V, Wi-Fi 6 2.4/5 GHz, Bluetooth LE, CAN FD, flash in package, QFN-48 6 x 6 mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -291,10 +516,10 @@
 				)
 			)
 		)
-		(symbol "ESP32-MINI-1_0_1"
+		(symbol "ESP32-C5HF4_0_1"
 			(rectangle
-				(start -15.24 22.86)
-				(end 15.24 -22.86)
+				(start -15.24 33.02)
+				(end 15.24 -35.56)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -304,18 +529,18 @@
 				)
 			)
 		)
-		(symbol "ESP32-MINI-1_1_1"
-			(pin input line
-				(at -17.78 20.32 0)
+		(symbol "ESP32-C5HF4_1_1"
+			(pin power_in line
+				(at -17.78 30.48 0)
 				(length 2.54)
-				(name "EN"
+				(name "VDDA6"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "8"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -323,17 +548,17 @@
 					)
 				)
 			)
-			(pin input line
-				(at -17.78 17.78 0)
+			(pin power_in line
+				(at -17.78 27.94 0)
 				(length 2.54)
-				(name "I36"
+				(name "VDDA7"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "4"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -341,28 +566,10 @@
 					)
 				)
 			)
-			(pin input line
-				(at -17.78 15.24 0)
+			(pin power_in line
+				(at -17.78 25.4 0)
 				(length 2.54)
-				(name "I37"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -17.78 12.7 0)
-				(length 2.54)
-				(name "I38"
+				(name "VDDA8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -377,10 +584,154 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_in line
+				(at -17.78 22.86 0)
+				(length 2.54)
+				(name "VDDPST1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -17.78 20.32 0)
+				(length 2.54)
+				(name "VDDPST2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -17.78 17.78 0)
+				(length 2.54)
+				(name "VDDPST3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -17.78 15.24 0)
+				(length 2.54)
+				(name "VDDA3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "44"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -17.78 12.7 0)
+				(length 2.54)
+				(name "VDDA4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "45"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
 				(at -17.78 10.16 0)
 				(length 2.54)
-				(name "I39"
+				(name "VDDA5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "46"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -17.78 5.08 0)
+				(length 2.54)
+				(name "VDDA1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -17.78 2.54 0)
+				(length 2.54)
+				(name "VDDA2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -17.78 -2.54 0)
+				(length 2.54)
+				(name "CHIP_PU"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -395,10 +746,82 @@
 					)
 				)
 			)
-			(pin input line
-				(at -17.78 7.62 0)
+			(pin passive line
+				(at -17.78 -10.16 0)
 				(length 2.54)
-				(name "I34"
+				(name "XTAL_P"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -17.78 -12.7 0)
+				(length 2.54)
+				(name "XTAL_N"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 17.78 30.48 180)
+				(length 2.54)
+				(name "ANT_2G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 17.78 27.94 180)
+				(length 2.54)
+				(name "ANT_5G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "48"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 22.86 180)
+				(length 2.54)
+				(name "GPIO0/XTAL_32K_P"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -413,10 +836,10 @@
 					)
 				)
 			)
-			(pin input line
-				(at -17.78 5.08 0)
+			(pin bidirectional line
+				(at 17.78 20.32 180)
 				(length 2.54)
-				(name "I35"
+				(name "GPIO1/XTAL_32K_N"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -432,9 +855,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 2.54 0)
+				(at 17.78 17.78 180)
 				(length 2.54)
-				(name "IO32"
+				(name "GPIO2/MTMS"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -450,9 +873,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 0 0)
+				(at 17.78 15.24 180)
 				(length 2.54)
-				(name "IO33"
+				(name "GPIO3/MTDI"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -468,9 +891,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 -2.54 0)
+				(at 17.78 12.7 180)
 				(length 2.54)
-				(name "IO25"
+				(name "GPIO4/MTCK"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -486,9 +909,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 -5.08 0)
+				(at 17.78 10.16 180)
 				(length 2.54)
-				(name "IO26"
+				(name "GPIO5/MTDO"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -504,9 +927,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 -7.62 0)
+				(at 17.78 7.62 180)
 				(length 2.54)
-				(name "IO27"
+				(name "GPIO6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -522,9 +945,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 -10.16 0)
+				(at 17.78 5.08 180)
 				(length 2.54)
-				(name "IO14"
+				(name "GPIO7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -540,9 +963,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 -12.7 0)
+				(at 17.78 2.54 180)
 				(length 2.54)
-				(name "IO12"
+				(name "GPIO8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -558,9 +981,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 -15.24 0)
+				(at 17.78 0 180)
 				(length 2.54)
-				(name "IO13"
+				(name "GPIO9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -576,9 +999,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 -17.78 0)
+				(at 17.78 -2.54 180)
 				(length 2.54)
-				(name "IO15"
+				(name "GPIO10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -594,63 +1017,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 20.32 180)
+				(at 17.78 -5.08 180)
 				(length 2.54)
-				(name "TXD0"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "36"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 17.78 17.78 180)
-				(length 2.54)
-				(name "RXD0"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "35"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 17.78 15.24 180)
-				(length 2.54)
-				(name "IO0"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "21"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 17.78 12.7 180)
-				(length 2.54)
-				(name "IO2"
+				(name "GPIO11/U0TXD"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -666,9 +1035,27 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 10.16 180)
+				(at 17.78 -7.62 180)
 				(length 2.54)
-				(name "IO4"
+				(name "GPIO12/U0RXD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -10.16 180)
+				(length 2.54)
+				(name "GPIO13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -684,16 +1071,16 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 7.62 180)
+				(at 17.78 -12.7 180)
 				(length 2.54)
-				(name "IO5"
+				(name "GPIO14"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "29"
+				(number "23"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -702,9 +1089,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 5.08 180)
+				(at 17.78 -15.24 180)
 				(length 2.54)
-				(name "IO9"
+				(name "GPIO15/SPICS1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -720,81 +1107,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 2.54 180)
+				(at 17.78 -17.78 180)
 				(length 2.54)
-				(name "IO10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "26"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 17.78 0 180)
-				(length 2.54)
-				(name "IO18"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "30"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 17.78 -2.54 180)
-				(length 2.54)
-				(name "IO19"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "32"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 17.78 -5.08 180)
-				(length 2.54)
-				(name "IO21"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "34"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 17.78 -7.62 180)
-				(length 2.54)
-				(name "IO22"
+				(name "GPIO23"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -810,16 +1125,160 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 -10.16 180)
+				(at 17.78 -20.32 180)
 				(length 2.54)
-				(name "IO23"
+				(name "GPIO24"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "31"
+				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -22.86 180)
+				(length 2.54)
+				(name "GPIO25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -25.4 180)
+				(length 2.54)
+				(name "GPIO26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -27.94 180)
+				(length 2.54)
+				(name "GPIO27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 17.78 -30.48 180)
+				(length 2.54)
+				(name "GPIO28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 -38.1 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 -38.1 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "43"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -7.62 -38.1 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "47"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -38.1 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "49"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -828,7 +1287,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 17.78 -12.7 180)
+				(at -2.54 -38.1 90)
 				(length 2.54)
 				(name "NC"
 					(effects
@@ -837,7 +1296,7 @@
 						)
 					)
 				)
-				(number "23"
+				(number "26"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -846,7 +1305,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 17.78 -15.24 180)
+				(at 0 -38.1 90)
 				(length 2.54)
 				(name "NC"
 					(effects
@@ -855,7 +1314,7 @@
 						)
 					)
 				)
-				(number "24"
+				(number "27"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -864,7 +1323,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 17.78 -17.78 180)
+				(at 2.54 -38.1 90)
 				(length 2.54)
 				(name "NC"
 					(effects
@@ -882,7 +1341,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 17.78 -20.32 180)
+				(at 5.08 -38.1 90)
 				(length 2.54)
 				(name "NC"
 					(effects
@@ -891,7 +1350,7 @@
 						)
 					)
 				)
-				(number "37"
+				(number "29"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -899,17 +1358,17 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 0 25.4 270)
+			(pin no_connect line
+				(at 7.62 -38.1 90)
 				(length 2.54)
-				(name "3V3"
+				(name "NC"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3"
+				(number "30"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -917,17 +1376,35 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 0 -25.4 90)
+			(pin no_connect line
+				(at 10.16 -38.1 90)
 				(length 2.54)
-				(name "GND"
+				(name "NC"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "[1-2,27,38-55]"
+				(number "31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 12.7 -38.1 90)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "32"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1056,159 +1533,6 @@
 				(at 10.16 0 180)
 				(length 2.54)
 				(name "~{RESET}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
-	(symbol "XO-STBY"
-		(pin_names
-			(offset 0.254)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at -7.62 7.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "XO-STBY"
-			(at -7.62 6.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://abracon.com/Oscillators/ASEseries.pdf"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Crystal oscillator with standby, CMOS output, 3.2 x 2.5 mm (1 STBY, 2 GND, 3 OUT, 4 VDD)"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "XO-STBY_0_1"
-			(rectangle
-				(start -7.62 5.08)
-				(end 7.62 -5.08)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-		)
-		(symbol "XO-STBY_1_1"
-			(pin input line
-				(at -10.16 0 0)
-				(length 2.54)
-				(name "~{ST}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 10.16 0 180)
-				(length 2.54)
-				(name "OUT"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 0 7.62 270)
-				(length 2.54)
-				(name "VDD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 0 -7.62 90)
-				(length 2.54)
-				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)

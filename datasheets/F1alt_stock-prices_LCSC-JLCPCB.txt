@@ -1,0 +1,25 @@
+Stock and prices for F1 and its candidates, read 2026-11-27 (BR-02-36) from the data each page embeds, fetched with curl (no browser identity).
+Pages: https://www.lcsc.com/product-detail/<C-number>.html and https://jlcpcb.com/partdetail/<C-number>
+Parsed by a scratch script (not kept); the lines below are its output, unedited except for this header.
+LCSC lines: C-number | MPN | maker | package | stock | price ladder qty:USD | LCSC description
+JLCPCB lines: price ladder qty range:USD; library type (expand = extended part); overseasStockCount; canPresaleNumber
+
+== LCSC ==
+C1972534 | SF-1206S200W-2 | BOURNS | 1206 | stock 873 | 1:0.6254 10:0.5049 30:0.4439 100:0.3845 500:0.3482 1000:0.3300 |
+C3156416 | 0680L1000-05 | Bel Fuse | SMD,6.1x2.5mm | stock 101 | 1:0.9068 10:0.7356 30:0.6517 100:0.5678 500:0.5168 1000:0.4904 | 50A Surface Mount Fuse 1A 125V SMD,6.1x2.5mm Fuses RoHS
+C3158218 | 0680L0750-05 | Bel Fuse | SMD,6.1x2.5mm | stock 100 | 1:1.0245 10:0.8407 30:0.7389 100:0.6256 500:0.5747 1000:0.5517 | 50A Surface Mount Fuse 750mA 125V SMD,6.1x2.5mm Fuses RoHS
+C3157224 | 0680L1500-05 | Bel Fuse | SMD,6.1x2.5mm | stock 49 | 1:2.3194 10:1.9720 30:1.7548 100:1.5325 500:1.4321 1000:1.3877 | 50A Surface Mount Fuse 1.5A 125V SMD,6.1x2.5mm Fuses RoHS
+C3157763 | 0680L1500-01 | Bel Fuse | SMD,6.1x2.5mm | stock 0 | 1:0.6527 200:0.2531 500:0.2438 1000:0.2392 | Surface Mount Fuse 1.5A 125V SMD,6.1x2.5mm Fuses RoHS
+C3162305 | 0679L1000-05 | Bel Fuse | SMD,6.1x2.5mm | stock 0 | 1:0.5404 10:0.4320 30:0.3794 100:0.3252 500:0.2940 1000:0.2776 | 50A Surface Mount Fuse 1A 125V SMD,6.1x2.5mm Fuses RoHS
+C3158377 | 0679L0750-05 | Bel Fuse | SMD,6.1x2.5mm | stock 0 | 1:0.3639 200:0.1409 500:0.1359 1000:0.1335 | Surface Mount Fuse 750mA 125V SMD,6.1x2.5mm Fuses RoHS
+C3163550 | 0679L0750-01 | Bel Fuse | SMD,6.1x2.5mm | stock 0 | 1:0.4327 200:0.1675 500:0.1616 1000:0.1587 | Surface Mount Fuse 750mA 125V SMD,6.1x2.5mm Fuses RoHS
+Similar parts LCSC lists beside them (not candidates: 50 A ratings, makers not checked):
+C2924987 | F12F2 | TLC Electronic | 1206 | stock 2540 | 10:0.0574 100:0.0462 | 50A@72VDC Surface Mount Fuse 2A 72V 1206 Fuses
+C2691995 | S1206-FC-2.0A | SART | 1206 | stock 3330 | 5:0.2263 50:0.1796 | 50A@100VDC Surface Mount Fuse 2A 100V 1206 Fuses RoHS
+C54776429 | STE1100 | Reomax | SMD,6.1x2.5mm | stock 1340 | 10:0.0630 100:0.0502 | 50A@300VAC Surface Mount Fuse 1A 125V SMD,6.1x2.5mm Fuses
+
+== JLCPCB ==
+C1972534 SF-1206S200W-2 BOURNS | library expand | overseasStockCount 873 | canPresaleNumber 873 | 1-9:0.6203 10-29:0.5008 30-99:0.4403 100-499:0.3814 500-999:0.3454 1000+:0.3274
+C3156416 0680L1000-05 Bel Fuse | library expand | overseasStockCount 101 | canPresaleNumber 101 | 1-9:0.9018 10-29:0.7316 30-99:0.6481 100-499:0.5647 500-999:0.5139 1000+:0.4877
+C3158218 0680L0750-05 Bel Fuse | library expand | overseasStockCount 100 | canPresaleNumber 99 | 1-9:1.0213 10-29:0.838 30-99:0.7365 100-499:0.6236 500-999:0.5728 1000+:0.5499
+C3157224 0680L1500-05 Bel Fuse | library expand | overseasStockCount 49 | canPresaleNumber 31 | 1-9:2.306 10-29:1.9607 30-99:1.7446 100-499:1.5237 500-999:1.4239 1000+:1.3797

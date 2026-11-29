@@ -1,0 +1,7 @@
+id,scenario,corner,measure,value,limit_low,limit_high,result,source
+P1,VF at 0.1 A,25C,final v(a),0.517058297,,0.565,pass,Table 7 p5 (VF 505 mV typ 565 mV max at IF 0.1 A 25 C)
+P2,VF at 0.5 A,25C,final v(a),0.621395626,,0.71,pass,Table 7 p5 (VF 640 mV typ 710 mV max at IF 0.5 A 25 C)
+P3,VF at 1 A,25C,final v(a),0.711230242,,0.77,pass,Table 7 p5 (VF 710 mV typ 770 mV max at IF 1 A 25 C)
+P4,VF at 0.1 mA,25C,final v(a),0.290758869,0.25,0.33,pass,Fig. 4 p6 curve (5) 25 C typical: about 0.29 V at 0.1 mA (read from graph)
+P5,reverse current at 100 V,25C,final i(v1) scale -1,8e-09,,150n,pass,Table 7 p5 (IR 40 nA typ 150 nA max at VR 100 V 25 C)
+P6,reverse current at 110 V (breakdown shown),25C,final i(v1) scale -1,63.2014182,1m,,pass,Table 7 p5 (V(BR)R 100 V min at IR 1 mA: above it the model must conduct)

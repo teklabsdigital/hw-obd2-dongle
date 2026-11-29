@@ -1,0 +1,536 @@
+
+===== page 1 =====
+Spec No.: JELF243A_9140J-01 P1/10
+CHIP COIL (CHIP INDUCTOR) for Automotive infotainment/comfort equipment
+LQH3NPZ□□□□ME□ Murata Standard Reference Specification [AEC-Q200]
+1. Scope
+This reference specification applies to chip coil (chip inductor) LQH3NPZ_ME series based on AEC-Q200.
+1.1 Specific applications:
+• Automotive infotainment/comfort equipment: Products that can be used for automotive equipment such as car navigation
+systems and car audio systems that do not directly relate to human life and whose structure, equipment, and performance
+are not specifically required by law to meet technical standards for safety assurance or environmental protection.
+• Industrial equipment: Products that can be used in industrial equipment such as base stations, manufacturing equipment,
+industrial robotics equipment, and measurement equipment, and whose functions do not directly relate to the protection of
+human life and property.
+• Medical equipment (GHTF Class C) *Except for implant/surgery/auto injector: Products that can be used for medical
+equipment of Class C of the international classification class GHTF and whose malfunction is considered to pose a
+relatively high risk to the human body.
+• Medical equipment (GHTF Class A and B): Products that can be used for medical equipment regulated by Class A and
+Class B of the international classification class GHTF and whose functions do not directly relate to the protection of human
+life and property.
+• Consumer equipment: Products that can be used in consumer equipment such as home appliances, audio/visual
+equipment, communication equipment, information equipment, office equipment, and household robotics, and whose
+functions are not directly related to the protection of human life and property.
+This series is designed for use in Car Multimedia, Car Interior, Car Comfort application and General Electronic equipment. It
+is not appropriate for use in applications critical to passenger safety and car driving function (e.g. ABS, AIRBAG, etc.).
+1.2 Unsuitable application:
+Applications critical to passenger safety and car driving function (e.g. ABS, AIRBAG, etc.) and applications listed in
+“Limitation of applications” in this reference specification.
+WE DISCLAIM ANY LOSS AND DAMAGES ARISING FROM OR IN CONNECTION WITH THE PRODUCTS INCLUDING
+BUT NOT LIMITED TO THE CASE SUCH LOSS AND DAMAGES CAUSED BY THE UNEXPECTED ACCIDENT, IN EVENT
+THAT THE PRODUCT IS APPLIED FOR THE PURPOSE WHICH IS SPECIFIED ABOVE AS THE UNSUITABLE
+APPLICATION FOR THE PRODUCT.
+2. Part Numbering
+(Ex.)
+LQ H 3N Product ID Structure Dimension
+(L × W)
+*B: Bulk packing is also available.
+3. Part Number and Rating
+P Z 1R0 M M E L
+Application and
+characteristic
+Category Inductance Tolerance Dimension
+(T)
+Other Packaging
+L: ø180 taping
+*B: bulk
+Operating temperature range (ambient temperature not including self-temperature rise) -40°C to +105°C
+(product temperature including self-temperature rise) -40°C to +125°C
+Storage temperature range -40°C to +125°C
+Rated current
+Inductance
+(mA)*3
+Self-resonant
+Based on temperature rise*2
+ESD
+Customer
+Murata
+DC resistance
+Based on
+Part number
+Part number
+Nominal
+frequency
+2: 2 kV
+Tolerance
+(Ω)
+inductance
+Ambient
+Ambient
+value
+(MHz min.)
+(%)
+change*1
+temperature
+temperature
+(μH)
+85°C
+105°C
+Max. Typ. Max. Typ. Max.
+LQH3NPZ1R0MMEL 1.0 ±20 0.025±20% 100 2350 2730 3000 3800 1600 2
+LQH3NPZ2R2MMEL 2.2 ±20 0.065±20% 60 1800 2130 2100 2350 1220 2
+LQH3NPZ3R3MMEL 3.3 ±20 0.084±20% 55 1520 1780 1900 2200 1150 2
+LQH3NPZ4R7MMEL 4.7 ±20 0.10±20% 40 1300 1530 1700 1930 1000 2
+LQH3NPZ6R8MMEL 6.8 ±20 0.14±20% 30 1040 1210 1450 1650 900 2
+MURATA MFG CO., LTD
+===== page 2 =====
+Spec No.: JELF243A_9140J-01 P2/10
+Rated current
+Inductance
+(mA)*3
+Self-resonant
+Based on temperature rise*2
+ESD
+Customer
+Murata
+DC resistance
+Based on
+Part number
+Part number
+Nominal
+frequency
+2: 2 kV
+Tolerance
+(Ω)
+inductance
+Ambient
+Ambient
+value
+(MHz min.)
+(%)
+change*1
+temperature
+temperature
+(μH)
+85°C
+105°C
+Max. Typ. Max. Typ. Max.
+LQH3NPZ100MMEL 10 ±20 0.19±20% 20 810 940 1280 1470 800 2
+LQH3NPZ150MMEL 15 ±20 0.29±20% 15 660 800 1020 1150 620 2
+LQH3NPZ220MMEL 22 ±20 0.40±20% 10 570 680 860 1000 540 2
+LQH3NPZ330MMEL 33 ±20 0.55±20% 8 440 540 760 890 460 2
+LQH3NPZ470MMEL 47 ±20 0.82±20% 5 380 450 610 710 380 2
+LQH3NPZ560MMEL 56 ±20 1.0±20% 5 350 410 500 650 320 2
+LQH3NPZ680MMEL 68 ±20 1.15±20% 5 310 380 470 610 300 2
+LQH3NPZ101MMEL 100 ±20 1.59±20% 3 260 310 430 520 270 2
+*1 When rated current is applied to the products, inductance will be within ±30% of initial inductance value range.
+*2 When rated current is applied to the products, temperature rise caused by self-generated heat shall be limited to 40°C max
+(ambient temperature 85°C max).
+When rated current is applied to the products, temperature rise caused by self-generated heat shall be limited to 20°C max
+(ambient temperature 85°C to 105°C).
+*3 Keep the temperature (ambient temperature plus self-generation of heat) under 125°C.
+4. Testing Conditions
+Unless otherwise specified Temperature: ordinary temperature (15°C to 35°C)
+Humidity: ordinary humidity [25% to 85% (RH)]
+In case of doubt Temperature: 20°C±2°C
+Humidity: 60% to 70% (RH)
+Atmospheric pressure: 86 kPa to 106 kPa
+5. Appearance and Dimensions
+Unit mass (typical value): 0.051 g
+6. Marking
+Inductance 3 digits
+0.47 μH R47
+1.0 μH 1R0
+10 μH 100
+MURATA MFG CO., LTD
+===== page 3 =====
+Spec No.: JELF243A_9140J-01 P3/10
+7. Electrical Performance
+No. Item Specification Test method
+7.1 Inductance Meet chapter 3 ratings. Measuring equipment: Keysight 4192A or the
+equivalent
+Measuring frequency: 1 MHz
+7.2 DC resistance Meet chapter 3 ratings. Measuring equipment: digital multimeter
+7.3 Self-resonant
+frequency
+Meet chapter 3 ratings. Measuring equipment: Keysight E4991A or the
+equivalent
+8. AEC-Q200 Requirement
+8.1 Performance [based on table 5 for magnetics (inductors/transformer) AEC-Q200 Rev. D issued June 1,
+2010]
+No. Stress AEC-Q200 Test method
+Murata specification/deviation
+3 High
+temperature
+exposure
+1000 h at 125°C
+Set for 24 h at room condition, then
+measured.
+Meet table A after testing.
+Table A
+Appearance No damage
+Inductance change (at 1 MHz) Within ±10%
+DC resistance change Within ±10%
+4 Temperature
+cycling
+1000 cycles
+-40°C to +105°C
+Set for 24 h at room condition, then
+measured.
+Meet table A after testing.
+7 Biased humidity 1000 h at 85°C, 85% (RH). Unpowered. Meet table A after testing.
+8 Operational life Apply rated current 85°C 1000 h
+Set for 24 h at room condition, then
+measured.
+Meet table A after testing.
+9 External visual Visual inspection No abnormalities
+10 Physical
+dimension
+Meet chapter 5, "Appearance and
+Dimensions".
+No defects
+12 Resistance to
+solvents
+Per MIL-STD-202
+Method 215
+Not applicable
+13 Mechanical
+shock
+Per MIL-STD-202
+Method 213
+Condition C:
+100 g’s/6 ms/half sine
+Meet table A after testing.
+14 Vibration 5 g's for 20 min, 12 cycles each of 3
+orientations
+Test from 10 Hz to 2000 Hz
+Meet table A after testing.
+15 Resistance to
+soldering heat
+No-heating
+Solder temperature
+260°C±5°C
+Immersion time 10 s
+Pre-heating: 150°C to 180°C/90 s±30 s
+Meet table B after testing.
+Table B
+Appearance No damage
+Inductance change (at 1 MHz) Within ±20%
+DC resistance change Within ±10%
+17 ESD Per AEC-Q200-002 Meet chapter 3 ratings.
+No defects
+18 Solderbility Per J-STD-002 Method b: not applicable
+95% of the terminations is to be soldered (except exposed
+wire).
+19 Electrical
+characterization
+Measured: inductance No defects
+20 Flammability Per UL-94 Not applicable
+MURATA MFG CO., LTD
+===== page 4 =====
+Spec No.: JELF243A_9140J-01 P4/10
+AEC-Q200 Murata specification/deviation
+No. Stress Test method
+21 Board flex Epoxy-PCB (1.6 mm)
+Deflection 2 mm (min.)
+60 s minimum holding time
+Holding time: 5 s
+Meet table A after testing.
+22 Terminal
+strength
+Per AEC-Q200-006
+A force of 17.7 N for 60 s
+No defects
+9. Specification of Packaging
+9.1 Appearance and dimensions of tape (8 mm width/plastic tape)
+A 3.3±0.1
+B 3.3±0.1
+t 1.6±0.1
+t' (0.2)
+(in mm)
+* The dimensions of the cavity are measured at its bottom.
+9.2 Taping specifications
+Packing quantity
+(Standard quantity)
+2000 pcs/reel
+Packing method The products are placed in embossed cavities of a plastic tape and sealed by a cover tape.
+Feed hole position The feed holes on the plastic tape are on the right side when the cover tape is pulled toward the user.
+Joint The plastic tape and the cover tape are seamless.
+Number of missing
+products
+Number of missing products within 0.025% of the number per reel or 1 pc., whichever is greater, and
+are not continuous. The specified quantity per reel is kept.
+9.3 Break down force of tape
+Break down force of plastic tape 10 N min.
+Break down force of cover tape 5 N min.
+9.4 Peeling off force of cover tape
+Speed of peeling off 300 mm/min
+Peeling off force 0.2 N to 0.7 N (The lower limit is for typical value.)
+165 to 180 degree F Cover tape
+Plastic tape
+MURATA MFG CO., LTD
+===== page 5 =====
+Spec No.: JELF243A_9140J-01 P5/10
+9.5 Dimensions of leader section, trailer section and reel
+A vacant section is provided in the leader (start) section and trailer (end) section of the tape for the product. The leader
+section is further provided with an area consisting only of the cover tape (or top tape). (See the diagram below.)
+9.6 Marking for reel
+Customer part number, Murata part number, inspection number (*1), RoHS marking (*2), quantity, etc.
+*1 Expression of inspection No.:
+□□ ○○○○ 
+(1) (2) (3)
+(1) Factory code
+(2) Date
+First digit: year/last digit of year
+Second digit: month/Jan. to Sep.→1 to 9, Oct. to Dec.→O, N, D
+Third, Fourth digit: day
+(3) Serial No.
+*2 Expression of RoHS marking:
+ROHS- Y ()
+(1) RoHS regulation conformity
+(2) Murata classification number
+(1) (2)
+9.7 Marking on outer box (corrugated box)
+Customer name, purchasing order number, customer part number, Murata part number, RoHS marking (*2), quantity, etc.
+9.8 Specification of outer box
+Dimensions of outer box
+(mm) Label
+Standard reel quantity
+in outer box (reel)
+W D H
+H
+186 186 93 5
+D
+W
+* Above outer box size is typical. It depends on a
+quantity of an order.
+MURATA MFG CO., LTD
+===== page 6 =====
+Spec No.: JELF243A_9140J-01 P6/10
+10. Caution
+10.1 Limitation of applications
+The products listed in the reference specification (hereinafter the product(s) is called as the “Product(s)”) are designed and
+manufactured for applications specified in the reference specification (hereinafter called as the “Specific Application”).
+We shall not warrant anything in connection with the Products including fitness, performance, adequateness, safety, or
+quality, in the case of applications listed in from (1) to (11) written at the end of this precautions, which may generally require
+high performance, function, quality, management of production or safety. Therefore, the Product shall be applied in
+compliance with the specific application.
+WE DISCLAIM ANY LOSS AND DAMAGES ARISING FROM OR IN CONNECTION WITH THE PRODUCTS INCLUDING
+BUT NOT LIMITED TO THE CASE SUCH LOSS AND DAMAGES CAUSED BY THE UNEXPECTED ACCIDENT, IN EVENT
+THAT (i) THE PRODUCT IS APPLIED FOR THE PURPOSE WHICH IS NOT SPECIFIED AS THE SPECIFIC APPLICATION
+FOR THE PRODUCT, AND/OR (ii) THE PRODUCT IS APPLIED FOR ANY FOLLOWING APPLICATION PURPOSES
+FROM (1) TO (11) (EXCEPT THAT SUCH APPLICATION PURPOSE IS UNAMBIGUOUSLY SPECIFIED AS SPECIFIC
+APPLICATION FOR THE PRODUCT IN OUR CATALOG SPECIFICATION FORMS, DATASHEETS, OR OTHER
+DOCUMENTS OFFICIALLY ISSUED BY US*).
+(1) Aircraft equipment
+(2) Aerospace equipment
+(3) Undersea equipment
+(4) Power plant control equipment
+(5) Medical equipment
+(6) Transportation equipment
+(7) Traffic control equipment
+(8) Disaster prevention/security equipment
+(9) Industrial data-processing equipment
+(10) Combustion/explosion control equipment
+(11) Equipment with complexity and/or required reliability equivalent to the applications listed in the above.
+For exploring information of the Products which will be compatible with the particular purpose other than those specified in
+the reference specification, please contact our sales offices, distribution agents, or trading companies with which you make a
+deal, or via our web contact form.
+Contact form: https://www.murata.com/contactform
+* We may design and manufacture particular Products for applications listed in (1) to (11). Provided that, in such case we
+shall unambiguously specify such Specific Application in the reference specification without any exception. Therefore, any
+other documents and/or performances, whether exist or non-exist, shall not be deemed as the evidence to imply that we
+accept the applications listed in (1) to (11).
+10.2 Precautions on rating
+Avoid using in exceeded the rated temperature range, rated voltage, or rated current.
+Usage when the ratings are exceeded could lead to wire breakage, burning, or other serious fault.
+10.3 Inrush current
+If an inrush current (or pulse current or rush current) that significantly exceeds the rated current is applied to the product,
+overheating could occur, resulting in wire breakage, burning, or other serious fault.
+10.4 Fail-safe
+Be sure to provide an appropriate fail-safe function on your product to prevent a second damage that may be caused by the
+abnormal function or the failure of our product.
+10.5 Corrosive gas
+Please refrain from use since contact with environments with corrosive gases (sulfur gas [hydrogen sulfide, sulfur dioxide,
+etc.], chlorine, ammonia, etc.) or oils (cutting oil, silicone oil, etc.) that have come into contact with the previously stated
+corrosive gas environment will result in deterioration of product quality or an open from deterioration due to corrosion of
+product electrode, etc. We will not bear any responsibility for use under these environments.
+MURATA MFG CO., LTD
+===== page 7 =====
+Spec No.: JELF243A_9140J-01 P7/10
+11. Precautions for Use
+This product is for use only with reflow soldering. It is designed to be mounted by soldering. If you want to use other
+mounting method, for example, using a conductive adhesive, please consult us beforehand.
+Also, if repeatedly subjected to temperature cycles or other thermal stress, due to the difference in the coefficient of thermal
+expansion with the mounting substrate, the solder (solder fillet part) in the mounting part may crack.
+The occurrence of cracks due to thermal stress is affected by the size of the land where mounted, the solder volume, and
+the heat dissipation of the mounting substrate. Carefully design it when a large change in ambient temperature is assumed.
+11.1 Land dimensions
+The following diagram shows the recommended land dimensions for reflow soldering.
+The land dimensions are designed in consideration of electrical characteristics and mountability. Use of other land
+dimensions may preclude achievement of performance. In some cases, it may result in poor solderability, including positional
+shift. If you use other land pattern, consider it adequately.
+(in mm)
+11.2 Flux and solder used
+Flux • Use a rosin-based flux.
+• Do not use a highly acidic flux with a halide content exceeding 0.2 mass% (chlorine conversion value).
+• Do not use a water-soluble flux.
+Solder • Use Sn-3.0Ag-0.5Cu solder.
+• Standard thickness of solder paste: 100 μm to 150 μm
+If you want to use a flux other than the above, please consult our technical department.
+11.3 Soldering conditions (reflow)
+• Pre-heating should be in such a way that the temperature difference between solder and product surface is limited to
+100°C max.
+Cooling into solvent after soldering also should be in such a way that the temperature difference is limited to 100°C max.
+Insufficient pre-heating may cause cracks on the product, resulting in the deterioration of product quality.
+• Standard soldering profile and the limit soldering profile is as follows.
+The excessive limit soldering conditions may cause leaching of the electrode and/or resulting in the deterioration of
+product quality.
+Temp.
+( ℃)
+260℃
+230℃
+Limit Profile
+180
+150
+245℃±3℃
+220℃
+30s～60s
+Standard Profile
+60s max.
+90s±30s
+Time.
+(s)
+Standard profile Limit profile
+Pre-heating 150°C to 180°C/90 s±30 s 150°C to 180°C/90 s±30 s
+Heating Above 220°C/30 s to 60 s Above 230°C/60 s max.
+Peak temperature 245°C±3°C 260°C/10 s
+Number of reflow cycles 2 times 2 times
+MURATA MFG CO., LTD
+===== page 8 =====
+Spec No.: JELF243A_9140J-01 P8/10
+11.4 Reworking with soldering iron
+The following requirements must be met to rework a soldered product using a soldering iron.
+Item Requirement
+Pre-heating 150°C/approx. 1 min
+Tip temperature of soldering iron 350°C max.
+Power consumption of soldering iron 80 W max.
+Tip diameter of soldering iron ø3 mm max.
+Soldering time 3 s (+1 s, -0 s)
+Number of reworking operations 2 times max.
+* Avoid a direct contact of the tip of the soldering iron with the product. Such a
+direction contact may cause cracks in the ceramic body due to thermal shock.
+11.5 Solder volume
+Solder shall be used not to increase the volume too much.
+An increased solder volume increases mechanical stress on the product. Exceeding solder volume may cause the failure of
+mechanical or electrical performance.
+11.6 Product's location
+The following shall be considered when designing and laying out PCBs.
+(1) PCB shall be designed so that products are not subject to mechanical stress due to warping the board.
+[Products direction]
+Products shall be located in the sideways direction to the mechanical stress.
+Electrode
+(Poor example) (Good example)
+Electrode
+(2) Components location on PCB separation
+It is effective to implement the following measures, to reduce stress in separating the board.
+It is best to implement all of the following three measures; however, implement as many measures as possible to reduce
+stress.
+Contents of measures Stress level
+(1) Turn the mounting direction of the component parallel to the
+board separation surface. A > D*1
+(2) Add slits in the board separation part. A > B
+(3) Keep the mounting position of the component away from the
+board separation surface. A > C
+*1 A > D is valid when stress is added vertically to the perforation as with hand separation.
+If a cutting disc is used, stress will be diagonal to the PCB, therefore A > D is invalid.
+Perforation
+B C
+Electrode
+A D
+Slit
+Electrode
+MURATA MFG CO., LTD
+===== page 9 =====
+Spec No.: JELF243A_9140J-01 P9/10
+(3) Mounting components near screw holes
+When a component is mounted near a screw hole, it may be affected by the board deflection that occurs during the
+tightening of the screw.
+Mount the component in a position as far away from the screw holes as possible.
+Screw Hole Recommended
+11.7 Handling of substrate
+After mounting products on a substrate, do not apply any stress to the product caused by bending or twisting to the substrate
+when cropping the substrate, inserting and removing a connector from the substrate or tightening screw to the substrate.
+Excessive mechanical stress may cause cracking in the product.
+Bending Twisting
+11.8 Cleaning
+The product shall be cleaned under the following conditions.
+(1) The cleaning temperature shall be 60°C max. If isopropyl alcohol (IPA) is used, the cleaning temperature shall be 40°C
+max.
+(2) Perform ultrasonic cleaning under the following conditions. Exercise caution to prevent resonance phenomenon in
+mounted products and the PCB.
+Item Requirement
+Power 20 W/L max.
+Time 5 min max.
+Frequency 28 kHz to 40 kHz
+(3) Cleaner
+Alcohol-based cleaner: IPA
+Aqueous agent: PINE ALPHA ST-100S
+(4) There shall be no residual flux or residual cleaner. When using aqueous agent, rinse the product with deionized water
+adequately and completely dry it so that no cleaner is left.
+* For other cleaning, consult our technical department.
+11.9 Storage and transportation
+Storage period Use the product within 12 months after delivery.
+If you do not use the product for more than 12 months, check solderability before using it.
+Storage conditions • The products shall be stored in a room not subject to rapid changes in temperature and
+humidity. The recommended temperature range is -10°C to +40°C. The recommended relative
+humidity range is 15% to 85%.
+Keeping the product in corrosive gases, such as sulfur, chlorine gas or acid may cause the
+poor solderability.
+• Do not place the products directly on the floor; they should be placed on a palette so that they
+are not affected by humidity or dust.
+• Avoid keeping the products in a place exposed to direct sunlight, heat or vibration.
+• Do not keep products in bulk packaging. Bulk storage could result in collisions between the
+products or between the products and other parts, resulting in chipping or wire breakage.
+• Avoid storing the product by itself bare (i.e. exposed directly to air).
+Transportation Excessive vibration and impact reduces the reliability of the products. Exercise caution when
+handling the products.
+MURATA MFG CO., LTD
+===== page 10 =====
+Spec No.: JELF243A_9140J-01 P10/10
+11.10 Resin coating (including moisture-proof coating)
+When the product is coated/molded with resin, its electrical characteristics may change.
+A wire breakage issue may occur by mechanical stress caused by the resin, amount/cured shape of resin, or operating
+condition etc.
+Some resins contain impurities or hydrolyzable chlorine, which could result in corrosion of the conducting materials, leading
+to wire breakage.
+So, please pay your careful attention when you select resin in case of coating/molding the products with the resin.
+Prior to use the coating resin, please make sure no reliability issue is observed by evaluating products mounted on your
+board.
+11.11 Mounting conditions
+Check the mounting condition before using.
+Using mounting conditions (nozzles, equipment conditions, etc.) that are not suitable for products may lead to pick up errors,
+misalignment, or damage to the product.
+11.12 Operating environment
+Do not use this product under the following environmental conditions as it may cause deterioration of product quality.
+(1) In the corrodible atmosphere such as acidic gases, alkaline gases, chlorine, sulfur gases, organic gases and etc.
+(the sea breeze, Cl2, H2S, NH3, SO2, NO2, etc)
+(2) In the atmosphere where liquid such as organic solvent, may splash on the products.
+(3) In the atmosphere where the temperature/humidity changes rapidly and it is easy to dew.
+11.13 Mounting density
+If this product is placed near heat-generating products, be sure to implement sufficient heat-dissipating measures.
+If this product is subjected to a significant amount of heat from other products, this could adversely affect product quality,
+resulting in a circuit malfunction or failure of the mounted section. Also, be sure that the product is used in a manner so that
+the heat that the product is subjected to from other products does not exceed the upper limit of the rated operating
+temperature for the product.
+11.14 Handling of product
+• To prevent wire breakage, sharp objects such as tweezers, bristles of cleaning brushes, and other objects must not contact
+the winding section or the electrode section.
+• Mechanical shock should not be applied to the products mounted on the board to prevent the breaking of the core.
+12. Note
+(1) Please make sure that your product has been evaluated in view of your specifications with our product being mounted to
+your product.
+(2) You are requested not to use our product deviating from the reference specifications.
+(3) The contents of this reference specification are subject to change without advance notice. Please approve our product
+specifications or transact the approval sheet for product specifications before ordering.
+MURATA MFG CO., LTD

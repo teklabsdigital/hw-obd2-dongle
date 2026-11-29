@@ -1,0 +1,28 @@
+Superseded 2026-11-29: an earlier run (50 ohm non coplanar only) on the same stack-up; the record in force is JLCPCB_calculator_JLC04101H-7628_50ohm-120ohm.txt.
+JLCPCB impedance calculator result, read from JLCPCB_calculator_JLC04101H-7628_50ohm.png
+Source: screenshot of jlcpcb.com/pcb-impedance-calculator given by the user, 2026-11-27, with the words "14.12 trace width" (DC-094). Image 2812 x 966 pixels. Transcribed by BR-02-11, 2026-11-27, by eye from the image; every value below is as printed on it.
+
+Tabs visible across the top (the first is cut off at the left edge; the selected one last):
+- 4101H-1080B(特殊/成品板厚1.02mm±10%)   [cut off at the left; read as JLC04101H-1080B. The Chinese words are printed as shown; BR-02-11's reading of them: "Special / finished board thickness", not a translation from a source]
+- JLC04101H-3313(Finished thickness1.00mm±10%)
+- JLC04101H-7628(Standard/Finished thickness1.02mm±10%)   [selected; a thumbs-up icon before the name]
+
+Impedance Tolerance (±): 0.5 %   (the 3313A screenshot shows 0 % in this box)
+
+Result row:
+Impedance (Ω) | Type | Signal Layer | Top Ref | Bottom Ref | Trace Width | Trace Spacing | Impedance trace to copper
+50 | Single Ended (Non coplanar) | L1 | / | L2 | 14.1200 | / | /
+(The Trace Width cell gives no unit. It is read as mil, as the user's words "14.12 trace width" and DC-094 read it, which is 0.3586 mm by conversion. That unit is a reading, not printed in the row.)
+
+Layer table:
+Layer | Material | Thickness (mil) | Thickness (mm)
+L1 | Outer Copper Weight1oz | 1.38 | 0.0350
+Prepreg | 7628, RC 49%, 8.6 mil | 8.28 | 0.2104
+L2 | Inner Copper Weight | 0.60 | 0.0152
+Core | 0.5mm H/HOZ without copper | 19.68 | 0.5000
+L3 | Inner Copper Weight | 0.60 | 0.0152
+Prepreg | 7628, RC 49%, 8.6 mil | 8.28 | 0.2104
+L4 | Outer Copper Weight1oz | 1.38 | 0.0350
+
+Sums (BR-02-11, by hand from the mm column, not printed on the image): L1 to L2 dielectric 0.2104 mm; whole table 1.0212 mm (the tab says finished 1.02 mm ±10%).
+Not on the image: the dielectric constant; the price; the date of the calculator page.

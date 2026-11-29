@@ -20,3 +20,21 @@ __pycache__/
 libgridrouter.dylib
 libgridrouter.so
 gridrouter.dll
+
+# hw-skills: scratch folder, private scan terms, KiCad autosaves, the skill build's ERC report,
+# the agent tool's local settings
+/.hwtmp/
+design/.private-terms
+_autosave-*
+hardware/ERC.json
+.claude/settings.local.json
+datasheets/ISO15765-4_2005.pdf
+datasheets/ISO15765-4_2005.txt
+
+# simulation raw output (reproducible: see sim/<module>/ and DC-179); plots and tables are committed
+sim/*/results/
+
+# Private: the design records (fed back into hw-skills) and the hw-skills scripts; never published (DC-225).
+# design/ has its own local git repository.
+/design/
+/hwskills/

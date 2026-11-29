@@ -7,7 +7,9 @@ Hardware Licence Version 2 - Permissive (CERN-OHL-P-2.0), whose text follows
 unmodified below the line.  They are everything in hardware/ (the KiCad
 schematic, board, project, design-rule, symbol and footprint files, the 3D
 models, the netlist, the bill of materials and the manufacturing files in
-hardware/jlcpcb/) and the images in docs/images/.
+hardware/jlcpcb/), the simulation inputs, models and plots in sim/ (unless a
+file says otherwise) and the images in docs/images/.  The firmware duties in
+firmware/README.md are a written document, covered by LICENSE-DOCS.
 
 The scripts (build.py, scripts/*, tools/*) and the repository settings
 (.gitignore, .gitattributes) are licensed under the MIT licence in LICENSE.

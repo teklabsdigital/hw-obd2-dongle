@@ -1,0 +1,1705 @@
+
+===== page 1 =====
+LM5013
+SNVSCB3 – OCTOBER 2022
+LM5013 100-V Input, 3.5-A Non-Synchronous Buck DC/DC Converter with Ultra-Low IQ
+1 Features
+• Designed for reliable and rugged applications
+– Wide input voltage range of 6 V to 100 V
+– –40°C to +125°C junction temperature range
+– Fixed 3.5-ms internal soft-start timer
+– Peak current-limit protection
+– Input UVLO and thermal shutdown protection
+– Functional Safety-Capable
+• Documentation available to aid functional
+safety system design
+• Optimized for ultra-low EMI requirements
+– Meets CISPR 25 class 5 standard
+• Suited for scalable Industrial power supplies
+– Pin-to-pin compatible with the LM5163-Q1 and
+LM5164-Q1 (100 V, 0.5 A or 1 A), and LM5013-
+Q1 (100 V, 3.5 A)
+– 50-ns low minimum on times and off times
+– 10-µA no-load sleep current
+– 3.1-µA shutdown quiescent current
+• Integration reduces solution size and cost
+– COT mode control architecture
+– Integrated 100-V 0.25-Ω high-side power
+MOSFET
+– 1.2-V internal voltage reference
+– No loop compensation components
+– Internal VCC bias regulator and boot diode
+• Create a custom regulator design using
+WEBENCH® Power Designer
+2 Applications
+• Hybrid, electric and powertrain systems
+• Inverter and motor control
+• Industrial transport
+3 Description
+The LM5013 non-synchronous buck converter is
+designed to regulate over a wide input voltage range,
+minimizing the need for external surge suppression
+components. A minimum controllable on time of 50 ns
+facilitates large step-down conversion ratios, enabling
+the direct step-down from a 48-V nominal input to
+low-voltage rails for reduced system complexity and
+solution cost. The LM5013 operates during input
+voltage dips as low as 6 V, at nearly 100% duty
+cycle if needed, making it an excellent choice for high-
+performance industrial applications.
+With an integrated high-side power MOSFET, the
+LM5013 delivers up to 3.5 A of output current. A
+constant on-time (COT) control architecture provides
+nearly constant switching frequency with excellent
+load and line transient response. Additional features
+of the LM5013 include ultra-low IQ and a innovative
+peak overcurrent protection, integrated VCC bias
+supply and bootstrap diode, precision enable and
+input UVLO, and thermal shutdown protection with
+automatic recovery. An open-drain PGOOD indicator
+provides sequencing, fault reporting, and output
+voltage monitoring.
+The LM5013 is available in a 8-pin SO PowerPAD™
+integrated circuit package. The device 1.27-mm pin
+pitch provides adequate spacing for high-voltage
+applications.
+Package Information
+Part Number Package(1) Body Size (NOM)
+LM5013 DDA (SO
+PowerPAD, 8) 4.89 mm × 3.90 mm
+U1
+VIN = 6 V...100 V
+CIN
+2 × 2.2 µF
+VIN
+SW
+LM5013
+EN/UVLO
+BST
+RON FB
+GND
+PGOOD
+CBST
+2.2 nF
+DSW
+LO
+H
+RA
+453 k
+CA
+3.3 nF
+CB
+56 pF
+(1) VOUT = 12 V
+IOUT = 3.5 A
+COUT
+22 F
+For all available packages, see the orderable addendum at
+the end of the data sheet.
+RRON
+100 k
+RFB1
+453 k
+RFB2
+49.9 k
+Typical Application, VIN(nom) = 48 V, VOUT = 12 V,
+IOUT(max) = 3.5 A, fSW(nom) = 300 kHz
+Typical Application Efficiency, VOUT = 12 V
+An IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications,
+intellectual property matters and other important disclaimers. PRODUCTION DATA.
+===== page 2 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+Table of Contents
+1 Features............................................................................1
+2 Applications.....................................................................1
+3 Description.......................................................................1
+4 Revision History.............................................................. 2
+5 Device Comparison Table...............................................3
+6 Pin Configuration and Functions...................................4
+7 Specifications.................................................................. 5
+7.1 Absolute Maximum Ratings........................................ 5
+7.2 ESD Ratings_Catalog.................................................5
+7.3 Recommended Operating Conditions.........................6
+7.4 Thermal Information....................................................6
+7.5 Electrical Characteristics.............................................6
+7.6 Typical Characteristivcs.............................................. 8
+8 Detailed Description......................................................10
+8.1 Overview...................................................................10
+8.2 Functional Block Diagram......................................... 11
+8.3 Feature Description...................................................11
+8.4 Device Functional Modes..........................................16
+9 Application and Implementation..................................17
+9.1 Application Information............................................. 17
+9.2 Typical Application.................................................... 17
+9.3 Power Supply Recommendations.............................23
+9.4 Layout....................................................................... 23
+10 Device and Documentation Support..........................28
+10.1 Device Support....................................................... 28
+10.2 Documentation Support.......................................... 28
+10.3 Receiving Notification of Documentation Updates..29
+10.4 Support Resources................................................. 29
+10.5 Trademarks.............................................................29
+10.6 Electrostatic Discharge Caution..............................29
+10.7 Glossary..................................................................29
+11 Mechanical, Packaging, and Orderable
+Information.................................................................... 29
+4 Revision History
+NOTE: Page numbers for previous revisions may differ from page numbers in the current version.
+DATE REVISION NOTES
+October 2022 * Initial release
+2 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 3 =====
+www.ti.com
+5 Device Comparison Table
+Device Description LM5163-Q1 Automotive 100-V input, 0.5-A
+synchronous buck converter LM5164-Q1 Automotive 100-V input, 1-A
+synchronous buck converter LM5012-Q1 Automotive 100-V, 2.5-A non-
+synchronous buck converter LM5012 100-V input, 2.5-A non-
+synchronous buck converter
+LM5013-Q1 Automotive, 100-V, 3.5-A non-
+synchronous buck converter LM5013 100-V, 3.5-A non-synchronous
+buck converter
+Copyright © 2022 Texas Instruments Incorporated LM5013
+SNVSCB3 – OCTOBER 2022
+Orderable Part Number Package VIN IOUT
+LM5163QDDARQ1
+SO PowerPAD (8)
+integrated circuit
+package
+100 V 0.5 A
+LM5164QDDARQ1
+SO PowerPAD (8)
+integrated circuit
+package
+100 V 1 A
+LM5012QDDARQ1
+SO PowerPAD (8)
+integrated circuit
+package
+100 V 2.5 A
+LM5012DDAR
+SO PowerPAD (8)
+integrated circuit
+package
+100 V 2.5 A
+LM5013QDDARQ1
+SO PowerPAD (8)
+integrated circuit
+package
+100 V 3.5 A
+LM5013DDAR
+SO PowerPAD (8)
+integrated circuit
+package
+100 V 3.5 A
+Submit Document Feedback 3
+Product Folder Links: LM5013
+===== page 4 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+6 Pin Configuration and Functions
+GND
+VIN
+1
+8
+2
+7
+EP
+3
+6
+SW
+BST
+PGOOD
+4 5
+RON FB
+Figure 6-1. 8-Pin SO PowerPAD™ DDA Integrated Circuit Package (Top View)
+Table 6-1. Pin Functions
+Pin
+Type(1) DESCRIPTION
+Name NO.
+GND 1 G Ground connection for internal circuits
+VIN 2 P/I Regulator supply input pin to high-side power MOSFET and internal bias regulator. Connect directly
+to the input supply of the buck converter with short, low impedance paths.
+EN/UVLO 3 I
+Precision enable and undervoltage lockout (UVLO) programming pin. If the EN/UVLO voltage is
+below 1.1 V, the converter is in shutdown mode with all functions disabled. If the UVLO voltage
+is greater than 1.1 V and below 1.5 V, the converter is in standby mode with the internal VCC
+regulator operational and no switching. If the EN/UVLO voltage is above 1.5 V, the start-up
+sequence begins.
+RON 4 I On-time programming pin. A resistor between this pin and GND sets the buck switch on time.
+FB 5 I Feedback input of voltage regulation comparator
+PGOOD 6 O Power-good indicator. This pin is an open-drain output pin. Connect to a source voltage through an
+external pullup resistor between 10 kΩ to 100 kΩ.
+BST 7 P/I Bootstrap gate-drive supply. Required to connect a high-quality 2.2-nF, 50-V X7R ceramic capacitor
+between BST and SW to bias the internal high-side gate driver.
+SW 8 P Switching node that is internally connected to the source of the high-side NMOS buck switch.
+Connect to the switch node of the power supply inductor and Schottky diode.
+EP — —
+Exposed pad of the package. No internal electrical connection. Connect the EP to the GND pin and
+connect to a large copper plane to reduce thermal resistance.
+(1) G = Ground, I = Input, O = Output, P = Power
+4 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 5 =====
+www.ti.com
+LM5013
+SNVSCB3 – OCTOBER 2022
+7 Specifications
+7.1 Absolute Maximum Ratings
+Over operating junction temperature range (unless otherwise noted) (1)
+MIN MAX UNIT
+Pin voltage VIN to GND –0.3 100 V
+Pin voltage SW to GND –1.5 100 V
+Pin voltage SW to GND, <20-ns transient –3 V
+Pin voltage BST to GND –3 105.5 V
+Pin voltage BST to SW –0.3 5.5 V
+Pin voltage EN/UVLO to GND –0.3 100 V
+Pin voltage FB, RON to GND –0.3 5.5 V
+Pin voltage PGOOD to GND –0.3 14 V
+Boostrap
+capacitor External BST to SW capacitor 1.5 2.5 nF
+TJ Operating junction temperature –40 150 °C
+Tstg Storage temperature –65 150 °C
+(1) Operation outside the Absolute Maximum Ratings may cause permanent damage to the device. Absolute Maximum Ratings do
+not imply functional operation of the device at these or any other conditions beyond those listed under Recommended Operation
+Condition. If used outside the Recommended Operating Conditions but within the Absolute Maximum Ratings, the device may not be
+fully functional, and this may affect device reliability, functionality, performance, and shorten the device lifetime.
+7.2 ESD Ratings_Catalog
+VALUE UNIT
+Human-body model (HBM), per ANSI/ESDA/JEDEC
+JS-001 (1) ±1000
+V(ESD) Electrostatic discharge
+V
+Charged-device model (CDM), per ANSI/ESDA/JEDEC
+JS-002 (2) ±750
+(1) (2) JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process.
+JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process.
+Copyright © 2022 Texas Instruments Incorporated Submit Document Feedback 5
+Product Folder Links: LM5013
+===== page 6 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+7.3 Recommended Operating Conditions
+Over the operating junction temperature range (unless otherwise noted).
+MIN NOM MAX UNIT
+VIN Input voltage voltage range 6 100 V
+Pin voltage SW to GND –0.3 100 V
+Pin voltage BST to GND –0.3 105.5 V
+Pin voltage BST to SW –0.3 5.5 V
+Pin voltage FB, RON to GND –0.3 5.5 V
+Pin voltage EN/UVLO to GND –0.3 100 V
+PGOOD to GND –0.3 14 V
+IOUT Output current range 3.0 3.5 A
+FSW 1000 kHz
+tON Programmable on-time 50 1000 ns
+CBST External BST to SW capacitance 1.5 2.2 2.5 nF
+TJ Operating junction temperature -40 150 °C
+7.4 Thermal Information
+THERMAL METRIC(1) DDA (SOIC) 8 PINS
+UNIT
+RθJA
+Junction-to-ambient thermal resistance (LM5013-Q1
+EVM) 29.0 °C/W
+RθJA Junction-to-ambient thermal resistance 34.8 °C/W
+RθJC(top) Junction-to-case (top) thermal resistance 22.8 °C/W
+RθJB Junction-to-board thermal resistance 9.5 °C/W
+RθJC(bot) Junction-to-case (bottom) thermal resistance 1.3 °C/W
+ΨJB Junction-to-board characterization parameter 9.4 °C/W
+ΨJT Junction-to-top characterization parameter 0.3 °C/W
+(1) For more information about traditional and new thermal metrics, see the Semiconductor and IC Package Thermal Metrics application
+report.
+7.5 Electrical Characteristics
+TJ = –40°C to +150°C, VIN = 24 V. Typical values are at TJ = 25°C and VEN/UVLO = 2 V (unless otherwise noted).
+PARAMETER TEST CONDITIONS MIN TYP MAX UNIT
+SUPPLY CURRENT
+IQ-SHUTDOWN VIN shutdown current VEN/UVLO = 0V 3.1 9.9 µA
+IQ-SLEEP VIN sleep current VEN = 2.5 V, VFB = 1.5 V, VBST –VSW = 5 V,
+non-switching 10 20 µA
+IQ-STANDBY VIN standby current VEN = 1.2 V 25 40 µA
+IQ-ACTIVE VIN Active current VEN = 2.5 V 450 µA
+EN/UVLO
+VSD-RISING Shutdown threshold 1.1 V
+VSD-FALLING Shutdown threshold 0.45 V
+VEN-RISING EN threshold rising 1.43 1.5 1.6 V
+VEN-FALLING EN threshold falling 1.35 1.4 1.47 V
+FEEDBACK VOLTAGE
+VREF FB regulation voltage 1.181 1.2 1.218 V
+TIMING
+tON1 On-time1 VVIN = 12 V, RRON = 75 kΩ 2550 ns
+tON2 On-time2 VVIN = 12 V, RRON = 25 kΩ 830 ns
+tON3 On-time3 VVIN = 48 V, RRON = 75 kΩ 625 ns
+6 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 7 =====
+www.ti.com
+LM5013
+SNVSCB3 – OCTOBER 2022
+7.5 Electrical Characteristics (continued)
+TJ = –40°C to +150°C, VIN = 24 V. Typical values are at TJ = 25°C and VEN/UVLO = 2 V (unless otherwise noted).
+PARAMETER TEST CONDITIONS MIN TYP MAX UNIT
+tON4 On-time4 VVIN = 48 V, RRON = 25 kΩ 245 ns
+tON5 On-time5 VVIN = 100 V, RRON = 75 kΩ 330 ns
+tON6 On-time6 VVIN = 100 V, RRON = 25 kΩ 128 ns
+PGOOD
+VPG-UTH FB upper threshold for PGOOD low to high VFB rising 1.1 1.14 1.2 V
+VPG-LTH FB lower threshold for PGOOD high to low VFB falling 1.05 1.08 1.12 V
+VPG-HYS
+PGOOD upper and lower threshold
+hysteresis VFB falling 60 mV
+RPG PGOOD pulldown resistance VFB = 1 V 8 Ω
+BOOTSTRAP
+VBST-UV Gate drive UVLO VBST falling 2.4 3.4 V
+POWER SWITCH
+RDSON-HS High-side MOSFET RDSON ISW = –100 mA 0.25 Ω
+SOFT START
+tSS Internal soft-start 1.75 3.5 4.75 ms
+CURRENT LIMIT
+IPEAK Peak current limit threshold 3.7 4.2 5 A
+THERMAL SHUTDOWN
+TJ-SD Thermal shutdown threshold (1) Temperature rising 175 °C
+TJ-HYS Thermal shutdown hysteresis (1) 10 °C
+(1) Specified by design. Not product tested.
+Copyright © 2022 Texas Instruments Incorporated Submit Document Feedback 7
+Product Folder Links: LM5013
+===== page 8 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+7.6 Typical Characteristivcs
+At TA = 25°C, VOUT = 12 V, LO = 33 µH, and RRON = 105 kΩ, unless otherwise specified.
+Figure 7-1. Conversion Efficiency (Linear Scale) Figure 7-2. Load and Line Regulation
+Figure 7-3. Shutdown, Sleep, and Supply Current vs
+Temperature Figure 7-4. VIN Active Current vs Temperature
+1.21
+FB Regulation Threshold (V)
+1.205
+1.2
+RDSON (m)
+1.195
+1.19
+425
+400
+375
+350
+325
+300
+275
+250
+225
+200
+175
+150
+-50 -25 0 25 50 75 100 125 150
+Junction Temperature (qC)
+D009
+Figure 7-5. Feedback Comparator Threshold vs Temperature -40 -20 0 20 40 60 80 100 120 140 160
+Junction Temperature (C)
+Figure 7-6. MOSFETs On-State Resistance vs Temperature
+8 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 9 =====
+www.ti.com
+LM5013
+SNVSCB3 – OCTOBER 2022
+7.6 Typical Characteristivcs (continued)
+At TA = 25°C, VOUT = 12 V, LO = 33 µH, and RRON = 105 kΩ, unless otherwise specified.
+4.65
+4.6
+4.55
+2500
+RRON = 75k
+RRON = 25 k
+2000
+Current Limit (A)
+4.5
+4.45
+4.4
+ON-Time (ns)
+1500
+1000
+4.35
+4.3
+4.25
+500
+-40 -20 0 20 40 60 80 100 120 140 160
+Junction Temperature (C)
+Figure 7-7. Peak Current Limit vs Temperature 0
+10 20 30 40 50 60 70 80 90 100
+Input Voltage (V)
+Figure 7-8. COT On Time vs VIN
+Copyright © 2022 Texas Instruments Incorporated Submit Document Feedback 9
+Product Folder Links: LM5013
+===== page 10 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+8 Detailed Description
+8.1 Overview
+The LM5013 is an easy-to-use, ultra-low IQ constant on-time (COT) non-synchronous step-down buck regulator.
+With an integrated high-side power MOSFET, the LM5013 is a low-cost, highly efficient buck converter that
+operates from a wide input voltage of 6 V to 100 V, delivering up to 3.5-A DC load current. The LM5013 is
+available in an 8-pin SO PowerPAD integrated circuit package with 1.27-mm pin pitch for adequate spacing in
+high-voltage applications. This constant on-time (COT) converter is ideal for low-noise, high-current, and fast
+load transient requirements, operating with adaptive on-time switching pulse. Over the input voltage range, input
+voltage feedforward is used to achieve a quasi-fixed switching frequency. A controllable on time as low as 50
+ns permits high step-down ratios and a minimum forced off time of 50 ns provides extremely high duty cycles,
+allowing VIN to drop close to VOUT before frequency foldback occurs. At light loads, the device transitions into an
+ultra-low IQ mode to maintain high efficiency and prevents draining battery cells connected to the input when the
+system is in standby. The LM5013 implements a peak current limit detection circuit to ensure robust protection
+during output short-circuit conditions. Control loop compensation is not required for this regulator, reducing
+design time and external component count.
+The LM5013 incorporates additional features for comprehensive system requirements:
+• Power-rail sequencing and fault reporting
+• Internally-fixed soft start
+• Open-drain power good
+• Monotonic start-up into prebiased loads
+• Precision enable for programmable line undervoltage lockout (UVLO)
+• Smart cycle-by-cycle current limit for optimal inductor sizing
+• Thermal shutdown with automatic recovery
+These features enable a flexible and easy-to-use platform for a wide range of applications. The LM5013
+supports a wide range of end-equipment systems requiring a regulated output from a high input supply where
+the transient voltage deviates from the DC level. The following are examples of such end equipment systems:
+• High cell-count battery-pack systems
+• 24-V industrial systems
+• 48-V telecommunication and PoE voltage ranges
+The pin arrangement is designed for a simple layout requiring only a few external components.
+10 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 11 =====
+www.ti.com
+LM5013
+SNVSCB3 – OCTOBER 2022
+8.2 Functional Block Diagram
+8.3 Feature Description
+8.3.1 Control Architecture
+The LM5012 step-down switching converter employs a constant on-time (COT) control scheme. The COT
+control scheme sets a fixed on time, tON, of the high-side FET using a timing resistor (RON). tON is adjusted as
+VIN changes and is inversely proportional to the input voltage to maintain a fixed frequency when in continuous
+conduction mode (CCM). After tON expires, the high-side FET remains off until the feedback pin is equal or below
+the 1.2-V reference voltage. To maintain stability, the feedback comparator requires a minimal ripple voltage that
+is in-phase with the inductor current during the off time. Furthermore, this change in feedback voltage during the
+off time must be large enough to dominate any noise present at the feedback node. The minimum recommended
+feedback ripple voltage is 20 mV. See Table 8-1 for different types of ripple injection schemes that ensure
+stability over the full input voltage range.
+During a rapid start-up or a positive load step, the regulator operates with minimum off times until regulation is
+achieved. This feature enables extremely fast load transient response with minimum output voltage undershoot.
+When regulating the output in steady-state operation, the off time automatically adjusts itself to produce the
+SW-pin duty cycle required for output voltage regulation to maintain a fixed switching frequency. In CCM, the
+switching frequency, FSW, is programmed by the RRON resistor. Use Equation 1 to calculate the switching
+frequency.
+Copyright © 2022 Texas Instruments Incorporated Submit Document Feedback 11
+Product Folder Links: LM5013
+===== page 12 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+V (V) 2500
+ò
+OUT
+SW
+F (kHz) R (k )
+:
+RON
+(1)
+Table 8-1. Ripple Generation Methods
+Type 1 Type 2 Type 3
+Lowest Cost Reduced Ripple Minimum Ripple
+VOUT
+RON
+LO
+VIN
+LM5013 DSW
+CBST
+EN/UVLO
+SW
+BST
+RON FB
+GND
+PGOOD
+20mV V
+ò
+OUT
+R
+ESR
+t
+V I
+ò'
+FB1 L(nom)
+R
+ESR
+t
+V
+OUT
+2 V F C
+ò ò ò
+IN SW OUT
+RFB1
+RFB2
+COUT
+RESR
+RRON
+VIN
+SW
+LM5013
+EN
+BST
+RON FB
+GND
+PGOOD
+CBST
+20mV
+DSW
+CFF
+GND
+RFB1
+RFB2
+COUT
+RESR
+R
+ESR
+R
+ESR
+C
+FF
+t
+t
+'
+I
+L(nom)
+t
+V
+OUT
+2 V F C
+ò ò ò
+IN SW OUT
+1
+2 F (R || R )
+Sò ò
+SW FB1 FB2
+10
+C
+A
+t
+R C
+A A
+d
+ò
+F (R || R )
+SW FB1 FB2
+V V t
+ò
+IN-nom OUT ON @V
+IN-nom
+C
+B
+20mV
+t
+t
+TR-settling
+3 R
+ò
+FB1
+Table 8-1 presents three different methods for generating appropriate voltage ripple at the feedback node.
+Type-1 ripple generation method uses a single resistor, RESR, in series with the output capacitor. The generated
+voltage ripple has two components: capacitive ripple caused by the inductor ripple current charging and
+discharging the output capacitor and resistive ripple caused by the inductor ripple current flowing into the output
+capacitor and through series resistance, RESR. The capacitive ripple component is out-of-phase with the inductor
+current and does not decrease monotonically during the off time. The resistive ripple component is in-phase
+with the inductor current and decreases monotonically during the off time. The resistive ripple must exceed the
+capacitive ripple at VOUT for stable operation. If this condition is not satisfied, unstable switching behavior is
+observed in COT converters with multiple on-time bursts in close succession followed by a long off time. The
+lowest cost bill of materials (BOM) define the value of the series resistance RESR to ensure sufficient in-phase
+ripple at the feedback node.
+Type-2 ripple generation uses a CFF capacitor in addition to the series resistor. As the output voltage ripple is
+directly AC-coupled by CFF to the feedback node, the RESR and ultimately the output voltage ripple, are reduced
+by a factor of VOUT / VFB1.
+Type-3 ripple generation uses an RC network consisting of RA and CA, and the switch node voltage to generate
+a triangular ramp that is in-phase with the inductor current. This triangular wave is the AC-coupled into the
+feedback node with capacitor CB. Because this circuit does not use output voltage ripple, it is suited for
+applications where low output voltage ripple is critical. The Selecting an Ideal Ripple Generation Network for
+Your COT Buck Converter application report provides additional details on this topic.
+Note
+For all methods specified, 12 mV is the minimum FB ripple voltage. 20 mV is calculated as a
+conservative figure. For wide-VIN ranges, calculating for 20 mV can be insufficient to achieve 12-mV
+FB ripple at minimum input voltage. Careful evaluation should be done to ensure the minimum ripple
+requirement is fulfilled, or the design can be faced with large output ripple, irregular switching at the
+application minimum output voltage.
+8.3.2 Internal VCC Regulator and Bootstrap Capacitor
+The LM5013 contains an internal linear regulator that is powered from VIN with a nominal output of 5 V,
+eliminating the need for an external capacitor to stabilize the linear regulator. The internal VCC regulator
+supplies current to internal circuit blocks including the non-synchronous FET driver and logic circuits. The input
+pin (VIN) can be connected directly to line voltages up to 100 V. As the power MOSFET has a low total gate
+charge, use a low bootstrap capacitor value to reduce the stress on the internal regulator. Select a high-quality
+ceramic bootstrap capacitor with an effective value of 2.2 nF, 50 V X7R as specified in the Absolute Maximum
+12 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 13 =====
+www.ti.com
+LM5013
+SNVSCB3 – OCTOBER 2022
+Ratings. VCC does not have current limit protection, so selecting a higher value capacitance stresses the
+internal VCC regulator and can damage the device. A lower capacitance than required is not sufficient to drive
+the internal gate of the power MOSFET. An internal diode connects from the VCC regulator to the BST pin to
+replenish the charge in the high-side gate drive bootstrap capacitor when the SW voltage is low.
+8.3.3 Regulation Comparator
+The feedback voltage at FB is compared to an internal 1.2-V reference. The LM5013 voltage regulation loop
+regulates the output voltage by maintaining the FB voltage equal to the internal reference voltage, VREF. A
+resistor divider programs the ratio from output voltage VOUT to FB.
+For a target VOUT setpoint, use Equation 2 to calculate RFB2 based on the selected RFB1.
+1.2V R R
+FB2 FB1
+ò
+V 1.2V
+OUT
+(2)
+TI recommends selecting RFB1 in the range of 100 kΩ to 1 MΩ for most applications. A larger RFB1 consumes
+less DC current, which is mandatory if light-load efficiency is critical. TI does not recommend a RFB1 larger than
+1 MΩ as the feedback path becomes more susceptible to noise. Ensure to route the feedback trace away from
+the noisy area of the PCB, minimize the feedback node size, and keep the feedback resistors close to the FB
+pin.
+8.3.4 Internal Soft Start
+The LM5013 employs an internal soft-start control ramp that allows the output voltage to gradually reach
+a steady-state operating point, thereby reducing start-up stresses and current surges. The soft-start feature
+produces a controlled, monotonic output voltage start-up. The soft-start time is internally set to 3.5 ms.
+8.3.5 On-Time Generator
+The LM5013 on-time high-side FET is determined by the RRON resistor and is inversely proportional to the
+input voltage, VIN. The inverse relationship with VIN results in a nearly constant frequency as VIN is varied. Use
+Equation 3 to calculate the on time.
+R k
+:
+RON
+t V
+ON
+V V 2.5
+ò
+IN
+(3)
+Use Equation 4 to determine the RRON resistor to set a specific switching frequency in CCM.
+V (V) 2500
+ò
+:
+OUT
+RON
+R (k ) F (kHz)
+SW
+(4)
+Select RRON for a minimum on time (at maximum VIN) greater than 50 ns for proper operation. In addition to this
+minimum on time, the maximum frequency for this device is limited to 1 MHz.
+8.3.6 Current Limit
+The LM5013 manages overcurrent conditions with cycle-by-cycle current limiting of the peak inductor current.
+The current sensed in the high-side MOSFET is compared every switching cycle to the current limit threshold
+(3.2 A). There is a 100-ns leading-edge blanking time following the high-side MOSFET turn-on transition to
+eliminate false tripping off the current limit comparator. To protect the converter from potential current runaway
+conditions, the LM5013 includes a tOFF timer that is proportional to VIN and VOUT that is enabled if a 3.2-A
+peak current limit is detected. As shown in Figure 8-1, if the peak current in the high-side MOSFET exceeds
+3.2 A (typical), the present cycle is immediately terminated regardless of the programmed on time (tON), the
+high-side MOSFET is turned off and the tOFF timer is activated. This action allows the peak inductor current to
+fall from 3.2-A peak to an acceptable value to ensure no excessive current in the power stage. This method
+folds back the switching frequency to prevent overheating and limits the average output current to less than 3.2
+Copyright © 2022 Texas Instruments Incorporated Submit Document Feedback 13
+Product Folder Links: LM5013
+===== page 14 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+A to ensure proper short-circuit and heavy-load protection of the LM5013. This innovative current limit scheme
+enables ultra-low duty-cycle operation, permitting large step-down voltage conversions while ensuring robust
+protection of the converter.
+vFB
+VREF
+iL
+IAVG(ILIM)
+IAVG1
+Peak ILIM
+tOFF
+t
+tON
+< tON
+tSW
+> tSW
+Figure 8-1. Current Limit Timing Diagram
+8.3.7 N-Channel Buck Switch and Driver
+The LM5013 integrates an N-channel buck switch and associated floating high-side gate driver. The gate-driver
+circuit works in conjunction with an external bootstrap capacitor and an internal high-voltage bootstrap diode.
+A high-quality 2.2-nF, 50-V X7R ceramic capacitor connected between the BST and SW pins provides the
+voltage to the high-side driver during the buck switch on time. During the off time, the SW pin is pulled down
+to approximately 0 V, and the bootstrap capacitor charges from the internal VCC through the internal bootstrap
+diode. The minimum off timer, set to 50 ns (typical), ensures a minimum time each cycle to recharge the
+bootstrap capacitor. When the on time is less than 300 ns, the minimum off timer is forced to 250 ns to ensure
+that the BST capacitor is charged in a single cycle, which is vital during wake-up from sleep mode when the BST
+capacitor is most likely discharged.
+8.3.8 Schottky Diode Selection
+A Schottky diode is required for all LM5013 applications to re-circulate the energy in the output inductor when
+the high-side MOSFET is off. The reverse breakdown rating of the diode must be greater than the maximum
+VIN plus a 25% safety margin, as specified in Schotttky Diode applicatio section. The current rating of the diode
+must exceed the maximum DC output current and support the peak current limit (IPEAK current limit) for the best
+reliability. In this case, the diode carries the maximum load current.
+8.3.9 Enable and Undervoltage Lockout (EN/UVLO)
+The LM5013 contains a dual-level EN/UVLO circuit. When the EN/UVLO voltage is below 1.1 V (typical), the
+converter is in a low-current shutdown mode and the input quiescent current (IQ) is dropped down to 3 µA. When
+the voltage is greater than 1.1 V but less than 1.5 V (typical), the converter is in standby mode. In standby
+mode, the internal bias regulator is active while the control circuit is disabled. When the voltage exceeds the
+rising threshold of 1.5 V (typical), normal operation begins. Install a resistor divider from VIN to GND to set the
+minimum operating voltage of the regulator. Use Equation 5 and Equation 6 to calculate the input UVLO turn-on
+and turn-off voltages, respectively.
+ß
+R
+V 1.5 V 1
+UV1
+IN(on)
+R
+ò ® © (5)
+UV2
+ß
+R
+V 1.4 V 1
+UV1
+IN(off)
+R
+ò ® © (6)
+UV2
+14 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 15 =====
+www.ti.com
+LM5013
+SNVSCB3 – OCTOBER 2022
+TI recommends selecting RUV1 in the range of 1 MΩ for most applications. A larger RUV1 consumes less DC
+current, which is mandatory if light-load efficiency is critical. If input UVLO is not required, the power-supply
+designer can either drive EN/UVLO as an enable input driven by a logic signal or connect it directly to VIN.
+If EN/UVLO is directly connected to VIN, the regulator begins switching as soon as the internal bias rails are
+active.
+8.3.10 Power Good (PGOOD)
+The LM5013 provides a PGOOD flag pin to indicate when the output voltage is within the regulation level.
+Use the PGOOD signal for start-up sequencing of downstream converters or for fault protection and output
+monitoring. PGOOD is an open-drain output that requires a pullup resistor to a DC supply not greater than 14
+V. The typical range of pullup resistance is 10 kΩ to 100 kΩ. If necessary, use a resistor divider to decrease
+the voltage from a higher voltage pullup rail. When the FB voltage exceeds 95% of the internal reference VREF,
+the internal PGOOD switch turns off and PGOOD can be pulled high by the external pullup. If the FB voltage
+falls below 90% of VREF, an internal 25-Ω PGOOD switch turns on and PGOOD is pulled low to indicate that the
+output voltage is out of regulation. The rising edge of PGOOD has a built-in deglitch delay of 5 µs.
+8.3.11 Thermal Protection
+The LM5013 includes an internal junction temperature monitor to protect the device in the event of a higher
+than normal junction temperature. If the junction temperature exceeds 175°C (typical), thermal shutdown occurs
+to prevent further power dissipation and temperature rise. The LM5013 initiates a restart sequence when
+the junction temperature falls to 165°C, based on a typical thermal shutdown hysteresis of 10°C, which is a
+non-latching protection, so the device cycles into and out of thermal shutdown if the fault persists.
+Copyright © 2022 Texas Instruments Incorporated Submit Document Feedback 15
+Product Folder Links: LM5013
+===== page 16 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+8.4 Device Functional Modes
+8.4.1 Shutdown Mode
+EN/UVLO provides ON and OFF control for the LM5013. When VEN/UVLO is below approximately 1.1 V,
+the device is in shutdown mode. Both the internal linear regulator and the switching regulator are off. The
+quiescent current in shutdown mode drops to 3.1 µA at VIN = 24 V. The LM5013 also employs internal bias rail
+undervoltage protection. If the internal bias supply voltage is below the UV threshold, the regulator remains off.
+8.4.2 Standby Mode
+The LM5013 enter standby mode during light or no-load on the output. The LM5013 enters standby mode
+to prevent draining the input power supply. All internal controller circuits are turned off to reduce the current
+consumption. The quiescent current in standby mode is 25 μA (typical).
+8.4.3 Active Mode
+The LM5013 is in active mode when VEN/UVLO is above the precision enable threshold and the internal bias rail
+is above its UV threshold. In COT active mode, the LM5013 is in one of three modes depending on the load
+current:
+• CCM with fixed switching frequency when load current is above half of the peak-to-peak inductor current
+ripple
+• The LM5013 enters discontinuous conduction mode when the load current is less than half of the peak-to-
+peak inductor current in CCM operation.
+• Current limit CCM with peak current limit protection when an overcurrent condition is applied at the output
+8.4.4 Sleep Mode
+During discontinuous conduction mode, the load current is lower than half of the peak-to-peak inductor current
+ripple and the switching frequency decreases when the load is further decreased in pulse skipping mode. A
+switching pulse is set when VFB drops below 1.2 V.
+As the frequency of operation decreases and VFB remains above 1.2 V (VREF) with the output capacitor sourcing
+the load current for greater than 15 µs, the converter enters an ultra-low IQ sleep mode to prevent draining
+the input power supply. The input quiescent current (IQ) required by the LM5013 decreases to 10 µA in sleep
+mode, improving the light-load efficiency of the regulator. In this mode, all internal controller circuits are turned
+off to ensure very low current consumption by the device. Such low IQ renders the LM5013 as the best option to
+extend operating lifetime for off-battery applications. The FB comparator and internal bias rail are active to detect
+when the FB voltage drops below the internal reference VREF and the converter transitions out of sleep mode
+into active mode. There is a 9-µs wake-up delay from sleep to active states.
+16 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 17 =====
+www.ti.com
+LM5013
+SNVSCB3 – OCTOBER 2022
+9 Application and Implementation
+Note
+Information in the following applications sections is not part of the TI component specification,
+and TI does not warrant its accuracy or completeness. TI’s customers are responsible for
+determining suitability of components for their purposes, as well as validating and testing their design
+implementation to confirm system functionality.
+9.1 Application Information
+The LM5013 requires only a few external components to step down from a wide range of supply voltages
+to a fixed output voltage. Several features are integrated to meet system design requirements, including the
+following:
+• Precision enable
+• Input voltage UVLO
+• Internal soft start
+• Programmable switching frequency
+• A PGOOD indicator
+To expedite the process of designing with LM5013, a LM5013 design calculator is available on the product folder
+"tool" section. This calculator is complemented by an evaluation module for order, PSPICE models, as well as
+TI's WEBENCH® Power Designer.
+9.2 Typical Application
+Figure 9-1 shows the schematic for 48-V to 12-V conversion.
+U1
+VIN = 6 V...100 V
+VOUT = 12 V
+IOUT = 3.5 A
+CIN
+2 × 2.2 µF
+RRON
+100 k
+VIN
+SW
+LM5013
+EN/UVLO
+BST
+RON FB
+GND
+PGOOD
+CBST
+2.2 nF
+DSW
+LO
+H
+RA
+453 k
+CA
+3.3 nF
+CB
+56 pF
+RFB1
+453 k
+RFB2
+49.9 k
+COUT
+22 F
+Figure 9-1. Typical Application, VIN(nom) = 48 V, VOUT = 12 V, IOUT(max) = 3.5 A, fSW(nom) = 300 kHz
+Note
+This and subsequent design examples are provided herein to showcase the LM5013 converter
+in several different applications. Depending on the source impedance of the input supply bus, an
+electrolytic capacitor can be required at the input to ensure stability, particularly at low input voltage
+and high output current operating conditions. See the Power Supply Recommendations section for
+more details.
+9.2.1 Design Requirements
+The target full-load efficiency is 92% based on a nominal input voltage of 48 V and an output voltage of 12 V.
+The required input voltage range is 15 V to 100 V. The switching frequency is set by resistor RON at 300 kHz.
+The output voltage soft-start time is 3 ms. Refer to LM5013-Q1 EVM user's guide for more detail on component
+selection.
+Copyright © 2022 Texas Instruments Incorporated Submit Document Feedback 17
+Product Folder Links: LM5013
+===== page 18 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+9.2.2 Detailed Design Procedure
+9.2.2.1 Custom Design With WEBENCH® Tools
+Click here to create a custom design using the LM5013 device with the WEBENCH® Power Designer.
+1. 2. Start by entering the input voltage (VIN), output voltage (VOUT), and output current (IOUT) requirements.
+Optimize the design for key parameters such as efficiency, footprint, and cost using the optimizer dial.
+The WEBENCH Power Designer provides a customized schematic along with a list of materials with real-time
+pricing and component availability.
+In most cases, these actions are available:
+• Run electrical simulations to see important waveforms and circuit performance
+• Run thermal simulations to understand board thermal performance
+• Export customized schematic and layout into popular CAD formats
+• Print PDF reports for the design, and share the design with colleagues
+Get more information about WEBENCH tools at www.ti.com/WEBENCH.
+9.2.2.2 Switching Frequency (RRON)
+The switching frequency of the LM5013 is set by the on-time programming resistor placed at RON. As shown by
+Equation 7, a standard 100-kΩ, 1% resistor sets the switching frequency at 300 kHz.
+V (V) 2500
+ò
+:
+OUT
+RON
+R (k ) F (kHz)
+SW
+(7)
+Note that at very low duty cycles, the 50-ns minimum controllable on time of the high-side MOSFET, tON(min),
+limits the maximum switching frequency. In CCM, tON(min) limits the voltage conversion step-down ratio for a
+given switching frequency. Use Equation 8 to calculate the minimum controllable duty cycle.
+MIN ON(min) SW D t F ò
+(8)
+V
+IN(max)
+Ultimately, the choice of switching frequency for a given output voltage affects the available input voltage range,
+solution size, and efficiency. Use Equation 9 to calculate the maximum supply voltage for a given tON(min) before
+switching frequency reduction occurs.
+V
+OUT
+t F ò
+ON(min) SW
+(9)
+9.2.2.3 Buck Inductor (LO)
+Use Equation 10 and Equation 11 to calculate the inductor ripple current (assuming CCM operation) and peak
+inductor current, respectively.
+ß ' ò ®
+V V I 1
+OUT OUT
+L
+F L V
+SW O IN
+ò © (10)
+'
+I
+L
+2
+I I
+L(peak) OUT(max)
+(11)
+For most applications, choose an inductance such that the inductor ripple current, ΔIL, is between 30% and 50%
+of the rated load current at nominal input voltage. Use Equation 12 to calculate the inductance.
+18 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 19 =====
+www.ti.com
+LM5013
+SNVSCB3 – OCTOBER 2022
+ß
+V V L 1
+OUT OUT
+O
+ò ® ®
+F I V
+SW L IN(nom)
+ò' © (12)
+For applications in which the device must support input transients exceeding 72 V, select the inductor to be at
+least 22 μH, which ensures that excessive current rise does not occur in the power stage due to the potential
+large inductor current slew that can occur in an output short-circuit condition.
+Choosing a 22-μH inductor in this design results in 1.36-A peak-to-peak ripple current at a nominal input voltage
+of 48 V, equivalent to 39% of the 3.5-A rated load current. For designs which must operate up to the maximum
+input voltage at the full-rated load current of 3.5 A, the inductance needs to increase to ensure current limit
+(IPEAK current limit) is not hit.
+Check the inductor data sheet to make sure the saturation current of the inductor is well above the current
+limit setting of the LM5013. TI recommends a saturation current greater than 7 A. Ferrite-core inductors have
+relatively lower core losses and are preferred at high switching frequencies, but exhibit a hard saturation
+characteristic – the inductance collapses abruptly when the saturation current is exceeded. This collapse results
+in an abrupt increase in inductor ripple current, higher output voltage ripple, and reduced efficiency, and in turn
+compromising reliability. Note that inductor saturation current levels generally decrease as the core temperature
+increases.
+9.2.2.4 Schottky Diode (DSW)
+The breakdown voltage rating of the diode is preferred to be 25% higher than the maximum input voltage. In the
+target application, the power rating for the diode must exceed the maximum DC output current and support the
+peak current limit (IPEAK current limit) for best reliability in most applications.
+9.2.2.5 Output Capacitor (COUT)
+Select a ceramic output capacitor to limit the capacitive voltage ripple at the converter output, which is the
+sinusoidal ripple voltage that is generated from the triangular inductor current ripple flowing into and out of the
+capacitor. Select an output capacitance using Equation 13 to limit the voltage ripple component to 0.5% of the
+output voltage.
+'
+I
+L
+C
+OUT
+t
+8 F V
+ò ò
+SW OUT(ripple)
+(13)
+Substituting ΔIL(nom) of 1.36 A gives COUT greater than 10 μF. With voltage coefficients of ceramic capacitors
+taken in consideration, a 22-µF, 25-V rated capacitor with X7R dielectric is selected.
+9.2.2.6 Input Capacitor (CIN)
+An input capacitor is necessary to limit the input ripple voltage while providing AC current to the buck power
+stage at every switching cycle. To minimize the parasitic inductance in the switching loop, position the input
+capacitors as close as possible to the VIN and GND pins of the LM5013. The input capacitors conduct a
+square-wave current of peak-to-peak amplitude equal to the output current. The device follows that the resultant
+capacitive component of AC ripple voltage is a triangular waveform.
+Along with the ESR-related ripple component, use Equation 14 to calculate the peak-to-peak ripple voltage
+amplitude.
+I D 1 D
+ò ò
+OUT
+V I R
+ò
+IN(ripple) OUT ESR
+F C
+ò
+SW IN
+(14)
+Use Equation 15 to calculate the input capacitance required for a load current, based on an input voltage ripple
+specification (ΔVIN).
+Copyright © 2022 Texas Instruments Incorporated Submit Document Feedback 19
+Product Folder Links: LM5013
+===== page 20 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+C
+IN
+t
+I D 1 D
+ò ò
+F V I R
+SW IN(ripple) OUT ESR
+OUT
+ò ò
+(15)
+The recommended high-frequency input capacitance is 4.4 µF or higher. Ensure the input capacitor is a high-
+quality X7S or X7R ceramic capacitor with sufficient voltage rating for CIN. Based on the voltage coefficient of
+ceramic capacitors, choose a voltage rating preferably twice the maximum input voltage. Additionally, some bulk
+capacitance can be required for large input loop inductance or long wire harnesses used in the system. This
+capacitor provides parallel damping to the resonance associated with parasitic inductance of the supply lines
+and high-Q ceramics. See the Power Supply Recommendations section for more detail.
+9.2.2.7 Type 3 Ripple Network
+A Type 3 ripple generation network uses an RC filter consisting of RA and CA across SW and VOUT to generate
+a triangular ramp that is in phase with the inductor current. This triangular ramp is then AC-coupled into the
+feedback node using capacitor CB as shown in Figure 9-1. Type 3 ripple injection is suited for applications where
+low output voltage ripple is crucial.
+Use Equation 16 and Equation 17 to calculate RA and CA to provide the required ripple amplitude at the FB pin.
+10
+C
+t
+A
+F R R
+ò
+SW FB1 FB2
+(16)
+For the feedback resistor RFBT = 453 kΩ and RFBB = 49.9 kΩ values shown in Figure 9-1, Equation 16 dictates a
+minimum CA of 742 pF. In this design, a 3300-pF capacitance is chosen. This value is chosen to keep RA within
+practical limits between 100 kΩ and 1 MΩ when using Equation 17.
+Ra × Ca ≤
+VIN nom− VOUT × tON nom
+20mV (17)
+Based on CA set at 3.3 nF, RA is calculated to be 453 kΩ to provide a 20-mV ripple voltage at FB. The general
+recommendation for a Type 3 network is to calculate RA and CA to get 20 mV of ripple at typical operating
+conditions. A smaller RA can need to be used to operate below nominal 48-V input. Ensure 12 mV of FB ripple or
+more at the minimum input voltage design to ensure stability.
+While the amplitude of the generated ripple does not affect the output voltage ripple, it impacts the output
+regulation as it reflects as a DC error of approximately half the amplitude of the generated ripple. For example,
+a converter circuit with Type 3 network that generates a 40-mV ripple voltage at the feedback node has
+approximately 10-mV worse load regulation scaled up through the FB divider to VOUT than the same circuit that
+generates a 20-mV ripple at FB. Use Equation 18 to calculate the coupling capacitance, CB.
+t
+TR-settling
+C
+B
+t
+ò
+3 R (18)
+FB1
+where
+• tTR-settling is the desired load transient response settling time.
+CB calculates to 56 pF based on a 75-µs settling time. This value avoids excessive coupling capacitor discharge
+by the feedback resistors during sleep intervals when operating at light loads. To avoid capacitance fall-off with
+DC bias, use a C0G or NP0 dielectric capacitor for CB.
+20 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 21 =====
+www.ti.com
+9.2.3 Application Curves
+VOUT = 12 V RON = 102 kΩ LO = 22 μH
+Figure 9-2. Conversion Efficiency (Linear Scale)
+VOUT = 12 V RON = 102 kΩ LO = 22 μH
+Figure 9-4. Load and Line Regulation Performance
+VIN = 48 V VOUT = 12 V IOUT = 0 A
+Figure 9-6. No-Load Start-Up with EN/UVLO
+Copyright © 2022 Texas Instruments Incorporated LM5013
+SNVSCB3 – OCTOBER 2022
+VOUT = 12 V RON = 102 kΩ LO = 22 μH
+Figure 9-3. Conversion Efficiency (Linear Scale)
+VIN = 48 V VOUT = 12 V IOUT = 1.75-A to 3.5-A
+(Rise/fall time = 1 A/μS)
+Figure 9-5. Load Step Response
+VIN = 48 V VOUT = 12 V Load = 0 A to Short
+Figure 9-7. Short Circuit Applied
+Submit Document Feedback 21
+Product Folder Links: LM5013
+===== page 22 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+VIN = 48 V VOUT = 12 V Figure 9-8. Short-Circuit Recovery
+Load = 0 A to Short
+VIN = 48 V VOUT = 12 V IOUT = 200mA
+Figure 9-9. Light-load Switching
+Filter used for EMC scan. Additionally, regulator was
+housed in enclosed shield.
+VIN = 48 V VOUT = 12 V IOUT = 3.5 A
+Figure 9-10. Full-Load Switching
+Figure 9-11. Suggested EMC Filter for CISPR 25
+Class 5 Compliance
+VIN = 48 V VOUT = 12 V IOUT = 3.5 A
+Figure 9-12. CISPR 25 Class 5 Conducted Emissions Plot, 150 kHz to 110 MHz
+22 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 23 =====
+www.ti.com
+LM5013
+SNVSCB3 – OCTOBER 2022
+ò
+Kò
+9.3 Power Supply Recommendations
+The LM5013 buck converter is designed to operate from a wide input voltage range between 6 V and 100 V. In
+addition, the input supply must be capable of delivering the required input current to the fully-loaded regulator.
+Use Equation 19 to estimate the average input current.
+I
+V
+OUT
+IN V
+IN
+I
+OUT
+(19)
+where
+• η is the efficiency.
+If the converter is connected to an input supply through long wires or PCB traces with a large impedance,
+take special care to achieve stable performance. The parasitic inductance and resistance of the input cables
+can have an adverse effect on converter operation. The parasitic inductance in combination with the low-ESR
+ceramic input capacitors form an underdamped resonant circuit. This circuit can cause overvoltage transients
+at VIN each time the input supply is cycled ON and OFF. The parasitic resistance causes the input voltage to
+dip during a load transient. If the converter is operating close to the minimum input voltage, this dip can cause
+false UVLO fault triggering and a system reset, in addition to potential stability issues. The circuit can be damped
+with a "parallel damping network." For example, a 22-μF damping capacitor in series with a 1.4-Ω resistor
+connected to the VIN node, creates a parallel damped network, providing sufficient damping for a 8.2-μH input
+filter inductor and 4.4-μF ceramic input capacitance. Damping is not only needed for an input EMC filter, but also
+when the application utilizes a power harness, which can present a large input loop inductance. For example,
+two cables (one for VIN and one for GND), each one meter (approximately three feet) long with approximately
+1-mm diameter (18 AWG), placed 1 cm (approximately 0.4 inch) apart forms a rectangular loop resulting in about
+1.2 µH of inductance. The Input Filter Design for Switching Power Supplies application report provides more
+detail on this topic.
+An EMI input filter is often used in front of the regulator that, unless carefully designed, can lead to instability as
+well as some of the effects mentioned above. The Simple Success with Conducted EMI for DC-DC Converters
+application report provides helpful suggestions when designing an input filter for any switching regulator.
+9.4 Layout
+9.4.1 Layout Guidelines
+PCB layout is a critical portion of good power supply design. There are several paths that conduct high slew-rate
+currents or voltages that can interact with stray inductance or parasitic capacitance to generate noise and EMI or
+degrade the power supply performance.
+• To help eliminate these problems, bypass the VIN pin to GND with a low-ESR ceramic bypass capacitor with
+a high-quality dielectric. Place CIN as close as possible to the VIN and GND pins. Grounding for both the
+input and output capacitors must consist of localized top-side planes that connect to the GND pin and GND
+PAD.
+• Minimize the loop area formed by the input capacitor connections to the VIN and GND pins.
+• Place the inductor and Schottky diode close to the SW pin. Minimize the area of the SW trace or plane to
+prevent excessive capacitive coupling.
+• Place the Schottky diode anode pin in close proximity to input capacitor ground or return.
+• Tie the GND pin directly to the power pad under the device and to a heat-sinking PCB ground plane.
+• Use a ground plane in one of the middle layers as a noise shielding and heat dissipation path.
+• Have a single-point ground connection to the plane. Route the ground connections for the feedback, soft
+start, and enable components to the ground plane, which prevents any switched or load currents from flowing
+in analog ground traces. If not properly handled, poor grounding results in degraded load regulation or erratic
+output voltage ripple behavior.
+• Make VIN, VOUT, and ground bus connections as wide as possible, which reduces any voltage drops on the
+input or output paths of the converter and maximizes efficiency.
+Copyright © 2022 Texas Instruments Incorporated Submit Document Feedback 23
+Product Folder Links: LM5013
+===== page 24 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+• Minimize trace length to the FB pin. Place both feedback resistors, RFB1 and RFB2, close to the FB pin. Place
+CFF (if needed) directly in parallel with RFB1. If output setpoint accuracy at the load is important, connect the
+VOUT sense at the load. Route the VOUT sense path away from noisy nodes and preferably through a layer on
+the other side of a grounded shielding layer.
+• The RON pin is sensitive to noise. Thus, locate the RRON resistor as close as possible to the device and route
+with minimal lengths of trace. The parasitic capacitance from RON to GND must not exceed 20 pF.
+• Provide adequate heat sinking for the LM5013 to keep the junction temperature below 150°C. For operation
+at full rated load, the top-side ground plane is an important heat-dissipating area. Use an array of heat-
+sinking vias to connect the exposed pad to the PCB ground plane. If the PCB has multiple copper layers,
+these thermal vias must also be connected to inner layer heat-spreading ground planes.
+• Reference Layout Example.
+9.4.1.1 Compact PCB Layout for EMI Reduction
+Radiated EMI generated by high di/dt components relates to pulsing currents in switching converters. The larger
+area covered by the path of a pulsing current, the more electromagnetic emission is generated. The key to
+minimizing radiated EMI is to identify the pulsing current path and minimize the area of that path.
+Figure 9-13 denotes the critical switching loop of the buck converter power stage in terms of EMI. The
+topological architecture of a buck converter means that a particularly high di/dt current path exists in the loop
+comprising the input capacitor and the integrated MOSFET of the LM5013, and it becomes mandatory to reduce
+the parasitic inductance of this loop by minimizing the effective loop area.
+VIN
+2
+CIN
+LM5012
+High-side
+NMOS
+gate driver
+BST
+High
+di/dt
+loop
+Q1
+LO
+SW
+8
+VOUT
+CO
+D1
+GND
+1
+GND
+Figure 9-13. DC/DC Buck Converter With Power Stage Circuit Switching Loop
+The input capacitor provides the primary path for the high di/dt components of the current of the high-side
+MOSFET. Placing a ceramic capacitor as close as possible to the VIN and GND pins is the key to EMI reduction.
+Keep the trace connecting SW to the inductor as short as possible and just wide enough to carry the load
+current without excessive heating. Use short, thick traces or copper pours (shapes) for current conduction path
+to minimize parasitic resistance. Place the output capacitor close to the VOUT side of the inductor, and connect
+the return terminal of the capacitor to the GND pin and exposed PAD of the LM5013.
+9.4.1.2 Feedback Resistors
+Reduce noise sensitivity of the output voltage feedback path by placing the resistor divider close to the FB pin,
+rather than close to the load, which reduces the trace length of FB signal and noise coupling. The FB pin is the
+input to the feedback comparator, and as such, is a high impedance node sensitive to noise. The output node is
+a low impedance node, so the trace from VOUT to the resistor divider can be long if a short path is not available.
+24 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 25 =====
+www.ti.com
+LM5013
+SNVSCB3 – OCTOBER 2022
+Route the voltage sense trace from the load to the feedback resistor divider, keeping away from the SW node,
+the inductor, and VIN to avoid contaminating the feedback signal with switch noise, while also minimizing the
+trace length. This action is most important when high feedback resistances greater than 100 kΩ are used to set
+the output voltage. Also, route the voltage sense trace on a different layer from the inductor, SW node, and VIN
+so there is a ground plane that separates the feedback trace from the inductor and SW node copper polygon,
+which provides further shielding for the voltage feedback path from switching noise sources.
+9.4.2 Layout Example
+Figure 9-14 shows an example layout for the PCB top layer of a 2-layer board with essential components placed
+on the top side.
+Figure 9-14. LM5013 Layout Example
+9.4.2.1 Thermal Considerations
+As with any power conversion device, the LM5013 dissipates internal power while operating. The effect of
+this power dissipation is to raise the internal temperature of the converter above ambient. The internal die
+temperature (TJ) is a function of the following:
+• Ambient temperature
+• Power loss
+• Effective thermal resistance, RθJA, of the device
+• PCB combination
+The maximum internal die temperature for the LM5013 must be limited to 150°C, which establishes a limit on
+the maximum device power dissipation and, therefore, the load current. Equation 20 shows the relationships
+between the important parameters. Larger ambient temperatures (TA) and larger values of RθJA reduce the
+Copyright © 2022 Texas Instruments Incorporated Submit Document Feedback 25
+Product Folder Links: LM5013
+===== page 26 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+maximum available output current. The converter efficiency can be estimated by using the curves provided in
+this data sheet. Note that these curves include the power loss in the inductor. If the desired operating conditions
+cannot be found in one of the curves, then interpolation can be used to estimate the efficiency. Alternatively, the
+EVM can be adjusted to match the desired application requirements and the efficiency can be measured directly.
+The correct value of RθJA is more difficult to estimate. As stated in the Semiconductor and IC Package Thermal
+Metrics application report, the value of RθJA given in the Thermal Information is not valid for design purposes
+and must not be used to estimate the thermal performance of the application. The values reported in that table
+were measured under a specific set of conditions that are rarely obtained in an actual application. The data
+given for RθJC(bott) and ΨJT can be useful when determining thermal performance. See the Semiconductor and
+IC Package Thermal Metrics application report for more information and the resources given at the end of this
+section.
+T
+J
+T
+A
+ò
+K
+1
+Iò
+MAX
+OUT V
+R
+JA
+1
+K
+OUT
+T (20)
+where
+• η is efficiency.
+The effective RθJA is a critical parameter and depends on many factors such as the following:
+• Power dissipation
+• Air temperature or flow
+• PCB area
+• Copper heat-sink area
+• Number of thermal vias under the package
+• Adjacent component placement
+The LM5013 features a die attach paddle, or "thermal pad" (EP), to provide a place to solder down to the PCB
+heat-sinking copper, which provides a good heat conduction path from the regulator junction to the heat sink and
+must be properly soldered to the PCB heat sink copper. Typical examples of RΘJA can be found in Figure 9-15.
+The copper area given in the graph is for each layer. The top and bottom layers are 2-oz. copper each, while the
+inner layers are 1 oz. Remember that the data given in this graph is for illustration purposes only, and the actual
+performance in any given application depends on all of the previously mentioned factors.
+65
+60
+55
+50
+45
+RθJA (C/W)
+40
+35
+30
+25
+20
+15
+2L
+4L
+0 10 20 30 40 50 60 70 80 90 100 110
+Copper Area (cm2)
+Figure 9-15. Typical RΘJA vs Copper Area
+To continue with the design example, assume that the user has an ambient temperature of 70ºC and wishes
+to estimate the required copper area to keep the device junction temperature below 125ºC, at full load. From
+26 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 27 =====
+www.ti.com
+LM5013
+SNVSCB3 – OCTOBER 2022
+the curves in Application Curves, an efficiency of about 92% was found at an input voltage of 48 V with output
+of 12 V with 1.75-A load. The efficiency is somewhat less at high junction temperatures, so an efficiency of
+approximately 90% is assumed, which gives a total loss of approximately 2.3 W. Subtracting out the conduction
+loss alone for the inductor and catch diode, the user arrives at a device dissipation of approximately 1.54 W.
+With this information, the user can calculate the required RθJA of about 30ºC/W. Based on Figure 9-15, the
+required copper area is approximately 40 cm2 for a two-layer PCB.
+Engineering best judgment is to be used if using a lossy inductor, diode, or both, in the application, as their
+large losses can contribute to localized heating of the component, as well, the nearby regulator. As an example,
+biasing the Schottky diode (DSW) with 1.3-A continuous current (average current for 1.75-A load current) results
+in approximately 10°C rise in the case temperature of the regulator, which must be "buffered" for in the ambient
+temperature used in the previous calculation. For more details on these calculations, please see the PCB
+Thermal Design Tips for Automotive DC/DC Converters application note.
+The following resources can be used as a guide to optimal thermal PCB design and estimating RθJA for a given
+application environment:
+• Semiconductor and IC Package Thermal Metrics application report
+• AN-2020 Thermal Design By Insight, Not Hindsight application report
+• A Guide to Board Layout for Best Thermal Resistance for Exposed Pad Packages application report
+• Using New Thermal Metrics application report
+• PCB Thermal Design Tips for Automotive DC/DC Converters application report
+Copyright © 2022 Texas Instruments Incorporated Submit Document Feedback 27
+Product Folder Links: LM5013
+===== page 28 =====
+LM5013
+SNVSCB3 – OCTOBER 2022 www.ti.com
+10 Device and Documentation Support
+10.1 Device Support
+10.1.1 Third-Party Products Disclaimer
+TI'S PUBLICATION OF INFORMATION REGARDING THIRD-PARTY PRODUCTS OR SERVICES DOES NOT
+CONSTITUTE AN ENDORSEMENT REGARDING THE SUITABILITY OF SUCH PRODUCTS OR SERVICES
+OR A WARRANTY, REPRESENTATION OR ENDORSEMENT OF SUCH PRODUCTS OR SERVICES, EITHER
+ALONE OR IN COMBINATION WITH ANY TI PRODUCT OR SERVICE.
+10.1.2 Development Support
+• LM5013-Q1 Quickstart Calculator
+• LM5013-Q1 Simulation Models
+• TI Reference Design Library
+• Technical Articles:
+– Use a Low-quiescent-current Switcher for High-voltage Conversion
+– How a DC/DC Converter Package and Pinout Design Can Enhance Automotive EMI Performance
+10.1.2.1 Custom Design With WEBENCH® Tools
+Click here to create a custom design using the LM5013 device with the WEBENCH® Power Designer.
+1. 2. 3. Start by entering the input voltage (VIN), output voltage (VOUT), and output current (IOUT) requirements.
+Optimize the design for key parameters such as efficiency, footprint, and cost using the optimizer dial.
+Compare the generated design with other possible solutions from Texas Instruments.
+The WEBENCH Power Designer provides a customized schematic along with a list of materials with real-time
+pricing and component availability.
+In most cases, these actions are available:
+• Run electrical simulations to see important waveforms and circuit performance
+• Run thermal simulations to understand board thermal performance
+• Export customized schematic and layout into popular CAD formats
+• Print PDF reports for the design, and share the design with colleagues
+Get more information about WEBENCH tools at www.ti.com/WEBENCH.
+10.2 Documentation Support
+10.2.1 Related Documentation
+For related documentation see the following:
+• Texas Instruments, LM5012/3/4/3/4-Q1EVM-041 EVM user's guide
+• Texas Instruments, Selecting an Ideal Ripple Generation Network for Your COT Buck Converter application
+report
+• Texas Instruments, Valuing Wide VIN, Low-EMI Synchronous Buck Circuits for Cost-Effective, Demanding
+Applications white paper
+• Texas Instruments, An Overview of Conducted EMI Specifications for Power Supplies white paper
+• Texas Instruments, An Overview of Radiated EMI Specifications for Power Supplies white paper
+• Texas Instruments, 24-V AC Power Stage with Wide VIN Converter and Battery Gauge for Smart Thermostat
+design guide
+• Texas Instruments, Accurate Gauging and 50-μA Standby Current, 13S, 48-V Li-ion Battery Pack Reference
+design guide
+• Texas Instruments, AN-2162: Simple Success with Conducted EMI from DC/DC Converters application report
+• Texas Instruments, Automotive Cranking Simulator user's guide
+• Texas Instruments, Powering Drones with a Wide VIN DC/DC Converter application report
+• Texas Instruments, Using New Thermal Metrics application report
+• Texas Instruments, Semiconductor and IC Package Thermal Metrics application report
+28 Submit Document Feedback Copyright © 2022 Texas Instruments Incorporated
+Product Folder Links: LM5013
+===== page 29 =====
+www.ti.com
+LM5013
+SNVSCB3 – OCTOBER 2022
+10.3 Receiving Notification of Documentation Updates
+To receive notification of documentation updates, navigate to the device product folder on ti.com. Click on
+Subscribe to updates to register and receive a weekly digest of any product information that has changed. For
+change details, review the revision history included in any revised document.
+10.4 Support Resources
+TI E2E™ support forums are an engineer's go-to source for fast, verified answers and design help — straight
+from the experts. Search existing answers or ask your own question to get the quick design help you need.
+Linked content is provided "AS IS" by the respective contributors. They do not constitute TI specifications and do
+not necessarily reflect TI's views; see TI's Terms of Use.
+10.5 Trademarks
+PowerPAD™ and TI E2E™ are trademarks of Texas Instruments.
+WEBENCH® is a registered trademark of Texas Instruments.
+All trademarks are the property of their respective owners.
+10.6 Electrostatic Discharge Caution
+This integrated circuit can be damaged by ESD. Texas Instruments recommends that all integrated circuits be handled
+with appropriate precautions. Failure to observe proper handling and installation procedures can cause damage.
+ESD damage can range from subtle performance degradation to complete device failure. Precision integrated circuits may
+be more susceptible to damage because very small parametric changes could cause the device not to meet its published
+specifications.
+10.7 Glossary
+TI Glossary This glossary lists and explains terms, acronyms, and definitions.
+11 Mechanical, Packaging, and Orderable Information
+The following pages include mechanical packaging and orderable information. This information is the most
+current data available for the designated devices. This data is subject to change without notice and revision of
+this document. For browser-based versions of this data sheet, refer to the left-hand navigation.
+Copyright © 2022 Texas Instruments Incorporated Submit Document Feedback 29
+Product Folder Links: LM5013
+===== page 30 =====
+PACKAGE OPTION ADDENDUM
+www.ti.com 9-Nov-2025
+PACKAGING INFORMATION
+Orderable part number Status
+(1)
+Material type
+(2)
+Package | Pins Package qty | Carrier RoHS
+(3)
+Lead finish/
+Ball material
+(4)
+MSL rating/
+Peak reflow
+(5)
+Op temp (°C) Part marking
+(6)
+LM5013DDAR Active Production SO PowerPAD
+(DDA) | 8
+2500 | LARGE T&R Yes NIPDAU | NIPDAUAG Level-2-260C-1 YEAR -40 to 150 L5013C
+LM5013DDAR.A Active Production SO PowerPAD
+(DDA) | 8
+2500 | LARGE T&R Yes NIPDAU Level-2-260C-1 YEAR -40 to 150 L5013C
+(1) Status: For more details on status, see our product life cycle.
+(2) Material type: When designated, preproduction parts are prototypes/experimental devices, and are not yet approved or released for full production. Testing and final process, including without limitation quality assurance,
+reliability performance testing, and/or process qualification, may not yet be complete, and this item is subject to further changes or possible discontinuation. If available for ordering, purchases will be subject to an additional
+waiver at checkout, and are intended for early internal evaluation purposes only. These items are sold without warranties of any kind.
+(3) RoHS values: Yes, No, RoHS Exempt. See the TI RoHS Statement for additional information and value definition.
+(4) Lead finish/Ball material: column width.
+Parts may have multiple material finish options. Finish options are separated by a vertical ruled line. Lead finish/Ball material values may wrap to two lines if the finish value exceeds the maximum
+(5) MSL rating/Peak reflow: The moisture sensitivity level ratings and peak solder (reflow) temperatures. In the event that a part has multiple moisture sensitivity ratings, only the lowest level per JEDEC standards is shown.
+Refer to the shipping label for the actual reflow temperature that will be used to mount the part to the printed circuit board.
+(6) Part marking: There may be an additional marking, which relates to the logo, the lot trace code information, or the environmental category of the part.
+Multiple part markings will be inside parentheses. Only one part marking contained in parentheses and separated by a "~" will appear on a part. If a line is indented then it is a continuation of the previous line and the two
+combined represent the entire part marking for that device.
+Important Information and Disclaimer:The information provided on this page represents TI's knowledge and belief as of the date that it is provided. TI bases its knowledge and belief on information provided by third parties, and
+makes no representation or warranty as to the accuracy of such information. Efforts are underway to better integrate information from third parties. TI has taken and continues to take reasonable steps to provide representative
+and accurate information but may not have conducted destructive testing or chemical analysis on incoming materials and chemicals. TI and TI suppliers consider certain information to be proprietary, and thus CAS numbers
+and other limited information may not be available for release.
+In no event shall TI's liability arising out of such information exceed the total purchase price of the TI part(s) at issue in this document sold by TI to Customer on an annual basis.
+OTHER QUALIFIED VERSIONS OF LM5013 :
+Addendum-Page 1
+===== page 31 =====
+PACKAGE OPTION ADDENDUM
+www.ti.com 9-Nov-2025
+•Automotive : LM5013-Q1
+NOTE: Qualified Version Definitions:
+•Automotive - Q100 devices qualified for high-reliability automotive applications targeting zero defects
+Addendum-Page 2
+===== page 32 =====
+
+===== page 33 =====
+
+===== page 34 =====
+
+===== page 35 =====
+DDA0008B
+PACKAGE OUTLINE
+PowerPAD TM
+SOIC - 1.7 mm max height
+SCALE 2.400
+PLASTIC SMALL OUTLINE
+A
+6.2
+5.8 TYP
+PIN 1 ID
+AREA
+C
+SEATING PLANE
+0.1 C
+6X 1.27
+1 8
+5.0
+4.8
+NOTE 3
+2X
+3.81
+4X (0 -10 )
+4
+5
+8X 0.51
+0.31
+B 4.0
+3.8
+NOTE 4
+1.7 MAX
+0.25 C A B
+SEE DETAIL A
+4
+0.25
+0.10 TYP
+EXPOSED
+THERMAL PAD
+3.4
+2.8
+9
+1
+5
+8
+NOTES:
+2.71
+2.11
+0.25
+GAGE PLANE
+0 - 8
+0.15
+0.00
+1.27
+0.40
+DETAIL A
+TYPICAL
+4214849/B 09/2025
+PowerPAD is a trademark of Texas Instruments.
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+3. This dimension does not include mold flash, protrusions, or gate burrs. Mold flash, protrusions, or gate burrs shall not
+exceed 0.15 mm per side.
+4. This dimension does not include interlead flash. Interlead flash shall not exceed 0.25 mm per side.
+5. Reference JEDEC registration MS-012.
+www.ti.com
+===== page 36 =====
+DDA0008B
+EXAMPLE BOARD LAYOUT
+PowerPAD TM
+SOIC - 1.7 mm max height
+PLASTIC SMALL OUTLINE
+(2.95)
+NOTE 9
+(2.71)
+SOLDER MASK
+OPENING
+SOLDER MASK
+DEFINED PAD
+SEE DETAILS
+8X (1.55)
+8X (0.6)
+SYMM
+1
+8
+9
+(1.3)
+TYP
+(3.4)
+SOLDER MASK
+OPENING
+(4.9)
+NOTE 9
+6X (1.27)
+(R0.05) TYP
+( 0.2) TYP
+VIA
+4 5
+SYMM
+METAL COVERED
+BY SOLDER MASK
+(1.3) TYP
+0.07 MIN
+ALL AROUND
+SOLDER MASK
+OPENING
+(5.4)
+LAND PATTERN EXAMPLE
+SCALE:10X
+0.07 MAX
+ALL AROUND
+METAL
+NON SOLDER MASK
+DEFINED
+SOLDER MASK METAL UNDER
+OPENING
+SOLDER MASK
+SOLDER MASK
+DEFINED
+SOLDER MASK DETAILS
+PADS 1-8
+4214849/B 09/2025
+NOTES: (continued)
+6. 7. 8. Publication IPC-7351 may have alternate designs.
+Solder mask tolerances between and around signal pads can vary based on board fabrication site.
+This package is designed to be soldered to a thermal pad on the board. For more information, see Texas Instruments literature
+numbers SLMA002 (www.ti.com/lit/slma002) and SLMA004 (www.ti.com/lit/slma004).
+9. Size of metal pad may vary due to creepage requirement.
+10. Vias are optional depending on application, refer to device data sheet. If any vias are implemented, refer to their locations shown
+on this view. It is recommended that vias under paste be filled, plugged or tented.
+www.ti.com
+===== page 37 =====
+DDA0008B
+EXAMPLE STENCIL DESIGN
+PowerPAD TM
+SOIC - 1.7 mm max height
+PLASTIC SMALL OUTLINE
+(2.71)
+BASED ON
+0.125 THICK
+STENCIL
+8X (1.55)
+(R0.05) TYP
+1
+8
+8X (0.6)
+SYMM
+9
+(3.4)
+BASED ON
+0.125 THICK
+STENCIL
+6X (1.27)
+METAL COVERED
+BY SOLDER MASK
+4 5
+SYMM
+(5.4)
+SOLDER PASTE EXAMPLE
+EXPOSED PAD
+100% PRINTED SOLDER COVERAGE BY AREA
+SCALE:10X
+SEE TABLE FOR
+DIFFERENT OPENINGS
+FOR OTHER STENCIL
+THICKNESSES
+STENCIL
+THICKNESS
+SOLDER STENCIL
+OPENING
+0.1
+3.03 X 3.80
+0.125
+2.71 X 3.40 (SHOWN)
+0.150
+2.47 X 3.10
+0.175
+2.29 X 2.87
+4214849/B 09/2025
+NOTES: (continued)
+11. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+design recommendations.
+12. Board assembly site may have different recommendations for stencil design.
+www.ti.com
+===== page 38 =====
+IMPORTANT NOTICE AND DISCLAIMER
+TI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATASHEETS), DESIGN RESOURCES (INCLUDING REFERENCE
+DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES “AS IS”
+AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY
+IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD
+PARTY INTELLECTUAL PROPERTY RIGHTS.
+These resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate
+TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable
+standards, and any other safety, security, regulatory or other requirements.
+These resources are subject to change without notice. TI grants you permission to use these resources only for development of an
+application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license
+is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you fully
+indemnify TI and its representatives against any claims, damages, costs, losses, and liabilities arising out of your use of these resources.
+TI’s products are provided subject to TI’s Terms of Sale, TI’s General Quality Guidelines, or other applicable terms available either on
+ti.com or provided in conjunction with such TI products. TI’s provision of these resources does not expand or otherwise alter TI’s applicable
+warranties or warranty disclaimers for TI products. Unless TI explicitly designates a product as custom or customer-specified, TI products
+are standard, catalog, general purpose devices.
+TI objects to and rejects any additional or different terms you may propose.
+IMPORTANT NOTICE
+Copyright © 2026, Texas Instruments Incorporated
+Last updated 10/2025

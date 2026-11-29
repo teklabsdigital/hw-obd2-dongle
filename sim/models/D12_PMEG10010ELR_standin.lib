@@ -1,0 +1,17 @@
+* D12 Nexperia PMEG10010ELR (100 V, 1 A low-leakage Schottky, CFP3): stand-in model, written for BR-02-51.
+* Pins of the model: anode, cathode (symbol pin 2 is the anode, pin 1 the cathode; D12 pin 1 is on VIN).
+* Figures and where they come from (datasheets/D12_PMEG10010ELR.pdf, product data sheet 1 January 2023):
+*   N 1.19, IS 7.9n: fitted through two 25 C typical points, VF 0.29 V at 0.1 mA (Fig. 4 p6, curve (5),
+*   read from graph) and VF 505 mV at 0.1 A (Table 7 p5, typ): 0.212 V over three decades.
+*   RS 0.137: fitted so that VF is 710 mV at 1 A (Table 7 p5, typ); the model then gives about 0.62 V at
+*   0.5 A (typ 640 mV, max 710 mV) and 0.52 V at 0.1 A (max 565 mV).
+*   BV 101, IBV 1m: V(BR)R minimum 100 V at IR = 1 mA (Table 7 p5); 1 V above it so that the reverse
+*   current at VR = 100 V stays under its 150 nA maximum (Table 7 p5), as the table asks of both.
+*   CJO 117p, VJ 0.5, M 0.47: fitted to Cd 70, 42 and 28 pF at 1, 4 and 10 V (Table 7 p5, typ; within 1 %);
+*   about 117 pF at 0 V against about 110 pF read from Fig. 6 p6.
+*   No TT: trr is 3.7 ns typ (Table 7 p5), immaterial at the time steps of these runs.
+* What it leaves out: temperature (the 25 C curve only: Fig. 4 shows VF falling as Tj rises); the rise of
+* the reverse current with VR (Fig. 5: about 4 nA at 10 V to 40 nA at 100 V typ, 25 C; the model gives
+* about IS, 8 nA, at every VR, and none of the 85 C or 125 C leakage); any maximum VF below 0.1 A (the
+* data sheet gives typical curves only there); self-heating and surge ratings.
+.model PMEG10010ELR_SI D(IS=7.9n N=1.19 RS=0.137 BV=101 IBV=1m CJO=117p VJ=0.5 M=0.47)

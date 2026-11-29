@@ -1,0 +1,16 @@
+Stock and prices for L2 and its candidates, read 2026-11-27 (BR-02-36) from the data each page embeds, fetched with curl (no browser identity).
+Pages: https://www.lcsc.com/product-detail/<C-number>.html and https://jlcpcb.com/partdetail/<C-number>
+Parsed by a scratch script (not kept); the lines below are its output, unedited except for this header.
+LCSC lines: C-number | MPN | maker | package | stock | price ladder qty:USD | LCSC description
+JLCPCB lines: price ladder qty range:USD; library type (expand = extended part); overseasStockCount; canPresaleNumber
+
+== LCSC ==
+C668452 | LQH3NPN4R7MJRL | muRata | SMD,3x3mm | stock 1310 | 5:0.2386 50:0.1886 150:0.1672 500:0.1405 2000:0.1286 4000:0.1215 |
+C7510675 | LQH3NPZ4R7MJRL | muRata | 1212 | stock 3380 | 5:0.1945 50:0.1531 150:0.1354 500:0.1132 2000:0.1034 4000:0.0975 |
+C527613 | LQH3NPZ4R7MMEL | muRata | SMD,3x3mm | stock 5315 | 5:0.2306 50:0.1831 150:0.1627 500:0.1373 2000:0.1260 4000:0.1192 | 1.7A 4.7uH ±20% 100mΩ 1.3A SMD,3x3mm Fixed Inductors RoHS
+C404496 | VLS3012HBX-4R7M | TDK | SMD,3x3mm | stock 2900 | 5:0.1552 50:0.1254 150:0.1104 500:0.0992 2000:0.0886 4000:0.0841 |  (rejected: commercial grade, TDK catalog cautions against transportation equipment)
+
+== JLCPCB ==
+C668452 LQH3NPN4R7MJRL Murata Electronics | library expand | overseasStockCount 1312 | canPresaleNumber 1306 | 1-49:0.236 50-149:0.1866 150-499:0.1655 500-1999:0.139 2000-3999:0.1272 4000+:0.1202
+C7510675 LQH3NPZ4R7MJRL Murata Electronics | library expand | overseasStockCount 3380 | canPresaleNumber 3373 | 1-49:0.1938 50-149:0.1526 150-499:0.1349 500-1999:0.1128 2000-3999:0.103 4000+:0.0971
+C527613 LQH3NPZ4R7MMEL Murata Electronics | library expand | overseasStockCount 5318 | canPresaleNumber 5122 | 1-49:0.2298 50-149:0.1825 150-499:0.1622 500-1999:0.1369 2000-3999:0.1256 4000+:0.1189

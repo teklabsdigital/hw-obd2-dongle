@@ -1,0 +1,9 @@
+
+===== page 1 =====
+[The PDF has no text layer (tools/pdftext.swift: 20 characters). Transcribed by hand by BR-02-37 on 2026-11-27 from a page render at scale 2; the right edge of the drawing falls outside the render; check against the PDF.]
+DRAWING No.: M52-040023VXX45 (Harwin). NOT TO SCALE.
+Pitch 1.27 +/-0.10; length 1.27 x total No. of contacts +/-0.50; first to last pin (1.27 x total No. of contacts - 1) +/-0.30.
+Body width 2.54; body height 2.54 +/-0.10; pin above body 4.00; pin tail below body 2.30; pin 0.46 square typ.
+ORDER CODE: M52-040023VXX45; XX = total No. of contacts: 03, 04, 05, 07, 10, 11, 15, 20, 25. FINISH: gold flash over nickel.
+Stamp: OBSOLETE M52-040023V1545 C/N 20827 (the 15-way only).
+Notes: 1 all dimensions and notes marked * are critical and must be (cut off); 2 maximum permissible out of square of pin to moulding to be (cut off); 3 contact leg variation on complete assembly not to exceed 0.(cut off); 4 all tolerances are +/-0.20 unless otherwise stated.

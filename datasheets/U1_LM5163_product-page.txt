@@ -1,0 +1,403 @@
+Source: https://www.ti.com/product/LM5163
+Fetched: 2026-11-27 (HTML tags removed by a script; page text only)
+
+LM5163 data sheet, product information and support | TI.com
+Home
+Power management
+parametric-filter
+Amplifiers
+parametric-filter
+Audio, haptics & piezo
+parametric-filter
+Battery management ICs
+parametric-filter
+Clocks & timing
+parametric-filter
+Data converters
+parametric-filter
+Die & wafer services
+parametric-filter
+DLP products
+parametric-filter
+Interface
+parametric-filter
+Isolation
+parametric-filter
+Logic & voltage translation
+parametric-filter
+Microcontrollers (MCUs) & processors
+parametric-filter
+Motor drivers
+parametric-filter
+Passive and discrete
+parametric-filter
+Power management
+parametric-filter
+RF & microwave
+parametric-filter
+Sensors
+parametric-filter
+Switches & multiplexers
+parametric-filter
+Wireless connectivity
+DC/DC switching regulators
+parametric-filter
+AC/DC switching regulators
+parametric-filter
+DC/DC power modules
+parametric-filter
+DC/DC switching regulators
+parametric-filter
+DDR memory power ICs
+parametric-filter
+Gate drivers
+parametric-filter
+High-side switches & controllers
+parametric-filter
+LCD & OLED display power & drivers
+parametric-filter
+LED drivers
+parametric-filter
+Linear & low-dropout (LDO) regulators
+parametric-filter
+Load switches
+parametric-filter
+Low-side switches
+parametric-filter
+MOSFETs
+parametric-filter
+Multi-channel ICs (PMICs)
+parametric-filter
+Other power management
+parametric-filter
+Power over Ethernet (PoE) ICs
+parametric-filter
+Power protection switches & controllers
+parametric-filter
+Power stages
+parametric-filter
+Sequencers
+parametric-filter
+Solid-state relays
+parametric-filter
+Supervisor & reset ICs
+parametric-filter
+Voltage references
+DC/DC converters
+parametric-filter
+DC/DC controllers
+parametric-filter
+DC/DC converters
+Home
+Power management
+DC/DC switching regulators
+DC/DC converters
+LM5163
+ACTIVE
+100-V input, 0.5-A synchronous buck DC/DC converter with ultra-low IQ
+Order now
+Data sheet
+document-pdfAcrobat
+LM5163 100V Input, 0.5A Synchronous Buck DC/DC Converter With Ultra-low IQ datasheet (Rev. A)
+PDF
+|
+HTML
+LM5163
+ACTIVE
+Data sheet
+Order now
+Product details
+Rating
+Catalog
+Topology
+Buck
+Iout (max) (A)
+0.5
+Vin (max) (V)
+100
+Vin (min) (V)
+6
+Vout (max) (V)
+90
+Vout (min) (V)
+1.2
+Switch current limit (typ) (A)
+0.5
+Features
+Enable, Light Load Efficiency, Over Current Protection, Power good, Soft Start Fixed, Synchronous Rectification
+Control mode
+Constant on-time (COT)
+Operating temperature range (°C)
+-40 to 150
+Iq (typ) (A)
+0.0000105
+Duty cycle (max) (%)
+99
+TI functional safety category
+Functional Safety-Capable
+Sector
+Robotics, Test & measurement
+Rating
+Catalog
+Topology
+Buck
+Iout (max) (A)
+0.5
+Vin (max) (V)
+100
+Vin (min) (V)
+6
+Vout (max) (V)
+90
+Vout (min) (V)
+1.2
+Switch current limit (typ) (A)
+0.5
+Features
+Enable, Light Load Efficiency, Over Current Protection, Power good, Soft Start Fixed, Synchronous Rectification
+Control mode
+Constant on-time (COT)
+Operating temperature range (°C)
+-40 to 150
+Iq (typ) (A)
+0.0000105
+Duty cycle (max) (%)
+99
+TI functional safety category
+Functional Safety-Capable
+Sector
+Robotics, Test & measurement
+HSOIC (DDA)
+8
+29.4 mm² (4.9 mm × 6 mm)
+Designed for reliable and rugged applications
+Wide input voltage range of 6V to 100V
+Junction temperature range: –40°C to +150°C
+Fixed 3ms internal soft-start timer
+Peak and valley current-limit protection
+Input UVLO and thermal shutdown protection
+Optimized for ultra-low EMI requirements
+Meets CISPR 25 class 5 standard
+Suited for scalable Industrial power supplies and battery packs
+Low minimum on- and off-times of 50ns
+Adjustable switching frequency up to 1MHz
+Diode emulation for high light-load efficiency
+10.5µA no-load input quiescent current
+3µA shutdown quiescent current
+Integration reduces design size and cost
+COT mode control
+architecture
+Integrated 0.725Ω NFET
+buck switch
+Integrated 0.34Ω NFET
+synchronous rectifier eliminates external Schottky diode
+1.2V internal voltage
+reference
+No loop compensation
+components
+Internal VCC bias
+regulator and boot diode
+Open-drain power good
+indicator
+8-pin SOIC package with
+PowerPAD™
+Create a custom regulator design using
+WEBENCH power designer
+Designed for reliable and rugged applications
+Wide input voltage range of 6V to 100V
+Junction temperature range: –40°C to +150°C
+Fixed 3ms internal soft-start timer
+Peak and valley current-limit protection
+Input UVLO and thermal shutdown protection
+Optimized for ultra-low EMI requirements
+Meets CISPR 25 class 5 standard
+Suited for scalable Industrial power supplies and battery packs
+Low minimum on- and off-times of 50ns
+Adjustable switching frequency up to 1MHz
+Diode emulation for high light-load efficiency
+10.5µA no-load input quiescent current
+3µA shutdown quiescent current
+Integration reduces design size and cost
+COT mode control
+architecture
+Integrated 0.725Ω NFET
+buck switch
+Integrated 0.34Ω NFET
+synchronous rectifier eliminates external Schottky diode
+1.2V internal voltage
+reference
+No loop compensation
+components
+Internal VCC bias
+regulator and boot diode
+Open-drain power good
+indicator
+8-pin SOIC package with
+PowerPAD™
+Create a custom regulator design using
+WEBENCH power designer
+The LM5163 synchronous buck converter is designed to regulate over a wide
+input voltage range, minimizing the need for external surge suppression components.
+A minimum controllable on-time of 50ns facilitates large step-down conversion
+ratios, enabling the direct step-down from a 48V nominal input to low-voltage rails
+for reduced system complexity and solution cost. The LM5163 operates during input voltage dips
+as low as 6V, at nearly 100% duty cycle if needed, making the device an excellent
+choice for wide input supply
+range industrial and high cell count battery pack applications.
+With integrated high-side and low-side
+power MOSFETs, the LM5163 delivers up to 0.5A of output current.
+A constant on-time (COT) control architecture provides nearly constant switching
+frequency with excellent load and line transient response. Additional features of
+the LM5163 include ultra-low IQ and
+diode emulation mode operation for high light-load efficiency, innovative peak and
+valley overcurrent protection, integrated VCC bias supply and bootstrap diode,
+precision enable and input UVLO, and thermal shutdown protection with automatic
+recovery. An open-drain PGOOD indicator provides sequencing, fault reporting, and
+output voltage monitoring.
+The LM5163 is available in a
+thermally-enhanced, 8-pin SO PowerPAD™ package. The
+device 1.27mm pin pitch provides adequate spacing for high-voltage
+applications.
+The LM5163 synchronous buck converter is designed to regulate over a wide
+input voltage range, minimizing the need for external surge suppression components.
+A minimum controllable on-time of 50ns facilitates large step-down conversion
+ratios, enabling the direct step-down from a 48V nominal input to low-voltage rails
+for reduced system complexity and solution cost. The LM5163 operates during input voltage dips
+as low as 6V, at nearly 100% duty cycle if needed, making the device an excellent
+choice for wide input supply
+range industrial and high cell count battery pack applications.
+With integrated high-side and low-side
+power MOSFETs, the LM5163 delivers up to 0.5A of output current.
+A constant on-time (COT) control architecture provides nearly constant switching
+frequency with excellent load and line transient response. Additional features of
+the LM5163 include ultra-low IQ and
+diode emulation mode operation for high light-load efficiency, innovative peak and
+valley overcurrent protection, integrated VCC bias supply and bootstrap diode,
+precision enable and input UVLO, and thermal shutdown protection with automatic
+recovery. An open-drain PGOOD indicator provides sequencing, fault reporting, and
+output voltage monitoring.
+The LM5163 is available in a
+thermally-enhanced, 8-pin SO PowerPAD™ package. The
+device 1.27mm pin pitch provides adequate spacing for high-voltage
+applications.
+filter
+Find other DC/DC converters
+Download
+View video with transcript
+Video
+Similar products you might be interested in
+open-in-new
+Compare alternates
+Same functionality with different pin-out to the compared device.
+LMR38010
+ACTIVE
+SIMPLE SWITCHER® 80-V, 1.0-A, 2.2-MHz step-down converter with 40-µA IQ
+Higher output current capability.
+Technical documentation
+No results found. Please clear your search and try again.
+View all 9
+Top documentation
+Type
+Title
+Format options
+Date
+*
+Data sheet
+LM5163 100V Input, 0.5A Synchronous Buck DC/DC Converter With Ultra-low IQ datasheet (Rev. A)
+PDF
+|
+HTML
+Apr 23, 2024
+Technical article
+Power to the pedal: Achieving longer-lasting 13S, 48-V lithium-ion battery packs f (Rev. A)
+PDF
+|
+HTML
+May 16, 2024
+Functional safety information
+LM5163 Functional Safety, FIT Rate, Failure Mode Distribution and Pin FMA
+PDF
+|
+HTML
+Feb 3, 2022
+Selection guide
+Buck Converter Quick Reference Guide (Rev. B)
+Apr 8, 2021
+Technical article
+Fast and furious: designing longer-lasting 16S-17S Li-ion battery packs for e-moto
+PDF
+|
+HTML
+Nov 21, 2019
+Application note
+Stability Analysis and Design of COT Type-3 Ripple Circuit
+Mar 20, 2019
+Application note
+DC/DC Buck Converters With Ultra-Low IQ for Industrial Battery-Pack Applications
+Feb 20, 2019
+Application brief
+IC Package Features Lead to Higher Reliability in Automotive Systems
+Feb 20, 2019
+Application brief
+Powering Drones With a Wide VIN DC-DC Converter (Rev. A)
+Feb 5, 2019
+Design & development
+For additional terms or required resources, click any title below to view the detail page where available.
+Evaluation board
+LM5164-Q1EVM
+— Synchronous step-down converter evaluation module
+The LM5164-Q1 evaluation module (EVM) is a fully assembled and tested circuit for evaluating the LM5164-Q1, 300-kHz synchronous step-down converter. The LM5164-Q1EVM operates at very low quiescent current and delivers exceptional efficiency with minimum number of external components.
+User guide:
+PDF
+Supported products & hardware
+In stock
+Limit:
+Log in to order
+lock
+Log in to view inventory
+??asset.out-of-stock-ti_en_US??
+Not available
+Calculation tool
+LM5163-LM5164DESIGN-CALC
+— LM5163 and LM5164 converter quickstart design tool
+Welcome to the LM5163 and LM5164 Quickstart Design Tool. This standalone tool facilitates and assists the power supply engineer with design of a DC/DC buck converter based on the LM5163 and LM5164 low I
+Q
+synchronous buck DC/DC regulator. As such, the user can expeditiously arrive at an optimized (...)
+Supported products & hardware
+Download
+Reference design
+PMP23329
+— Bidirectional 10s-16s battery pack reference design with Arm® Cortex® M0+ processor
+This reference design measures high cell voltage accuracy for 10s to 16s LiFePO4 battery packs. The reference design consists of a high accuracy battery monitor protector, a gas gauge, a secondary protection device and an M0 to help program and communicate with the other devices. The design (...)
+Supported products & hardware
+Reference design
+TIDA-010208
+— 10s-16s battery pack reference design with accurate cell measurement and high-side MOSFET control
+This reference design is a low standby and ship-mode current consumption and high cell voltage accuracy 10s–16s Lithium-ion (Li-ion), LiFePO4 battery pack design. It monitors each cell voltage, pack current, cell and MOSFET temperature with high accuracy and protects the Li-ion, LiFePO4 (...)
+Supported products & hardware
+Reference design
+TIDA-010216
+— 16s battery pack reference design with low-side MOSFET control for large capacity applications
+This reference design is a low standby and ship-mode current consumption and high cell voltage accuracy 16s Lithium-ion (Li-ion) LiFePO4 battery pack. The design monitors each cell voltage, pack current, cell and MOSFET temperature with high accuracy and protects the Li-ion and LiFePO4 battery (...)
+Supported products & hardware
+Package
+Pins
+CAD symbols, footprints & 3D models
+HSOIC (DDA)
+8
+Ultra Librarian
+TI's Standard Terms and Conditions for Evaluation Items apply.
+Ordering & quality
+Recommended products may have parameters, evaluation modules or reference designs related to this TI product.
+Support & training
+TI E2E™ forums with technical support from TI engineers
+View all forum topics
+Content is provided "as is" by TI and community contributors and does not constitute TI specifications. See
+terms of use
+.
+If you have questions about quality, packaging or ordering TI products, see
+TI support
+. ​​​​​​​​​​​​​​
+Video series
+View all videos
+Videos

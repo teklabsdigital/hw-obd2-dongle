@@ -1,0 +1,395 @@
+
+===== page 1 =====
+ESP32-C5
+Espressif Product Packaging Information
+===== page 2 =====
+Table of contents
+Table of contents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . i
+1 ESP32-C5 Chip Packaging Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+1.1 Chip Silk Marking . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+1.2 Chip Packing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+1.3 Dry Packing Requirement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+2 ESP32-C5 Module Packaging Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+2.1 Module Silk Marking . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+2.2 Module Packing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+2.3 Dry Packing Requirement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+3 Disclaimer and Copyright Notice . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+i
+===== page 3 =====
+1 ESP32-C5 Chip Packaging Information
+This document summarizes the packaging requirements of Espressif’s ESP32-C5 series of products, including the
+product silk marking, dry-packing requirements, and product packing.
+1 ESP32-C5 Chip Packaging Information
+This document summarizes the packaging requirements of Espressif’s ESP32-C5 series of chips, including the chip
+silk marking, dry-packing requirements, and chip product packing.
+1.1 Chip Silk Marking
+Espressif chip silk marking provides information such as chip name, flash size, and operating temperature.
+Marking Convention
+Fig. 1: Chip Silk Marking Diagram
+• Pin 1: Position of Pin 1.
+• Espressif Logo: Company logo.
+• Product Name: Specifies the chip name.
+• Product Specification is a code that indicates:
+–Operating temperature:
+∗ N = Up to 85 °C
+∗ H = Up to 105 °C
+–(Optional) Flash and PSRAM configuration:
+∗ F = In-package flash
+∗ R = In-package PSRAM
+–(Optional) Voltage level and interface:
+∗ No letter = 3.3 V Quad SPI
+∗ V = 1.8 V Octal SPI
+Espressif Systems 1
+Submit Document Feedback
+Release master
+===== page 4 =====
+1 ESP32-C5 Chip Packaging Information
+∗ W = 1.8 V Hex SPI
+– (Optional) Flash or PSRAM size.
+Examples:
+–HR8:
+The chip supports up to 105 °C operating temperature, and includes in-package 3.3 V
+Quad SPI PSRAM (8 MB).
+–HF4:
+The chip supports up to 105 °C operating temperature, and includes in-package 3.3 V
+Quad SPI flash (4 MB).
+–NF8R2LA:
+The chip supports up to 85 °C operating temperature, and includes in-package 3.3 V Quad
+SPI flash (8 MB) and PSRAM (2 MB).
+Note: The suffix “LA”(e.g., ESP32-C5NF8R2LA) indicates LGA revision A.
+• Manufacturing Code: Identifies the chip revision. For details, see ESP32-C5 Series SoC Errata.
+Table 1: Chip Revision Identification by Chip Marking
+Chip Revision Manufacturing Code
+v0.0 X A XX
+v0.1 X B XX
+v1.0 X C XX
+v1.2 X D XX
+• Espressif Tracking Information: Identifies the chip lot number.
+1.2 Chip Packing
+Espressif chips are packed on tape and reel. Then the reel is packed in an aluminum moisture barrier bag (MBB) in
+vacuum state to protect chips from absorbing moisture during transportation and storage. At last, the MBB is packed
+into a pizza box.
+Fig. 2: Espressif Product Packing Method
+Note: The figure(s) above is for illustration purposes only. Actual product may vary.
+Espressif Systems 2
+Submit Document Feedback
+Release master
+===== page 5 =====
+1 ESP32-C5 Chip Packaging Information
+Tape
+This section introduces the dimensions of the carrier tape.
+Table 2: Carrier Tape Dimensions (Unit: mm)
+Package Carrier Width (W) Cavity Pitch (P 1) Cavity Width (A
+0)
+6 * 6 16.0 ± 0.30 12.0 ± 0.10 6.30 ± 0.10 Note: The surface resistance of the carrier tape is 10 4 ~ 10 11 ohms.
+Pin1 Location
+Fig. 3: Pin 1 Orientation of Chips in Carrier Tape
+Reel
+This section introduces the dimensions of the reel.
+Espressif Systems 3
+Submit Document Feedback
+Cavity Length (B
+0)
+6.30 ± 0.10
+Release master
+===== page 6 =====
+1 ESP32-C5 Chip Packaging Information
+Table 3: Reel Dimensions
+Package Reel Size Quantity Per Reel
+6 * 6 13’’ 3,000
+Note: The surface resistance of the carrier tape is 10 4 ~ 10 11 ohms.
+Pizza Box
+Inside of the pizza box of typical Espressif chips, together with the tape and reel, product label and dry-packing
+related items are also packed.
+This section describes the product label. For information about dry packing related items, please go to Section Dry
+Packing Requirement.
+Note: Espressif has updated the product label style starting from 2026. For details, please refer to PCN202600201.
+During the transition period, the same product you receive may carry either of two label styles (Style 1 (New) or Style
+2 (Legacy)). Please note that this is purely an update to label layout and a few field names—product specifications
+and quality remain unchanged.
+Espressif Systems 4
+Submit Document Feedback
+Release master
+===== page 7 =====
+1 ESP32-C5 Chip Packaging Information
+Fig. 4: Espressif Chip Label—Style 1 (New, from 2026)
+Fig. 5: Espressif Chip Label—Style 2 (Legacy)
+The field descriptions below are based on Style 1 (New); Style 2 (Legacy) is identical except for the country infor-
+mation (see COA and COD below).
+• ESPRESSIF logo: Company logo and name
+• CPN: Espressif part number, e.g. ESP32-D0WDQ6
+• MPN: Manufactured part number (internal use)
+• LOT1: Number of mother lot
+• LOT2: Number of combined lot
+• QTY1: Quantity of mother lot
+• QTY2: Quantity of combined lot
+• D/C 1: Assembly date code for LOT1
+Espressif Systems 5
+Submit Document Feedback
+Release master
+===== page 8 =====
+1 ESP32-C5 Chip Packaging Information
+• D/C 2: Assembly date code for LOT2
+• Test ID: Test information
+• DATE: Packing date, MM-DD-YYYY, DATE“03-29-2016”stands for Mar 29th in 2016
+• COA: Country of Assembly. On Style 2 (Legacy), this field is shown as Origin (e.g. Origin: • COD: Country of Diffusion. Not present on Style 2 (Legacy).
+CHINA).
+1.3 Dry Packing Requirement
+All Espressif chips’moisture sensitivity level (MSL) is 3, thus must be dry-packed.
+Dry packing usually consists of desiccant material, a humidity-indicator card (HIC), as well as a Moisture Sensitivity
+Caution Label sealed with the populated reel inside a moisture barrier bag (MBB).
+Fig. 6: Moisture Sensitivity Caution Label
+Espressif Systems 6
+Submit Document Feedback
+Release master
+===== page 9 =====
+2 ESP32-C5 Module Packaging Information
+Fig. 7: Humidity-indicator Card
+Fig. 8: Desiccant
+Note: The figure(s) above is for illustration purposes only. Actual product may vary.
+The floor life (the allowable period of time, after removal from a moisture barrier bag, dry storage or dry bake and
+before the reflow soldering process) is shown in the table below.
+Level Floor life (out of bag) at factory ambient ≤ 30℃/60% RH, or as stated
+3 168 hours
+Products require bake, before mounting, if:
+• The humidity-indicator card reads > 10%, when reading at 23 ± 5℃;
+• Or the period of time after removal from a moisture barrier bag or dry storage or dry bake and before
+the reflow soldering process is larger than the value listed in table above.
+If baking is required, make sure that the products are taken out of the tape, and IPC/JEDEC J-STD-033 is followed
+during the bake procedure.
+2 ESP32-C5 Module Packaging Information
+This document summarizes the packaging requirements of Espressif’s ESP32-C5 series of modules, including the
+module silk marking, dry-packing requirements, and module product packing.
+Espressif Systems 7
+Submit Document Feedback
+Release master
+===== page 10 =====
+2 ESP32-C5 Module Packaging Information
+2.1 Module Silk Marking
+Espressif module silk marking provides information such as module name, flash size, and operating temperature.
+Marking Convention
+Fig. 9: Module Silk Marking Diagram
+• Company Logo: ESPRESSIF logo.
+• Module Name: Espressif module name.
+• Certification ID: Indicates the certification this module has passed.
+• Company Name: Espressif Systems (Shanghai) Co., Ltd (in Chinese).
+• Specification Identifier: See Specification Identifier Convention below.
+• Data Matrix: See Data Matrix Convention below.
+Specification Identifier Convention The Specification Identifier is defined by Espressif to indicate the product
+status, operating temperature, and the memory inside Espressif modules.
+Espressif Systems 8
+Submit Document Feedback
+Release master
+===== page 11 =====
+2 ESP32-C5 Module Packaging Information
+Fig. 10: Module Specification Identifier Diagram
+•Product Status (2 characters):
+– XX or MN: mass production
+– Others: NPI product
+See details in the Note below.
+•Temperature (1 character):
+– N: 85 °C/65 °C
+– H: 105 °C
+•Flash Size (1 character or 2 characters):
+– 2: 2 MB
+– 4: 4 MB
+– 8: 8 MB
+– 16: 16 MB
+– 32: 32 MB
+•PSRAM (1 character):
+– R: PSRAM inside
+•PSRAM Size (1 character):
+– 2: 2 MB
+– 8: 8 MB
+•Reserved:
+– 2 characters: for customized product
+– 0 character: mass production product
+Note:
+Product Status:
+• XX is used for products launched earlier;
+• MN is commonly used for newly launched products or products with new chip revisions launched. For
+example, M0, M1 or MA, MB⋯
+.
+• Examples of other possible codes can be E1, D2, and P3, indicating this is an NPI product under devel-
+opment or in trail run.
+Note:
+Espressif Systems 9
+Submit Document Feedback
+Release master
+===== page 12 =====
+2 ESP32-C5 Module Packaging Information
+The PSRAM and PSRAM Size fields only exist if this module comes with PSRAM. For example,
+• XXN4: indicates the module comes with 4 MB flash and no PSRAM.
+• XXN4R2: indicates the module comes with 4 MB flash and 2 MB PSRAM.
+Data Matrix Convention convention for this code is described below:
+Scanning the Data Matrix on Espressif modules returns you an 18-character code. The
+Character (from left to right) Description
+Character 1 and Character 2 Reserved for Espressif use
+Character 3 to Character 6 The production Date Code (YYWW), indicating the WW week of YYYY year
+Character 7 to Character 18 Module MAC ID
+2.2 Module Packing
+Espressif modules are packed on tape and reel. Then the reel is packed in an aluminum moisture barrier bag (MBB)
+in vacuum state to protect modules from absorbing moisture during transportation and storage. At last, the MBB is
+packed into a pizza box.
+Fig. 11: Espressif Product Packing Method
+Note: The figure(s) above is for illustration purposes only. Actual product may vary.
+Tape
+This section introduces the dimensions of the carrier tape.
+Espressif Systems 10
+Submit Document Feedback
+Release master
+===== page 13 =====
+2 ESP32-C5 Module Packaging Information
+Carrier Tape Dimensions
+Carrier Tape Width (W) Sprocket Hole Width (s) Sprocket Hole Pitch (P
+Cavity Pitch (P)
+0)
+44.0 40.4 4.0 24.0
+Cavity Dimensions
+Cavity Width (A 0) Cavity Length (B 0) Cavity Depth (K 0)
+MW + 0.5 ML + 0.5 MH + 0.5
+Note: (MH).
+The cavity dimensions may differ from different module width (MW), module length (ML) and module height
+Note: Dimensions in the above tables are in millimeters (mm), with tolerances of ±0.2 mm.
+Note: The surface resistance of the carrier tape is 10 4 ~ 10 11 ohms.
+Module Placement and Tape Direction
+This section introduces the module placement position in the carrier tape and the tape pull-out direction.
+Espressif Systems 11
+Submit Document Feedback
+Release master
+===== page 14 =====
+2 ESP32-C5 Module Packaging Information
+Note: Please refer to the expanded view on the right for module placement orientation in the carrier tape. The
+module’s silk marking text direction should be parallel to the pull-out direction.
+Reel
+This section introduces the dimensions of the reel.
+Table 4: Reel Dimensions
+Reel Size Outer Diameter (D) Inner Diameter (d) Reel Width (W) Quantity Per Reel
+13’’ 330 mm 100 mm 44 mm 650
+Note: The figure(s) above is for illustration purposes only. Actual product may vary.
+Espressif Systems 12
+Submit Document Feedback
+Release master
+===== page 15 =====
+2 ESP32-C5 Module Packaging Information
+Note: The surface resistance of the carrier tape is 10 4 ~ 10 11 ohms.
+Pizza Box
+Inside of the pizza box of typical Espressif modules, together with the tape and reel, product label and dry-packing
+related items are also packed.
+This section describes the product label. For information about dry packing related items, please go to Section Dry
+Packing Requirement.
+Note: Espressif has updated the product label style starting from 2026. For details, please refer to PCN202600201.
+During the transition period, the same product you receive may carry either of two label styles (Style 1 (New) or Style
+2 (Legacy)). Please note that this is purely an update to label layout and a few field names—product specifications
+and quality remain unchanged.
+Fig. 12: Espressif Module Label—Style 1 (New, from 2026)
+• PW Number: Espressif’s order number at the module manufacturers.
+• Product Name: Module name.
+• Part Number: Espressif’s MPN (internal use).
+Espressif Systems 13
+Submit Document Feedback
+Release master
+===== page 16 =====
+2 ESP32-C5 Module Packaging Information
+• Quantity: The quantity of modules per package.
+•Firmware: Indicates the firmware version flashed to the modules:
+–No firmware:
+∗ FW Ver: N/A
+∗ FW P/N: N/A
+∗ MBM NO: Specification Identifier, see Section Specification Identifier Convention.
+–With firmware:
+∗ FW Ver: Firmware version
+∗ FW P/N: Firmware code
+∗ MBM NO: Specification Identifier, see Section Specification Identifier Convention.
+• COA (Country of Assembly): CHINA/VIETNAM.
+• COD (Country of Diffusion): Fixed value, always displays TAIWAN, CHINA.
+• Seal Date: Date of packing.
+• Lot Number: Used internally by Espressif for tracking production.
+• OQC: Indicates the QC inspection is passed.
+•QR code: Scanning this QR code returns you production information including:
+– Product name
+– Product number
+– Lot number
+– Quantity
+– Production number
+– Espressif internal code
+Fig. 13: Espressif Module Label—Style 2 (Legacy)
+Espressif Systems 14
+Submit Document Feedback
+Release master
+===== page 17 =====
+2 ESP32-C5 Module Packaging Information
+• PW Number: Espressif’s order number at the module manufacturers.
+• Product Name: Module name.
+• Product Number: Espressif’s MPN (internal use).
+• Quantity: The quantity of modules per package.
+•Firmware Version: Indicates the firmware version flashed to the modules:
+–No firmware:
+∗ IDF: N/A
+∗ AT: N/A
+∗ FW P/N: N/A
+∗ MBM NO: Specification Identifier, see Section Specification Identifier Convention.
+–Espressif default firmware:
+∗ IDF: IDF version
+∗ AT: AT version
+∗ FW P/N: firmware code
+∗ MBM NO: Specification Identifier, see Section Specification Identifier Convention.
+–Customized firmware:
+∗ IDF: Customized firmware version
+∗ AT: N/A
+∗ FW P/N: firmware code
+∗ MBM NO: Specification Identifier, see Section Specification Identifier Convention.
+• Country of Origin: MADE IN CHINA.
+• Seal Date: Date of packing.
+• Lot Number: Used internally by Espressif for tracking production.
+• OQC: Indicates the QC inspection is passed.
+•QR code: Scanning this QR code returns you production information including:
+– Product name
+– Product number
+– Lot number
+– Quantity
+– Production number
+– Espressif internal code
+2.3 Dry Packing Requirement
+All Espressif modules’moisture sensitivity level (MSL) is 3, thus must be dry-packed.
+Dry packing usually consists of desiccant material, a humidity-indicator card (HIC), as well as a Moisture Sensitivity
+Caution Label sealed with the populated reel inside a moisture barrier bag (MBB).
+Espressif Systems 15
+Submit Document Feedback
+Release master
+===== page 18 =====
+2 ESP32-C5 Module Packaging Information
+Fig. 14: Moisture Sensitivity Caution Label
+Fig. 15: Humidity-indicator Card
+Espressif Systems 16
+Submit Document Feedback
+Release master
+===== page 19 =====
+3 Disclaimer and Copyright Notice
+Fig. 16: Desiccant
+Note: The figure(s) above is for illustration purposes only. Actual product may vary.
+The floor life (the allowable period of time, after removal from a moisture barrier bag, dry storage or dry bake and
+before the reflow soldering process) is shown in the table below.
+Level Floor life (out of bag) at factory ambient ≤ 30℃/60% RH, or as stated
+3 168 hours
+Products require bake, before mounting, if:
+• The humidity-indicator card reads > 10%, when reading at 23 ± 5℃;
+• Or the period of time after removal from a moisture barrier bag or dry storage or dry bake and before
+the reflow soldering process is larger than the value listed in table above.
+If baking is required, make sure that the products are taken out of the tape, and IPC/JEDEC J-STD-033 is followed
+during the bake procedure.
+3 Disclaimer and Copyright Notice
+Information in this document, including URL references, is subject to change without notice.
+All third party’s information in this document is provided as is with no warranties to its authenticity and accuracy.
+No warranty is provided to this document for its merchantability, non-infringement, fitness for any particular purpose,
+nor does any warranty otherwise arising out of any proposal, specification or sample.
+All liability, including liability for infringement of any proprietary rights, relating to use of information in this doc-
+ument is disclaimed. No licenses express or implied, by estoppel or otherwise, to any intellectual property rights are
+granted herein.
+The Wi-Fi Alliance Member logo is a trademark of the Wi-Fi Alliance. The Bluetooth logo is a registered trademark
+of Bluetooth SIG.
+All trade names, trademarks and registered trademarks mentioned in this document are property of their respective
+owners, and are hereby acknowledged.
+Espressif Systems 17
+Submit Document Feedback
+Release master

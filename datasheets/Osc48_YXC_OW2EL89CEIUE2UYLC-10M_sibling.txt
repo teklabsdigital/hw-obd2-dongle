@@ -1,0 +1,169 @@
+
+===== page 1 =====
+深圳扬兴科技有限公司
+产 品 规 格 书
+SPECIFICATION
+产品名称 石英晶体振荡器 QUARTZ CRYSTAL OSCILLATOR
+YSO510TP
+产品系列
+OW2EL89CEIUE2UYLC-10M
+料 号
+TCXO-3225-10MHZ-3.3V- ±1PPM
+参数描
+述
+页 次 共5页
+确 认 签 章
+客 户
+客户物料号
+/
+机种
+型号
+批 准 审 核 检 验
+扬 兴 签 核
+制 定 审 核 批 准
+周 冰 莹
+深圳扬兴科技有限公司
+Shenzhen YangXing Technology Co., Ltd.
+地址：深圳市龙华区民治街道民塘路385号汇德大厦1号楼19层
+ADDRESS: 19th Floor, 1st Huide Building, Mintang Rd No.385, Longhua District, Shenzhen
+TEL：0755-28444777
+WEB: http://www.yxc.hk
+第 1 页 共 5 页
+===== page 2 =====
+REV.
+版本
+Description of Revision History
+修改内容
+Date
+日期
+Engineer
+工程师
+Reviewer
+审核
+V.0 新制作 2024/07/21 周冰莹 黄月华
+第 2 页 共 5 页
+===== page 3 =====
+MHz Range Crystal Unit a
+Product Name 系列型号a
+Product Number / Ordering Code 产品料号
+YSO510TP
+YSO510TP 10.00000 MHz 3.3V ±1PPM
+OW2EL89CEIUE2UYLC-10M
+1. Specifications (characteristics)（规格参数）
+Parameter
+（电气参数）
+Symbol Min.
+（最小值）
+Typ.
+（典型值）
+Max.
+（最大值）
+Unit
+（单位）
+Nominal frequency（标称频率）
+f
+_
+nom - 10 - MHz
+Supply voltage
+（工作电压）
+Vdd - 3.3 - V
+Frequency tolerance at 25ºC
+(@25±2℃, after 2 times reflow soldering,
+Ref. to nominal frequency )
+（常温频差）
+f
+_
+tol -2 - 2 x 10-6
+Stability Over Temperature
+(Ref. to f = (fmax-fmin)/2 )
+（温度稳定性）
+fo
+Tc _
+-1 - 1 x 10-6
+Frequency stability vs. supply voltage - -0.3 - +0.3 x 10-6
+Frequency stability vs. load variation - -0.3 - +0.3 x 10-6
+Output type
+（输出方式）
+- Clipped Sine Wave
+Standard output Load
+fo
+（输出负载）
+_
+load 10KΩ//10pF
+Output Voltage Level (peak to peak) - 0.8 V p-p(min.)
+Duty cycle
+（占空比）
+- 45 - 55 %
+Operating temperature
+（工作温度）
+T
+use _
+-40 - 85 ºC
+Storage temperature
+（储存温度）
+T
+_
+stg -55 - 125 ºC
+Current consumption
+（功耗）
+lcc - - 2 mA
+Frequency Aging（老化率）
+f
+_
+age -1.0 - +1.0 ppm
+2. External dimensions（外观尺寸）(Unit: mm)
+3 4
+2 1
+Pad Function Symbol
+1 Ground GND
+2 Ground GND
+3 Output OUT
+4 Supply Voltage VDD
+第 3 页 共 5 页
+===== page 4 =====
+3. Taping Specification（载带规格）(Unit: mm)
+Size A B C D E F SMD-3225 180±2.0 8.0±0.3 3.40±0.1 2.70±0.1 4.0±0.1 1.40±0.1 3000 pcs per reel
+4. Reflow profile（回流焊）
+(A)→Preheating area : 150~200°C, 60~120sec.
+(B)→Heating area : 217°C, 60~150sec.
+(C)→Peak temperature : 255~260°C, 30sec. Max.
+Ramp-up rate (217→260°C) : 3°C/sec. Max.
+Ramp-down rate (260→217°C) : 6°C/sec. Max.
+Time 25°C→260°C : 480sec. Max.
+Moisture Sensitivity Level : Level1
+第 4 页 共 5 页
+G H
+61.0±1.0 9.5±0.5
+===== page 5 =====
+5. Notice（注意）
+包装 PACKING
+包装方式应符合运输和装卸要求，特殊包装须经双方认可。
+Packing must prevent damage during transportation and handing. Specific method will be settled by mutual Agreement.
+对环境影响 INFLUENCE TO ENVIRONMENT
+本产品在生产过程中不使用 ODS Ⅰ，对臭氧层无破坏.
+This product doesn’t use the class Ⅰ ODS at any of production process.
+生产厂家 MANUFACTURER
+公司名称：深圳扬兴科技有限公司
+Shenzhen YangXing Technology Co., Ltd.
+其它 OTHERS
+1.如果您对本公司产品规格书有疑问或书中未列出，请与我方联系，协商解决及改进。
+If you have some doubt or unknowing about this specification, Please contact us for settlement or development.
+2.我们按照产品规格书要求保证晶体品质，若客户要求具体数据，我们可提供。
+We guarantee that quartz crystal unit satisfies this specification, If you need the data, we will provide it.
+3.如需应用于超声波环境下，请与我们联系。
+For application in ultrasonic environment, please contact us.
+4.变更与联络（MODIFY AND CONTACT）
+本产品在设计、工艺、材料、生产厂所、关键设备、操作人员等影响产品质量的因素有变更时，应事先提供更改后的
+产品并经过质量认可后，方可大批量供货。
+When the quality is changed due to the changes of the design, technology, material, manufacture place, main equipment and
+workers, we will first supply the modified products and obtain approval from you, then start to supply mass production.
+5.售前售后服务（AFTER SALE SERVICE）
+若在生产过程中遇到不良品，本公司负责调换，并及时提交不良品的分析及改进措施报告经认可。
+If the defection product was found in the production process, we will exchange and provide the improving measures
+in time.
+此规格书仅供参考。若有需要，请与我方索要正式承认书作为物料承认及质量判定依据。
+This specification is for reference only. If needed, please request a formal letter of acknowledgment from our side to serve
+as the basis for material acknowledgment and quality judgment.
+6. Contact us（联系我们）
+www.yxc.hk
+第 5 页 共 5 页

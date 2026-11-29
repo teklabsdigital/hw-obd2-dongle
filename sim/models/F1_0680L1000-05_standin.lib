@@ -1,0 +1,18 @@
+* F1 Bel Fuse 0680L1000-05 (1 A slow blow, 2410): stand-in model, written for BR-02-46.
+* Pins: 1 2 (the symbol's pins 1 and 2; a fuse has no polarity).
+* What it holds:
+*   R1 0.175 ohm, the typical cold resistance (datasheets/F1alt_0680L_Bel.pdf, Electrical
+*   Specifications p2, DS-1173: "Typical Cold Resistance (ohms) 0.175"; only a typical is printed).
+*   Vs, a 0 V source that senses the fuse current.
+*   Node q: v(q) in volts equals the running integral of i^2 dt in A2s (Bq into a 1 F capacitor),
+*   to compare with "Melting I2T <10ms (A2 Sec) 1.3" (DS-1175).
+* What it leaves out: melting and opening (the element never opens here); the rise of resistance
+* as the element heats; arcing and interrupting behaviour; inductance of the part; any spread of the
+* cold resistance (no tolerance is printed). Bel publishes no simulation model (DS-1189).
+.subckt F0680L1000_SI 1 2
+Vs 1 a 0
+R1 a 2 0.175
+Bq 0 q I = i(Vs) * i(Vs)
+Cq q 0 1
+Rq q 0 1e15
+.ends F0680L1000_SI

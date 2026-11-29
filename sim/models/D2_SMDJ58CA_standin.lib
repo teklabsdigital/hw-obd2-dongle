@@ -1,0 +1,26 @@
+* D2 MDD SMDJ58CA (3000 W bidirectional TVS, SMC): stand-in model, written for BR-02-46.
+* Pins: A1 A2 (symbol pins 1 and 2; bidirectional, no polarity: DS-972).
+* Figures and where they come from (datasheets/D2_SMDJ58CA_MDD.pdf):
+*   Two diodes back to back, cathodes joined. Current one way runs forward through one diode and in
+*   breakdown through the other.
+*   BV 70.4 V at IBV 1 mA, plus the forward drop of the other diode (about 0.54 V): about 71 V at
+*   1 mA, the top of "Breakdown Voltage VBR (Volts) @ IT MIN 64.40 MAX 71.20 ... IT (mA) 1"
+*   (Electrical Characteristics p2, DS-984). The top end is taken so the clamp is the highest the
+*   datasheet allows (cautious for the parts behind D2).
+*   RS 0.34 ohm in each diode: chosen so that the clamp is about 93.3 V at 32.1 A, inside
+*   "Maximum Clamping Voltage VC @ Ipp (V) 93.6 ... Maximum Peak Pulse Current Ipp (A) 32.1" (DS-985).
+*   IS 1e-12, N 1: assumed (from memory); they set only the forward drop of the conducting diode.
+*   Node e: v(e) in volts equals the energy taken by D2 in joules (the integral of v i dt).
+* What it leaves out: the low end of VBR (64.4 V: a part that clamps earlier); the reverse leakage
+* (maximum 1 uA at 58 V, DS-986); junction capacitance (Figure 4, DS-991, not read); temperature
+* (Figure 2 pulse derating, DS-989, not read); heating and failure; the pulse power rating curve
+* (Figure 1, DS-988, not read).
+.subckt SMDJ58CA_SI A1 A2
+Vs A1 x 0
+Da x m DTVS58_SI
+Db A2 m DTVS58_SI
+Be 0 e I = v(A1,A2) * i(Vs)
+Ce e 0 1
+Re e 0 1e15
+.model DTVS58_SI D(IS=1e-12 N=1 RS=0.34 BV=70.4 IBV=1m)
+.ends SMDJ58CA_SI

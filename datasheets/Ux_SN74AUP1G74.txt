@@ -1,0 +1,1903 @@
+
+===== page 1 =====
+Product
+Folder
+Sample &
+Buy
+Technical
+Documents
+Tools &
+Software
+Support &
+Community
+SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015
+SN74AUP1G74 Low-Power Single Positive-Edge-Triggered D-Type Flip-Flop
+With Clear and Preset
+1 Features 2 Applications
+1
+• Available in the Texas Instruments NanoStar™ • Servers
+Package • LED Displays
+• Low Static-Power Consumption: • Network Switches
+ICC = 0.9 μA Maximum • Telecom Infrastructure
+• Low Dynamic-Power Consumption: • Motor Drivers
+Cpd = 5.5 pF Typical at 3.3 V
+• I/O Expanders
+• Low Input Capacitance: Ci = 1.5 pF Typical
+• Low Noise – Overshoot and Undershoot 3 Description
+< 10% of VCC The AUP family is TI's premier solution to the
+• Ioff Supports Partial-Power-Down Mode Operation industry's low-power needs in battery-powered
+• Schmitt-Trigger Action Allows Slow Input portable applications. This family ensures a very low
+static- and dynamic-power consumption across the
+Transition and Better Switching Noise Immunity at entire VCC range of 0.8 V to 3.6 V, resulting in
+the Input increased battery life. This product also maintains
+(Vhys = 250 mV Typical at 3.3 V) excellent signal integrity (see the very low undershoot
+• Wide Operating VCC Range of 0.8 V to 3.6 V and overshoot characteristics shown in Figure 6).
+• Optimized for 3.3-V Operation
+Device Information(1)
+• 3.6-V I/O Tolerant to Support Mixed-Mode Signal
+Operation
+• tpd = 5 ns Maximum at 3.3 V
+• Suitable for Point-to-Point Applications • Latch-Up Performance Exceeds 100 mA Per
+JESD 78, Class II
+• ESD Performance Tested Per JESD 22
+– 2000-V Human-Body Model (A114-B, Class II) – 1000-V Charged-Device Model (C101)
+AUP – The Lowest-Power Family
+6
+CLR
+CLK
+PART NUMBER PACKAGE BODY SIZE (NOM)
+SN74AUP1G74YFP DSBGA (8) 1.56 mm × 0.76 mm
+SN74AUP1G74YZP SN74AUP1G74DCU DSBGA (8) VSSOP (8) 1.86 mm × 0.89 mm
+2.30 mm × 2.00 mm
+SN74AUP1G74DQE X2SON (8) 1.40 mm × 1.00 mm
+SN74AUP1G74RSE UQFN (8) 1.50 mm × 1.50 mm
+(1) For all available packages, see the orderable addendum at
+the end of the data sheet.
+1
+C
+C
+C
+3
+TG
+5
+C
+C
+C
+Q
+Q
+C
+2
+D
+TG
+TG
+TG
+C
+C
+C
+7
+PRE
+1
+An IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications,
+intellectual property matters and other important disclaimers. PRODUCTION DATA.
+===== page 2 =====
+SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015 www.ti.com
+Table of Contents
+1 Features.................................................................. 1
+2 Applications........................................................... 1
+3 Description............................................................. 1
+4 Revision History..................................................... 2
+5 Pin Configuration and Functions......................... 3
+6 Specifications......................................................... 4
+6.1 Absolute Maximum Ratings ..................................... 4
+6.2 ESD Ratings ............................................................ 4
+6.3 Recommended Operating Conditions ...................... 4
+6.4 Thermal Information.................................................. 5
+6.5 Electrical Characteristics, TA = 25°C ........................ 5
+6.6 Electrical Characteristics, TA = –40°C to +85°C ....... 6
+6.7 Timing Requirements................................................ 7
+6.8 Switching Characteristics, CL = 5 pF ........................ 8
+6.9 Switching Characteristics, CL = 10 pF ...................... 9
+6.10 Switching Characteristics, CL = 15 pF .................. 10
+6.11 Switching Characteristics, CL = 30 pF .................. 11
+6.12 Operating Characteristics...................................... 12
+6.13 Typical Characteristics.......................................... 12
+7 Parameter Measurement Information............... 13
+7.1 Propagation Delays, Setup and Hold Times, and
+Pulse Width)............................................................. 13
+7.2 Enable and Disable Times...................................... 14
+8 Detailed Description............................................ 15
+8.1 Overview ................................................................. 15
+8.2 Functional Block Diagram ....................................... 15
+8.3 Feature Description................................................. 15
+8.4 Device Functional Modes........................................ 15
+9 Application and Implementation........................ 16
+9.1 Application Information .......................................... 16
+9.2 Typical Power Button Circuit .................................. 16
+10 Power Supply Recommendations..................... 17
+11 Layout................................................................... 17
+11.1 Layout Guidelines ................................................. 17
+11.2 Layout Example .................................................... 17
+12 Device and Documentation Support................. 18
+12.1 Documentation Support ........................................ 18
+12.2 Community Resources.......................................... 18
+12.3 Trademarks........................................................... 18
+12.4 Electrostatic Discharge Caution............................ 18
+12.5 Glossary................................................................ 18
+13 Mechanical, Packaging, and Orderable
+Information........................................................... 18
+4 Revision History
+NOTE: Page numbers for previous revisions may differ from page numbers in the current version.
+Changes from Revision C (March 2010) to Revision D Page
+• Added Pin Configuration and Functions section, ESD Ratings table, Feature Description section, Device Functional
+Modes, Application and Implementation section, Power Supply Recommendations section, Layout section, Device
+and Documentation Support section, and Mechanical, Packaging, and Orderable Information section .............................. 1
+2 Submit Documentation Feedback Copyright © 2006–2015, Texas Instruments Incorporated
+Product Folder Links: SN74AUP1G74
+===== page 3 =====
+www.ti.com SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015
+CLK
+D
+Q
+GND
+1 8
+2 7
+3 6
+4 5
+VCC
+PRE
+PRE
+5 Pin Configuration and Functions
+DCU Package DQE Package
+8-Pin VSSOP
+Top View
+8-Pin X2SON
+Top View
+V
+CC
+CLR
+CLK
+D
+Q
+GND
+1 8
+2 7
+3 6
+4 5
+CLR
+Q
+Q
+YFP or YZP Package
+RSE Package 8-Pin DSBGA
+8-Pin UQFN Top View
+Top View
+VCC
+CLK
+A1 A2
+1 8
+D
+B1 B2
+2 7
+CLK
+Q
+GND
+C1 C2
+3 6
+D1 D2
+4 5
+VCC
+PRE
+CLR
+Q
+D
+Q
+PRE 8
+1 7
+CLR
+2 6
+Q
+3 5
+4
+GND
+Pin Functions(1)
+PIN
+NAME VSSOP,
+X2SON
+I/O DESCRIPTION
+UQFN DSBGA
+CLK 1 7 A1 I Rising edge triggered clock signal input
+CLR 6 2 C2 I Clear, Active low
+D 2 6 B1 I Data input
+GND 4 4 D1 — Ground
+PRE 7 1 B2 I Preset, Active low
+Q 5 3 D2 O Output
+Q 3 5 C1 O Inverted output
+VCC 8 8 A2 — Power supply
+(1) See Mechanical, Packaging, and Orderable Information for dimensions.
+Copyright © 2006–2015, Texas Instruments Incorporated Product Folder Links: SN74AUP1G74
+Submit Documentation Feedback 3
+===== page 4 =====
+SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015 www.ti.com
+6 Specifications
+6.1 Absolute Maximum Ratings
+over operating free-air temperature range (unless otherwise noted)(1)
+MIN MAX UNIT
+VCC Supply voltage –0.5 4.6 V
+VI Input voltage(2) –0.5 4.6 V
+VO Voltage applied to any output in the high-impedance or power-off state(2) –0.5 4.6 V
+VO Output voltage in the high or low state(2) –0.5 VCC + 0.5 V
+IIK Input clamp current VI < 0 –50 mA
+IOK Output clamp current VO < 0 –50 mA
+IO Continuous output current ±20 mA
+Continuous current through VCC or GND ±50 mA
+TJ Junction temperature 150
+°C
+Tstg Storage temperature –65 150
+(1) (2) Stresses beyond those listed under Absolute Maximum Ratings may cause permanent damage to the device. These are stress ratings
+only, which do not imply functional operation of the device at these or any other conditions beyond those indicated under Recommended
+Operating Conditions. Exposure to absolute-maximum-rated conditions for extended periods may affect device reliability.
+The input negative-voltage and output voltage ratings may be exceeded if the input and output current ratings are observed.
+6.2 ESD Ratings
+VALUE UNIT
+Electrostatic
+Human-body model (HBM), per ANSI/ESDA/JEDEC JS-001(1) ±2000
+V(ESD) V
+discharge Charged-device model (CDM), per JEDEC specification JESD22-C101(2) ±1000
+(1) (2) JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process.
+JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process.
+6.3 Recommended Operating Conditions(1)
+MIN MAX UNIT
+VCC Supply voltage 0.8 3.6 V
+VCC = 0.8 V VCC
+VCC = 1.1 V to 1.95 V 0.7 × VCC
+VIH High-level input voltage V
+VCC = 2.3 V to 2.7 V 1.6
+VCC = 3 V to 3.6 V 2
+VCC = 0.8 V 0
+VCC = 1.1 V to 1.95 V 0.3 × VCC
+VIL Low-level input voltage V
+VCC = 2.3 V to 2.7 V 0.7
+VCC = 3 V to 3.6 V 0.9
+VI Input voltage 0 3.6 V
+VO Output voltage 0 VCC V
+VCC = 0.8 V –20 μA
+VCC = 1.1 V –1.1
+VCC = 1.4 V –1.7
+IOH High-level output current
+VCC = 1.65 –1.9 mA
+VCC = 2.3 V –3.1
+VCC = 3 V –4
+(1) All unused inputs of the device must be held at VCC or GND to ensure proper device operation. See the TI application report,
+Implications of Slow or Floating CMOS Inputs, SCBA004.
+4 Submit Documentation Feedback Product Folder Links: SN74AUP1G74
+Copyright © 2006–2015, Texas Instruments Incorporated
+===== page 5 =====
+www.ti.com SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015
+Recommended Operating Conditions(1) (continued)
+MIN MAX UNIT
+VCC = 0.8 V 20 μA
+VCC = 1.1 V 1.1
+VCC = 1.4 V 1.7
+IOL Low-level output current
+VCC = 1.65 V 1.9 mA
+VCC = 2.3 V 3.1
+VCC = 3 V 4
+Δt/Δv Input transition rise or fall rate VCC = 0.8 V to 3.6 V 200 ns/V
+TA Operating free-air temperature –40 85 °C
+6.4 Thermal Information
+SN74AUP1G74
+THERMAL METRIC(1) DCU (VSSOP) DQE (X2SON) RSE (UQFN) YFP/YZP
+(DSBGA)
+UNIT
+8 PINS 8 PINS 8 PINS 8 PINS
+RθJA Junction-to-ambient thermal resistance 227 261 253 102 °C/W
+(1) For more information about traditional and new thermal metrics, see the Semiconductor and IC Package Thermal Metrics application
+report, SPRA953.
+6.5 Electrical Characteristics, TA = 25°C
+over recommended operating free-air temperature range (unless otherwise noted)
+PARAMETER TEST CONDITIONS VCC MIN TYP MAX UNIT
+IOH = –20 μA 0.8 V to 3.6 V VCC– 0.1
+IOH = –1.1 mA 1.1 V 0.7 × VCC
+IOH = –1.7 mA 1.4 V 1.11
+IOH = –1.9 mA 1.65 V 1.32
+VOH V
+IOH = –2.3 mA 2.05
+2.3 V
+IOH = –3.1 mA 1.9
+IOH = –2.7 mA 2.72
+3 V
+IOH = –4 mA 2.6
+IOL = 20 μA 0.8 V to 3.6 V 0.1
+IOL = 1.1 mA 1.1 V 0.3 × VCC
+IOL = 1.7 mA 1.4 V 0.31
+IOL = 1.9 mA 1.65 V 0.31
+VOL V
+IOL = 2.3 mA 0.31
+2.3 V
+IOL = 3.1 mA 0.44
+IOL = 2.7 mA 0.31
+3 V
+IOL = 4 mA 0.44
+II A or B input VI = GND to 3.6 V 0 V to 3.6 V 0.1 μA
+Ioff VI or VO = 0 V to 3.6 V 0 V 0.2 μA
+ΔIoff VI or VO = 0 V to 3.6 V 0 V to 0.2 V 0.2 μA
+ICC VI = GND or (VCC to 3.6 V),
+IO = 0
+0.8 V to 3.6 V 0.5 μA
+ΔICC VI = VCC– 0.6 V(1)
+, IO = 0 3.3 V 40 μA
+0 V 1.5
+Ci VI = VCC or GND pF
+3.6 V 1.5
+Co VO = GND 0 V 3 pF
+(1) One input at VCC– 0.6 V, other input at VCC or GND
+Copyright © 2006–2015, Texas Instruments Incorporated Submit Documentation Feedback 5
+Product Folder Links: SN74AUP1G74
+===== page 6 =====
+SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015 www.ti.com
+6.6 Electrical Characteristics, TA = –40°C to +85°C
+over recommended operating free-air temperature range (unless otherwise noted)
+PARAMETER TEST CONDITIONS VCC MIN TYP MAX UNIT
+IOH = –20 μA 0.8 V to 3.6 V VCC– 0.1
+IOH = –1.1 mA 1.1 V 0.7 × VCC
+IOH = –1.7 mA 1.4 V 1.03
+IOH = –1.9 mA 1.65 V 1.3
+VOH V
+IOH = –2.3 mA 1.97
+2.3 V
+IOH = –3.1 mA 1.85
+IOH = –2.7 mA 2.67
+3 V
+IOH = –4 mA 2.55
+IOL = 20 μA 0.8 V to 3.6 V 0.1
+IOL = 1.1 mA 1.1 V 0.3 × VCC
+IOL = 1.7 mA 1.4 V 0.37
+IOL = 1.9 mA 1.65 V 0.35
+VOL V
+IOL = 2.3 mA 0.33
+2.3 V
+IOL = 3.1 mA 0.45
+IOL = 2.7 mA 0.33
+3 V
+IOL = 4 mA 0.45
+II A or B input VI = GND to 3.6 V 0 V to 3.6 V 0.5 μA
+Ioff VI or VO = 0 V to 3.6 V 0 V 0.6 μA
+ΔIoff VI or VO = 0 V to 3.6 V 0 V to 0.2 V 0.6 μA
+ICC VI = GND or (VCC to 3.6 V),
+IO = 0
+0.8 V to 3.6 V 0.9 μA
+ΔICC VI = VCC– 0.6 V(1)
+, IO = 0 3.3 V 50 μA
+0 V
+Ci VI = VCC or GND pF
+3.6 V
+Co VO = GND 0 V pF
+(1) One input at VCC– 0.6 V, other input at VCC or GND
+6 Submit Documentation Feedback Copyright © 2006–2015, Texas Instruments Incorporated
+Product Folder Links: SN74AUP1G74
+===== page 7 =====
+www.ti.com SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015
+6.7 Timing Requirements
+over recommended operating free-air temperature range (unless otherwise noted) (see Figure 3)
+VCC MIN(1) TYP(2) MAX(1) UNIT
+0.8 V 21
+1.2 V ± 0.1 V 40
+1.5 V ± 0.1 V 50
+fclock Clock frequency MHz
+1.8 V ± 0.15 V 60
+2.5 V ± 0.2 V 90
+3.3 V ± 0.3 V 90
+0.8 V 3.5
+1.2 V ± 0.1 V 2
+1.5 V ± 0.1 V 2
+CLK high or low
+1.8 V ± 0.15 V 2
+2.5 V ± 0.2 V 2
+3.3 V ± 0.3 V 2
+tw Pulse duration ns
+0.8 V 4.5
+1.2 V ± 0.1 V 2
+1.5 V ± 0.1 V 2
+PRE or CLR low
+1.8 V ± 0.15 V 2
+2.5 V ± 0.2 V 2
+3.3 V ± 0.3 V 2
+0.8 V 3
+1.2 V ± 0.1 V 1.3
+Data high 1.5 V ± 0.1 V 1
+1.8 V ± 0.15 V 1
+2.5 V ± 0.2 V 0.5
+3.3 V ± 0.3 V 0.5
+0.8 V 1
+1.2 V ± 0.1 V 1.2
+1.5 V ± 0.1 V 1
+tsu Setup time before CLK↑ Data low ns
+1.8 V ± 0.15 V 1
+2.5 V ± 0.2 V 1
+3.3 V ± 0.3 V 1
+0.8 V 1
+1.2 V ± 0.1 V 0.5
+1.5 V ± 0.1 V 0.5
+PRE or CLR inactive
+1.8 V ± 0.15 V 0.5
+2.5 V ± 0.2 V 0.5
+3.3 V ± 0.3 V 0.5
+0.8 V 0
+1.2 V ± 0.1 V 0
+1.5 V ± 0.1 V 0
+th Hold time, data after CLK↑ ns
+1.8 V ± 0.15 V 0
+2.5 V ± 0.2 V 0
+3.3 V ± 0.3 V 0
+(1) (2) Minimum and maximum values are for TA = –40°C to +85°C
+Typicals are for TA = 25°C
+Copyright © 2006–2015, Texas Instruments Incorporated Submit Documentation Feedback 7
+Product Folder Links: SN74AUP1G74
+===== page 8 =====
+SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015 www.ti.com
+6.8 Switching Characteristics, CL = 5 pF
+over recommended operating free-air temperature range, CL = 5 pF (unless otherwise noted) (see Figure 3 and Figure 4)
+PARAMETER FROM (INPUT) TO
+(OUTPUT)
+VCC TA MIN TYP MAX UNIT
+0.8 V TA = 25°C 60
+TA = 25°C 80
+1.2 V ± 0.1 V
+TA = –40°C to 85°C 60
+TA = 25°C 125
+1.5 V ± 0.1 V
+TA = –40°C to 85°C 90
+fmax TA = 25°C 150 MHz
+1.8 V ± 0.15 V
+TA = –40°C to 85°C 120
+TA = 25°C 180
+2.5 V ± 0.2 V
+TA = –40°C to 85°C 160
+TA = 25°C 190
+3.3 V ± 0.3 V
+TA = –40°C to 85°C 0.8 V TA = 25°C 31
+TA = 25°C 1.2 V ± 0.1 V
+TA = –40°C to 85°C TA = 25°C 1.5 V ± 0.1 V
+TA = –40°C to 85°C Q TA = 25°C 1.8 V ± 0.15 V
+TA = –40°C to 85°C TA = 25°C 2.5 V ± 0.2 V
+TA = –40°C to 85°C TA = 25°C 3.3 V ± 0.3 V
+TA = –40°C to 85°C CLK
+0.8 V TA = 25°C 180
+28
+2 10 20
+2.7 20.4
+2 6 12
+1.9 12.4
+2 5 9
+1.4 9.5
+2 3 6
+1.1 6.2
+2 3 4
+1 4.7
+TA = 25°C 2 9 19
+1.2 V ± 0.1 V
+TA = –40°C to 85°C 2.4 19
+TA = 25°C 2 6 11
+1.5 V ± 0.1 V
+TA = –40°C to 85°C 1.6 11.8
+tpd Q TA = 25°C 1.8 V ± 0.15 V
+2 5 9 ns
+TA = –40°C to 85°C 1.3 9
+TA = 25°C 2 3 6
+2.5 V ± 0.2 V
+TA = –40°C to 85°C 1.1 6
+TA = 25°C 2 3 4
+3.3 V ± 0.3 V
+TA = –40°C to 85°C 1 4.6
+0.8 V TA = 25°C 26
+TA = 25°C 2 9 20
+1.2 V ± 0.1 V
+TA = –40°C to 85°C 2 20
+TA = 25°C 2 6 12
+1.5 V ± 0.1 V
+TA = –40°C to 85°C 1.5 13
+PRE or CLR Q or Q TA = 25°C 2 5 9
+1.8 V ± 0.15 V
+TA = –40°C to 85°C 1.3 10
+TA = 25°C 2 3 6
+2.5 V ± 0.2 V
+TA = –40°C to 85°C 1 7
+TA = 25°C 2 3 5
+3.3 V ± 0.3 V
+TA = –40°C to 85°C 1 5
+8 Submit Documentation Feedback Copyright © 2006–2015, Texas Instruments Incorporated
+Product Folder Links: SN74AUP1G74
+===== page 9 =====
+www.ti.com SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015
+6.9 Switching Characteristics, CL = 10 pF
+over recommended operating free-air temperature range, CL = 10 pF (unless otherwise noted) (see Figure 3 and Figure 4)
+PARAMETER FROM (INPUT) TO
+(OUTPUT)
+VCC TA MIN TYP MAX UNIT
+0.8 V TA = 25°C 46
+TA = 25°C 65
+1.2 V ± 0.1 V
+TA = –40°C to 85°C 50
+TA = 25°C 95
+1.5 V ± 0.1 V
+TA = –40°C to 85°C 55
+fmax TA = 25°C 110 MHz
+1.8 V ± 0.15 V
+TA = –40°C to 85°C 60
+TA = 25°C 170
+2.5 V ± 0.2 V
+TA = –40°C to 85°C 130
+TA = 25°C 180
+3.3 V ± 0.3 V
+TA = –40°C to 85°C 0.8 V TA = 25°C 33
+TA = 25°C 1.2 V ± 0.1 V
+TA = –40°C to 85°C TA = 25°C 1.5 V ± 0.1 V
+TA = –40°C to 85°C Q TA = 25°C 1.8 V ± 0.15 V
+TA = –40°C to 85°C TA = 25°C 2.5 V ± 0.2 V
+TA = –40°C to 85°C TA = 25°C 3.3 V ± 0.3 V
+TA = –40°C to 85°C CLK
+0.8 V TA = 25°C 160
+30
+2 10 22
+3.4 21.8
+2 7 13
+2.4 13.5
+2 6 10
+1.9 10.4
+2 4 6
+1.5 7
+2 3 5
+1.2 5.3
+TA = 25°C 2 10 20
+1.2 V ± 0.1 V
+TA = –40°C to 85°C 3 20.3
+TA = 25°C 2 7 12
+1.5 V ± 0.1 V
+TA = –40°C to 85°C 2.2 12.8
+tpd Q TA = 25°C 1.8 V ± 0.15 V
+2 5 9 ns
+TA = –40°C to 85°C 1.8 9.9
+TA = 25°C 2 4 6
+2.5 V ± 0.2 V
+TA = –40°C to 85°C 1.3 6.7
+TA = 25°C 2 3 5
+3.3 V ± 0.3 V
+TA = –40°C to 85°C 1.1 5.2
+0.8 V TA = 25°C 29
+TA = 25°C 2 10 21
+1.2 V ± 0.1 V
+TA = –40°C to 85°C 2 21.4
+TA = 25°C 2 7 13
+1.5 V ± 0.1 V
+TA = –40°C to 85°C 2 13.8
+PRE or CLR Q or Q TA = 25°C 2 5 10
+1.8 V ± 0.15 V
+TA = –40°C to 85°C 2 10.8
+TA = 25°C 2 4 7
+2.5 V ± 0.2 V
+TA = –40°C to 85°C 1.5 7.4
+TA = 25°C 2 3 5
+3.3 V ± 0.3 V
+TA = –40°C to 85°C 1.5 5.8
+Copyright © 2006–2015, Texas Instruments Incorporated Submit Documentation Feedback 9
+Product Folder Links: SN74AUP1G74
+===== page 10 =====
+SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015 www.ti.com
+6.10 Switching Characteristics, CL = 15 pF
+over recommended operating free-air temperature range, CL = 15 pF (unless otherwise noted) (see Figure 3 and Figure 4)
+PARAMETER FROM (INPUT) TO
+(OUTPUT)
+VCC TA MIN TYP MAX UNIT
+0.8 V TA = 25°C 41
+TA = 25°C 75
+1.2 V ± 0.1 V
+TA = –40°C to 85°C 50
+TA = 25°C 95
+1.5 V ± 0.1 V
+TA = –40°C to 85°C 55
+fmax TA = 25°C 100 MHz
+1.8 V ± 0.15 V
+TA = –40°C to 85°C 60
+TA = 25°C 150
+2.5 V ± 0.2 V
+TA = –40°C to 85°C 130
+TA = 25°C 200
+3.3 V ± 0.3 V
+TA = –40°C to 85°C 0.8 V TA = 25°C 35
+TA = 25°C 1.2 V ± 0.1 V
+TA = –40°C to 85°C TA = 25°C 1.5 V ± 0.1 V
+TA = –40°C to 85°C Q TA = 25°C 1.8 V ± 0.15 V
+TA = –40°C to 85°C TA = 25°C 2.5 V ± 0.2 V
+TA = –40°C to 85°C TA = 25°C 3.3 V ± 0.3 V
+TA = –40°C to 85°C CLK
+0.8 V TA = 25°C 160
+32
+2 12 23.1
+4.1 23.2
+2 8 14.1
+2.9 14.6
+2 6 10.7
+2.4 11.3
+2 4 7
+1.9 7.6
+2 4 5.4
+1.6 5.9
+TA = 25°C 2 11 21.8
+1.2 V ± 0.1 V
+TA = –40°C to 85°C 3.7 21.8
+TA = 25°C 2 7 13.5
+1.5 V ± 0.1 V
+TA = –40°C to 85°C 2.6 14
+tpd Q TA = 25°C 1.8 V ± 0.15 V
+2 6 10.4 ns
+TA = –40°C to 85°C 2.2 10.9
+TA = 25°C 2 4 7.1
+2.5 V ± 0.2 V
+TA = –40°C to 85°C 1.7 7.5
+TA = 25°C 2 3 5.4
+3.3 V ± 0.3 V
+TA = –40°C to 85°C 1.4 5.8
+0.8 V TA = 25°C 31
+TA = 25°C 2 11 23
+1.2 V ± 0.1 V
+TA = –40°C to 85°C 2 22.9
+TA = 25°C 2 7 14
+1.5 V ± 0.1 V
+TA = –40°C to 85°C 2 14.9
+PRE or CLR Q or Q TA = 25°C 2 6 11
+1.8 V ± 0.15 V
+TA = –40°C to 85°C 2 11.7
+TA = 25°C 2 4 7
+2.5 V ± 0.2 V
+TA = –40°C to 85°C 2 8.1
+TA = 25°C 2 4 6
+3.3 V ± 0.3 V
+TA = –40°C to 85°C 1.5 6.4
+10 Submit Documentation Feedback Copyright © 2006–2015, Texas Instruments Incorporated
+Product Folder Links: SN74AUP1G74
+===== page 11 =====
+www.ti.com SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015
+6.11 Switching Characteristics, CL = 30 pF
+over recommended operating free-air temperature range, CL = 30 pF (unless otherwise noted) (see Figure 3 and Figure 4)
+PARAMETER FROM (INPUT) TO
+(OUTPUT)
+VCC TA MIN TYP MAX UNIT
+0.8 V TA = 25°C 21
+TA = 25°C 50
+1.2 V ± 0.1 V
+TA = –40°C to 85°C 40
+TA = 25°C 60
+1.5 V ± 0.1 V
+TA = –40°C to 85°C 50
+fmax TA = 25°C 75 MHz
+1.8 V ± 0.15 V
+TA = –40°C to 85°C 70
+TA = 25°C 100
+2.5 V ± 0.2 V
+TA = –40°C to 85°C 90
+TA = 25°C 100
+3.3 V ± 0.3 V
+TA = –40°C to 85°C 90
+0.8 V TA = 25°C 32
+TA = 25°C 3 14 27
+1.2 V ± 0.1 V
+TA = –40°C to 85°C 5.9 27
+TA = 25°C 3 10 17
+1.5 V ± 0.1 V
+TA = –40°C to 85°C 4.4 17.2
+Q TA = 25°C 1.8 V ± 0.15 V
+3 8 13
+TA = –40°C to 85°C 3.6 13.4
+TA = 25°C 3 6 9
+2.5 V ± 0.2 V
+TA = –40°C to 85°C 3 9.2
+TA = 25°C 3 5 7
+3.3 V ± 0.3 V
+TA = –40°C to 85°C 2.6 7.2
+CLK
+0.8 V TA = 25°C 40
+TA = 25°C 3 13 26
+1.2 V ± 0.1 V
+TA = –40°C to 85°C 5.5 25.9
+TA = 25°C 3 9 16
+1.5 V ± 0.1 V
+TA = –40°C to 85°C 4.1 16.8
+tpd Q TA = 25°C 1.8 V ± 0.15 V
+3 7 13 ns
+TA = –40°C to 85°C 3.5 13.2
+TA = 25°C 3 5 9
+2.5 V ± 0.2 V
+TA = –40°C to 85°C 2.7 9.2
+TA = 25°C 3 5 7
+3.3 V ± 0.3 V
+TA = –40°C to 85°C 2.4 7.2
+0.8 V TA = 25°C 38
+TA = 25°C 3 13 26
+1.2 V ± 0.1 V
+TA = –40°C to 85°C 3 27
+TA = 25°C 3 9 17
+1.5 V ± 0.1 V
+TA = –40°C to 85°C 3 17.4
+PRE or CLR Q or Q TA = 25°C 3 8 13
+1.8 V ± 0.15 V
+TA = –40°C to 85°C 3 14
+TA = 25°C 3 6 9
+2.5 V ± 0.2 V
+TA = –40°C to 85°C 3 10
+TA = 25°C 3 5 7
+3.3 V ± 0.3 V
+TA = –40°C to 85°C 2.5 8
+Copyright © 2006–2015, Texas Instruments Incorporated Submit Documentation Feedback 11
+Product Folder Links: SN74AUP1G74
+===== page 12 =====
+SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015 www.ti.com
+6.12 Operating Characteristics
+TA = 25°C
+PARAMETER TEST CONDITIONS VCC TYP UNIT
+0.8 V 5.5
+1.2 V ± 0.1 V 5.5
+1.5 V ± 0.1 V 5.5
+Cpd Power dissipation capacitance f = 10 MHz pF
+1.8 V ± 0.15 V 5.5
+2.5 V ± 0.2 V 5.5
+3.3 V ± 0.3 V 5.5
+6.13 Typical Characteristics
+3.3-V
+Logic(1)
+Normalized Power Consumption
+100%
+80%
+60%
+40%
+20%
+0%
+Device
+(1) Single, dual and triple gates Figure 1. Static Power Consumption for AUP Devices (µA) LVC 3.3-V
+LVC
+Logic(1)
+AUP AUP
+Normalized Power Consumption
+100%
+80%
+60%
+40%
+20%
+0%
+Device
+(1) Single, dual and triple gates
+Figure 2. Dynamic Power Consumption
+for AUP Devices (pF)
+AUP
+12 Submit Documentation Feedback Copyright © 2006–2015, Texas Instruments Incorporated
+Product Folder Links: SN74AUP1G74
+===== page 13 =====
+www.ti.com SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015
+7 Parameter Measurement Information
+7.1 Propagation Delays, Setup and Hold Times, and Pulse Width)
+From Output
+Under Test
+CL
+1 MΩ
+(see Note A)
+LOAD CIRCUIT
+VCC = 0.8 V VCC = 1.2 V
+± 0.1 V
+VCC = 1.5 V
+± 0.1 V
+VCC = 1.8 V
+± 0.15 V
+VCC = 2.5 V
+± 0.2 V
+VCC = 3.3 V
+± 0.3 V
+CL
+VM
+VI
+5, 10, 15, 30 pF
+VCC/2
+VCC
+5, 10, 15, 30 pF
+VCC/2
+VCC
+5, 10, 15, 30 pF
+VCC/2
+VCC
+5, 10, 15, 30 pF
+VCC/2
+VCC
+5, 10, 15, 30 pF
+VCC/2
+VCC
+5, 10, 15, 30 pF
+VCC/2
+VCC
+tw
+VCC/2 VCC/2
+VM
+VM
+VOLTAGE WAVEFORMS
+PULSE DURATION
+tPLH
+tPHL
+VM
+VCC/2
+tPHL
+tPLH
+tsu
+th
+VI
+Input
+0 V
+VOH
+Output
+VM VOL
+VOH
+Output
+VM VM
+VOL
+VOLTAGE WAVEFORMS
+PROPAGATION DELAY TIMES
+INVERTING AND NONINVERTING OUTPUTS
+Input
+Timing Input
+Data Input
+VOLTAGE WAVEFORMS
+SETUP AND HOLD TIMES
+NOTES: A. CL includes probe and jig capacitance.
+B. All input pulses are supplied by generators having the following characteristics: PRR ≤ 10 MHz, ZO = 50 Ω, tr/tf = 3 ns.
+C. The outputs are measured one at a time, with one transition per measurement.
+D. tPLH and tPHL are the same as tpd.
+E. All parameters and waveforms are not applicable to all devices.
+Figure 3. Load Circuit and Voltage Waveforms
+VCC/2
+VCC/2
+VCC
+0 V
+VCC
+0 V
+VCC
+0 V
+Copyright © 2006–2015, Texas Instruments Incorporated Submit Documentation Feedback 13
+Product Folder Links: SN74AUP1G74
+===== page 14 =====
+SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015 www.ti.com
+7.2 Enable and Disable Times
+From Output
+Under Test
+CL
+(see Note A)
+5 kΩ
+S1
+2 × VCC
+GND
+TEST S1
+5 kΩ
+LOAD CIRCUIT
+tPLZ/tPZL
+tPHZ/tPZH
+2 × VCC
+GND
+VCC = 0.8 V VCC = 1.2 V
+± 0.1 V
+VCC = 1.5 V
+± 0.1 V
+VCC = 1.8 V
+± 0.15 V
+VCC = 2.5 V
+± 0.2 V
+VCC = 3.3 V
+± 0.3 V
+CL
+VM
+VI
+V∆
+5, 10, 15, 30 pF
+VCC/2
+VCC
+0.1 V
+5, 10, 15, 30 pF
+VCC/2
+VCC
+0.1 V
+5, 10, 15, 30 pF
+VCC/2
+VCC
+0.1 V
+5, 10, 15, 30 pF
+VCC/2
+VCC
+0.15 V
+5, 10, 15, 30 pF
+VCC/2
+VCC
+0.15 V
+5, 10, 15, 30 pF
+VCC/2
+VCC
+0.3 V
+tPZL
+tPLZ
+VCC/2
+VOL + V∆
+tPZH
+tPHZ
+VCC
+Output
+Control VCC/2 VCC/2
+0 V
+Output
+Waveform 1
+S1 at 2 × VCC
+(see Note B)
+VCC
+VOL
+Output
+Waveform 2
+S1 at GND
+(see Note B)
+VOH
+VOH − V∆
+VCC/2
+≈0 V
+VOLTAGE WAVEFORMS
+ENABLE AND DISABLE TIMES
+LOW- AND HIGH-LEVEL ENABLING
+NOTES: A. CL includes probe and jig capacitance.
+B. Waveform 1 is for an output with internal conditions such that the output is low, except when disabled by the output control.
+Waveform 2 is for an output with internal conditions such that the output is high, except when disabled by the output control.
+C. D. E. F. G. All input pulses are supplied by generators having the following characteristics: PRR ≤ 10 MHz, ZO = 50 Ω, tr/tf = 3 ns.
+The outputs are measured one at a time, with one transition per measurement.
+tPLZ and tPHZ are the same as tdis.
+tPZL and tPZH are the same as ten.
+All parameters and waveforms are not applicable to all devices.
+Figure 4. Load Circuit and Voltage Waveforms
+14 Submit Documentation Feedback Copyright © 2006–2015, Texas Instruments Incorporated
+Product Folder Links: SN74AUP1G74
+===== page 15 =====
+www.ti.com SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015
+8 Detailed Description
+8.1 Overview
+This single positive-edge-triggered D-type flip-flop is designed for 0.8-V to 3.6-V VCC operation.
+A low level at the preset (PRE) or clear (CLR) input sets or resets the outputs, regardless of the levels of the
+other inputs. When PRE and CLR are inactive (high), data at the data (D) input meeting the setup time
+requirements is transferred to the outputs on the positive-going edge of the clock pulse. Clock triggering occurs
+at a voltage level and is not related directly to the rise time of the clock pulse. Following the hold-time interval,
+data at the D input can be changed without affecting the levels at the outputs. When both the CLR and PRE
+inputs are set low, the CLR input will override the PRE input.
+NanoStar package technology is a major breakthrough in IC packaging concepts, using the die as the package.
+This device is fully specified for partial-power-down applications using Ioff. The Ioff circuitry disables the outputs,
+preventing damaging current backflow through the device when it is powered down.
+8.2 Functional Block Diagram
+6
+CLR
+CLK
+1
+C
+C
+C
+3
+TG
+5
+C
+C
+C
+Q
+Q
+C
+2
+D
+TG
+TG
+TG
+C
+C
+C
+7
+PRE
+Pin numbers shown are for the DCU and DQE packages
+8.3 Feature Description
+This device is available in the Texas Instrument's NanoStar package. It has low static-power consumption of
+0.9 uA maximum. It has low noise with overshoot and undershoot at less than ten percent of VCC. It supports
+partial-power-down mode operation, which is specified by Ioff. The Schmitt-trigger inputs allow for slow or noisy
+input signals. The device has a wide operating voltage range of 0.8 V to 3.6 V, and is optimized for 3.3 V. It has
+low propagation delay of 5 ns maximum at 3.3 V.
+8.4 Device Functional Modes
+Table 1 lists the functional modes of the SN74AUP1G74.
+Table 1. Function Table
+INPUTS OUTPUTS
+PRE CLR CLK D Q Q
+L H X X H L
+X L X X L H
+H H ↑ H H L
+H H ↑ L L H
+H H L X Q0 Q 0
+Copyright © 2006–2015, Texas Instruments Incorporated Submit Documentation Feedback 15
+Product Folder Links: SN74AUP1G74
+===== page 16 =====
+SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015 www.ti.com
+9 Application and Implementation
+NOTE
+Information in the following applications sections is not part of the TI component
+specification, and TI does not warrant its accuracy or completeness. TI’s customers are
+responsible for determining suitability of components for their purposes. Customers should
+validate and test their design implementation to confirm system functionality.
+9.1 Application Information
+The SN74AUP1G74 can be used to control a power button input. Tying Q to D will switch the output between
+high and low each time that a high signal is sent to CLK from the push button.
+A low level at the preset (PRE) or clear (CLR) input sets or resets the outputs, regardless of the levels of the
+other inputs. When PRE and CLR are inactive (high), data at the data (D) input meeting the setup time
+requirements is transferred to the outputs on the positive-going edge of the clock pulse. Clock triggering occurs
+at a voltage level and is not related directly to the rise time of the clock pulse. Following the hold-time interval,
+data at the D input can be changed without affecting the levels at the outputs.
+The resistor and capacitor at the CLR pin are optional. If they are not used, the CLR pin must be connected
+directly to VCC to be inactive.
+9.2 Typical Power Button Circuit
+VCC
+VCC
+VCC
+0.1 F
+10 k
+SN74AUP1G74
+A Y
+1 F
+CLK
+D
+VCC
+PRE
+SN74AUP1G17
+Q
+GND
+CLR
+Q
+MCU
+Figure 5. Device Power Button Circuit
+9.2.1 Design Requirements
+This device uses CMOS technology and has balanced output drive. Take care to avoid bus contention because it
+can drive currents that would exceed maximum limits. Outputs can be combined to produce higher drive but the
+high drive will also create faster edges into light loads so routing and load conditions must be considered to
+prevent ringing.
+9.2.2 Detailed Design Procedure
+1. Recommended Input Conditions:
+– For rise time and fall time specifications, see (Δt/ΔV) in Recommended Operating Conditions.
+– For specified high and low levels, see (VIH and VIL) in Recommended Operating Conditions.
+– Inputs are overvoltage tolerant allowing them to go as high as 4.6 V at any valid VCC.
+2. Recommend Output Conditions:
+– Series resistors on the output may be used if the user desires to slow the output edge signal or limit the
+output current.
+16 Submit Documentation Feedback Copyright © 2006–2015, Texas Instruments Incorporated
+Product Folder Links: SN74AUP1G74
+===== page 17 =====
+www.ti.com SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015
+Typical Power Button Circuit (continued)
+9.2.3 Application Curve
+Voltage − V
+3.5
+3
+2.5
+2
+1.5
+1
+0.5
+0
+−0.5
+Input
+Output
+0 5 10 15 20 25 30 35 40 45
+Time − ns
+AUP1G08 data at CL = 15 pF
+Figure 6. Switching Characteristics at 25 MHz
+10 Power Supply Recommendations
+The power supply can be any voltage between the minimum and maximum supply voltage rating located in
+Recommended Operating Conditions.
+Each VCC pin must have a good bypass capacitor to prevent power disturbance. For devices with a single supply,
+TI recommends a 0.1-μF capacitor, and if there are multiple VCC pins, then TI recommends a 0.01-μF or
+0.022-μF capacitor for each power pin. It is ok to parallel multiple bypass caps to reject different frequencies of
+noise. 0.1-μF and 1-μF capacitors are commonly used in parallel. The bypass capacitor must be installed as
+close to the power pin as possible for best results.
+11 Layout
+11.1 Layout Guidelines
+When using multiple bit logic devices inputs must not ever float. In many cases, functions or parts of functions of
+digital logic devices are unused; for example, when only two inputs of a triple-input AND gate are used or only 3
+of the 4 buffer gates are used. Such input pins must not be left unconnected because the undefined voltages at
+the outside connections result in undefined operational states. Specified below are the rules that must be
+observed under all circumstances. All unused inputs of digital logic devices must be connected to a high or low
+bias to prevent them from floating. The logic level that must be applied to any particular unused input depends on
+the function of the device. Generally they will be tied to GND or VCC whichever make more sense or is more
+convenient.
+11.2 Layout Example
+VCC
+Unused Input
+Input
+Output Input
+Unused Input
+Output
+Figure 7. Layout Diagram
+Copyright © 2006–2015, Texas Instruments Incorporated Submit Documentation Feedback 17
+Product Folder Links: SN74AUP1G74
+===== page 18 =====
+SN74AUP1G74
+SCES644D –MARCH 2006–REVISED DECEMBER 2015 www.ti.com
+12 Device and Documentation Support
+12.1 Documentation Support
+12.1.1 Related Documentation
+For related documentation, see the following:
+Implications of Slow or Floating CMOS Inputs, SCBA004
+12.2 Community Resources
+The following links connect to TI community resources. Linked contents are provided "AS IS" by the respective
+contributors. They do not constitute TI specifications and do not necessarily reflect TI's views; see TI's Terms of
+Use.
+TI E2E™ Online Community TI's Engineer-to-Engineer (E2E) Community. Created to foster collaboration
+among engineers. At e2e.ti.com, you can ask questions, share knowledge, explore ideas and help
+solve problems with fellow engineers.
+Design Support TI's Design Support Quickly find helpful E2E forums along with design support tools and
+contact information for technical support.
+12.3 Trademarks
+NanoStar, E2E are trademarks of Texas Instruments.
+All other trademarks are the property of their respective owners.
+12.4 Electrostatic Discharge Caution
+These devices have limited built-in ESD protection. The leads should be shorted together or the device placed in conductive foam
+during storage or handling to prevent electrostatic damage to the MOS gates.
+12.5 Glossary
+SLYZ022 — TI Glossary.
+This glossary lists and explains terms, acronyms, and definitions.
+13 Mechanical, Packaging, and Orderable Information
+The following pages include mechanical packaging and orderable information. This information is the most
+current data available for the designated devices. This data is subject to change without notice and revision of
+this document. For browser based versions of this data sheet, refer to the left hand navigation.
+18 Submit Documentation Feedback Copyright © 2006–2015, Texas Instruments Incorporated
+Product Folder Links: SN74AUP1G74
+===== page 19 =====
+PACKAGE OPTION ADDENDUM
+www.ti.com 10-Nov-2025
+PACKAGING INFORMATION
+Orderable part number Status
+(1)
+Material type
+(2)
+Package | Pins Package qty | Carrier RoHS
+(3)
+Lead finish/
+Ball material
+(4)
+MSL rating/
+Peak reflow
+(5)
+Op temp (°C) Part marking
+(6)
+SN74AUP1G74DCUR Active Production VSSOP (DCU) | 8 3000 | LARGE T&R Yes NIPDAU Level-1-260C-UNLIM -40 to 85 H74R
+SN74AUP1G74DCUR.B Active Production VSSOP (DCU) | 8 3000 | LARGE T&R Yes NIPDAU Level-1-260C-UNLIM -40 to 85 H74R
+SN74AUP1G74DCURG4 Active Production VSSOP (DCU) | 8 3000 | LARGE T&R Yes NIPDAU Level-1-260C-UNLIM -40 to 85 H74R
+SN74AUP1G74DQER Active Production X2SON (DQE) | 8 5000 | LARGE T&R Yes NIPDAUAG Level-1-260C-UNLIM -40 to 85 HS
+SN74AUP1G74DQER.B Active Production X2SON (DQE) | 8 5000 | LARGE T&R Yes NIPDAUAG Level-1-260C-UNLIM -40 to 85 HS
+SN74AUP1G74RSER Active Production UQFN (RSE) | 8 5000 | LARGE T&R Yes NIPDAUAG Level-1-260C-UNLIM -40 to 85 HS
+SN74AUP1G74RSER.B Active Production UQFN (RSE) | 8 5000 | LARGE T&R Yes NIPDAUAG Level-1-260C-UNLIM -40 to 85 HS
+SN74AUP1G74YFPR Active Production DSBGA (YFP) | 8 3000 | LARGE T&R Yes SNAGCU Level-1-260C-UNLIM -40 to 85 HSN
+SN74AUP1G74YFPR.B Active Production DSBGA (YFP) | 8 3000 | LARGE T&R Yes SNAGCU Level-1-260C-UNLIM -40 to 85 HSN
+SN74AUP1G74YZPR Active Production DSBGA (YZP) | 8 3000 | LARGE T&R Yes SNAGCU Level-1-260C-UNLIM -40 to 85 HSN
+SN74AUP1G74YZPR.B Active Production DSBGA (YZP) | 8 3000 | LARGE T&R Yes SNAGCU Level-1-260C-UNLIM -40 to 85 HSN
+(1) Status: For more details on status, see our product life cycle.
+(2) Material type: When designated, preproduction parts are prototypes/experimental devices, and are not yet approved or released for full production. Testing and final process, including without limitation quality assurance,
+reliability performance testing, and/or process qualification, may not yet be complete, and this item is subject to further changes or possible discontinuation. If available for ordering, purchases will be subject to an additional
+waiver at checkout, and are intended for early internal evaluation purposes only. These items are sold without warranties of any kind.
+(3) RoHS values: Yes, No, RoHS Exempt. See the TI RoHS Statement for additional information and value definition.
+(4) Lead finish/Ball material: column width.
+Parts may have multiple material finish options. Finish options are separated by a vertical ruled line. Lead finish/Ball material values may wrap to two lines if the finish value exceeds the maximum
+(5) MSL rating/Peak reflow: The moisture sensitivity level ratings and peak solder (reflow) temperatures. In the event that a part has multiple moisture sensitivity ratings, only the lowest level per JEDEC standards is shown.
+Refer to the shipping label for the actual reflow temperature that will be used to mount the part to the printed circuit board.
+(6) Part marking: There may be an additional marking, which relates to the logo, the lot trace code information, or the environmental category of the part.
+Multiple part markings will be inside parentheses. Only one part marking contained in parentheses and separated by a "~" will appear on a part. If a line is indented then it is a continuation of the previous line and the two
+combined represent the entire part marking for that device.
+Addendum-Page 1
+===== page 20 =====
+PACKAGE OPTION ADDENDUM
+www.ti.com 10-Nov-2025
+Important Information and Disclaimer:The information provided on this page represents TI's knowledge and belief as of the date that it is provided. TI bases its knowledge and belief on information provided by third parties, and
+makes no representation or warranty as to the accuracy of such information. Efforts are underway to better integrate information from third parties. TI has taken and continues to take reasonable steps to provide representative
+and accurate information but may not have conducted destructive testing or chemical analysis on incoming materials and chemicals. TI and TI suppliers consider certain information to be proprietary, and thus CAS numbers
+and other limited information may not be available for release.
+In no event shall TI's liability arising out of such information exceed the total purchase price of the TI part(s) at issue in this document sold by TI to Customer on an annual basis.
+Addendum-Page 2
+===== page 21 =====
+PACKAGE MATERIALS INFORMATION
+www.ti.com 15-Mar-2024
+TAPE AND REEL INFORMATION
+REEL DIMENSIONS
+TAPE DIMENSIONS
+K0 P1
+B0 W
+Reel
+Diameter
+Cavity
+A0
+A0
+Dimension designed to accommodate the component width
+B0
+Dimension designed to accommodate the component length
+K0
+Dimension designed to accommodate the component thickness
+W
+Overall width of the carrier tape
+P1
+Pitch between successive cavity centers
+Reel Width (W1)
+QUADRANT ASSIGNMENTS FOR PIN 1 ORIENTATION IN TAPE
+Sprocket Holes
+Q4 User Direction of Feed
+Q1 Q2 Q1
+Q2
+Q3 Q4 Q3
+Pocket Quadrants
+*All dimensions are nominal
+Device Package
+Type
+Package
+Drawing
+Pins SPQ Reel
+Diameter
+(mm)
+Reel
+Width
+W1 (mm)
+A0
+(mm)
+B0
+(mm)
+K0
+(mm)
+P1
+(mm)
+W
+(mm)
+Pin1
+Quadrant
+SN74AUP1G74DCUR VSSOP DCU 8 3000 180.0 8.4 2.25 3.35 1.05 4.0 8.0 Q3
+SN74AUP1G74DQER X2SON DQE 8 5000 180.0 8.4 1.2 1.6 0.55 4.0 8.0 Q1
+SN74AUP1G74RSER UQFN RSE 8 5000 180.0 8.4 1.7 1.7 0.7 4.0 8.0 Q2
+SN74AUP1G74YFPR DSBGA YFP 8 3000 178.0 9.2 0.9 1.75 0.6 4.0 8.0 Q1
+SN74AUP1G74YZPR DSBGA YZP 8 3000 178.0 9.2 1.02 2.02 0.63 4.0 8.0 Q1
+Pack Materials-Page 1
+===== page 22 =====
+PACKAGE MATERIALS INFORMATION
+www.ti.com 15-Mar-2024
+TAPE AND REEL BOX DIMENSIONS
+Width (mm)
+H
+W
+L
+*All dimensions are nominal
+Device Package Type Package Drawing Pins SPQ Length (mm) Width (mm) Height (mm)
+SN74AUP1G74DCUR VSSOP DCU 8 3000 202.0 201.0 28.0
+SN74AUP1G74DQER X2SON DQE 8 5000 202.0 201.0 28.0
+SN74AUP1G74RSER UQFN RSE 8 5000 202.0 201.0 28.0
+SN74AUP1G74YFPR DSBGA YFP 8 3000 220.0 220.0 35.0
+SN74AUP1G74YZPR DSBGA YZP 8 3000 220.0 220.0 35.0
+Pack Materials-Page 2
+===== page 23 =====
+DCU0008A
+PACKAGE OUTLINE
+VSSOP - 0.9 mm max height
+SCALE 6.000
+SMALL OUTLINE PACKAGE
+A
+3.2
+3.0 TYP
+PIN 1 INDEX AREA
+C
+0.1 C
+8
+1
+6X 2X
+0.5
+SEATING
+PLANE
+2.1
+1.9
+NOTE 3
+1.5
+4 5
+B 2.4
+2.2
+NOTE 3
+8X 0.25
+0.17
+0.08 C A B
+SEE DETAIL A
+0.12
+0.9
+0.6
+GAGE PLANE
+0 -6
+(0.13) TYP
+0.35
+0.20
+A 30 DETAIL A
+TYPICAL
+0.1
+0.0
+4225266/A 09/2014
+NOTES:
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+3. This dimension does not include mold flash, protrusions, or gate burrs. Mold flash, protrusions, or gate burrs shall not
+exceed 0.15 mm per side.
+4. Reference JEDEC registration MO-187 variation CA.
+www.ti.com
+===== page 24 =====
+DCU0008A
+EXAMPLE BOARD LAYOUT
+VSSOP - 0.9 mm max height
+SMALL OUTLINE PACKAGE
+SYMM
+8X (0.85)
+8X (0.3)
+1
+SEE SOLDER MASK
+DETAILS
+(R0.05) TYP
+8
+SYMM
+6X (0.5)
+4 5
+(3.1)
+LAND PATTERN EXAMPLE
+EXPOSED METAL SHOWN
+SCALE: 25X
+SOLDER MASK
+OPENING
+EXPOSED METAL
+METAL
+METAL UNDER
+SOLDER MASK
+SOLDER MASK
+OPENING
+EXPOSED METAL
+0.05 MAX
+ALL AROUND
+NON-SOLDER MASK
+DEFINED
+(PREFERRED)
+0.05 MIN
+ALL AROUND
+SOLDER MASK
+DEFINED
+15.000
+SOLDER MASK DETAILS
+4225266/A 09/2014
+NOTES: (continued)
+5. Publication IPC-7351 may have alternate designs.
+6. Solder mask tolerances between and around signal pads can vary based on board fabrication site.
+www.ti.com
+===== page 25 =====
+DCU0008A
+EXAMPLE STENCIL DESIGN
+VSSOP - 0.9 mm max height
+SMALL OUTLINE PACKAGE
+8X (0.85)
+SYMM
+(R0.05) TYP
+8X (0.3)
+1
+8
+SYMM
+6X (0.5)
+4 5
+(3.1)
+SOLDER PASTE EXAMPLE
+BASED ON 0.125 mm THICK STENCIL
+SCALE: 25X
+4225266/A 09/2014
+NOTES: (continued)
+7. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+design recommendations.
+8. Board assembly site may have different recommendations for stencil design.
+www.ti.com
+===== page 26 =====
+DQE0008A
+PACKAGE OUTLINE
+X2SON - 0.4 mm max height
+SCALE 9.000
+PLASTIC SMALL OUTLINE - NO LEAD
+B
+1.05
+0.95
+A
+PIN 1 INDEX AREA
+1.45
+1.35
+0.05 C
+0.40
+0.34
+C
+SEATING PLANE
+0.05
+0.00
+0.05 C
+SYMM
+(0.13) TYP
+4 5
+SYMM
+2X 1.05
+6X 0.35
+8
+1
+8X 0.20
+0.15
+0.45
+0.35
+0.07 C A B
+0.05
+PIN 1 ID
+7X 0.35
+0.25
+4225204/A 08/2019
+NOTES:
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+3. This package complies to JEDEC MO-287 variation X2EAF.
+www.ti.com
+===== page 27 =====
+DQE0008A
+EXAMPLE BOARD LAYOUT
+X2SON - 0.4 mm max height
+PLASTIC SMALL OUTLINE - NO LEAD
+SYMM
+SEE SOLDER MASK
+DETAIL
+(0.6)
+8X (0.175)
+1
+8
+SYMM
+6X (0.35)
+(R0.05) TYP
+7X (0.5)
+4 5
+(0.9)
+LAND PATTERN EXAMPLE
+EXPOSED METAL SHOWN
+SCALE: 40X
+0.05 MAX
+ALL AROUND
+0.05 MIN
+ALL AROUND
+EXPOSED METAL
+METAL EDGE
+SOLDER MASK
+OPENING
+EXPOSED
+METAL
+METAL UNDER
+SOLDER MASK
+SOLDER MASK
+OPENING
+NON SOLDER MASK
+DEFINED
+(PREFERRED)
+SOLDER MASK DEFINED
+SOLDER MASK DETAILS
+4225204/A 08/2019
+NOTES: (continued)
+4. This package is designed to be soldered to a thermal pad on the board. For more information, see Texas Instruments literature
+number SLUA271 (www.ti.com/lit/slua271).
+www.ti.com
+===== page 28 =====
+DQE0008A
+EXAMPLE STENCIL DESIGN
+X2SON - 0.4 mm max height
+PLASTIC SMALL OUTLINE - NO LEAD
+(0.6)
+8X (0.175)
+1
+8
+SYMM
+6X (0.35)
+(R0.05) TYP
+4 5
+SYMM
+7X (0.5)
+(0.9)
+SOLDER PASTE EXAMPLE
+BASED ON 0.075 MM THICK STENCIL
+SCALE: 40X
+4225204/A 08/2019
+NOTES: (continued)
+5. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+design recommendations.
+www.ti.com
+===== page 29 =====
+YFP0008
+PACKAGE OUTLINE
+DSBGA - 0.5 mm max height
+SCALE 10.000
+DIE SIZE BALL GRID ARRAY
+B
+E
+A
+BALL A1
+CORNER
+D
+0.30
+0.25
+C
+0.5 MAX
+SEATING PLANE
+0.19
+0.13
+0.05 C
+SYMM
+D
+C
+SYMM
+1.2
+TYP
+B
+D: Max =
+E: Max =
+1.59 mm, Min =
+0.79 mm, Min =
+1.53 mm
+0.73 mm
+0.4 TYP
+A
+8X 0.25
+0.21
+1 2
+0.015 C A B
+0.4 TYP
+4225242/A 08/2019
+NOTES:
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+www.ti.com
+===== page 30 =====
+YFP0008
+EXAMPLE BOARD LAYOUT
+DSBGA - 0.5 mm max height
+DIE SIZE BALL GRID ARRAY
+8X ( 0.23)
+(0.4) TYP
+1 2
+A
+(0.4) TYP
+B
+SYMM
+C
+D
+SYMM
+LAND PATTERN EXAMPLE
+EXPOSED METAL SHOWN
+SCALE: 50X
+0.05 MAX
+0.05 MIN
+( 0.23)
+METAL
+SOLDER MASK
+OPENING
+EXPOSED
+METAL
+EXPOSED
+METAL
+METAL UNDER
+SOLDER MASK
+( 0.23)
+SOLDER MASK
+OPENING
+SOLDER MASK
+DEFINED
+NON-SOLDER MASK
+DEFINED
+(PREFERRED)
+SOLDER MASK DETAILS
+NOT TO SCALE
+4225242/A 08/2019
+NOTES: (continued)
+3. Final dimensions may vary due to manufacturing tolerance considerations and also routing constraints.
+See Texas Instruments Literature No. SNVA009 (www.ti.com/lit/snva009).
+www.ti.com
+===== page 31 =====
+EXAMPLE STENCIL DESIGN
+YFP0008
+DSBGA - 0.5 mm max height
+DIE SIZE BALL GRID ARRAY
+(0.4) TYP
+8X ( 0.25) (R0.05) TYP
+1 2
+A
+(0.4) TYP
+B
+SYMM
+METAL
+TYP
+C
+D
+SYMM
+SOLDER PASTE EXAMPLE
+BASED ON 0.1 mm THICK STENCIL
+SCALE: 50X
+4225242/A 08/2019
+NOTES: (continued)
+4. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release.
+www.ti.com
+===== page 32 =====
+RSE0008A
+PACKAGE OUTLINE
+UQFN - 0.6 mm max height
+SCALE 7.000
+PLASTIC QUAD FLATPACK - NO LEAD
+B 1.55
+1.45 A
+PIN 1 INDEX AREA
+1.55
+1.45
+0.6
+0.5
+C
+SEATING PLANE
+0.05
+0.00
+0.05 C
+2X 0.35
+0.25
+6X 0.4
+0.3
+0.1 C A B
+0.05 C
+2X 0.45
+0.35
+(0.12)
+TYP
+4
+3
+5
+2X
+1
+SYMM
+2X 0.25
+0.15
+7
+1
+0.1 C A B
+4X 0.5
+0.05 C
+8
+SYMM
+PIN 1 ID
+(45 X 0.1)
+4X 0.3
+0.2
+0.1 C A B
+0.05 C
+4220323/B 03/2018
+NOTES:
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+www.ti.com
+===== page 33 =====
+RSE0008A
+EXAMPLE BOARD LAYOUT
+UQFN - 0.6 mm max height
+PLASTIC QUAD FLATPACK - NO LEAD
+(R0.05) TYP
+SYMM
+8
+2X (0.6)
+6X (0.55)
+1
+7
+4X (0.25)
+4X (0.5)
+SYMM
+2X
+(0.2)
+(1.3)
+5
+3
+4
+0.07 MAX
+ALL AROUND
+2X (0.3)
+(1.35)
+LAND PATTERN EXAMPLE
+SCALE:30X
+0.07 MIN
+ALL AROUND
+METAL
+SOLDER MASK
+OPENING
+SOLDER MASK
+OPENING
+METAL
+UNDER
+SOLDER MASK
+NON SOLDER MASK
+DEFINED
+(PREFERRED)
+SOLDER MASK
+DEFINED
+SOLDER MASK DETAILS
+NOT TO SCALE
+4220323/B 03/2018
+NOTES: (continued)
+3. For more information, see Texas Instruments literature number SLUA271 (www.ti.com/lit/slua271).
+www.ti.com
+===== page 34 =====
+RSE0008A
+EXAMPLE STENCIL DESIGN
+UQFN - 0.6 mm max height
+PLASTIC QUAD FLATPACK - NO LEAD
+SYMM
+(R0.05) TYP
+2X (0.6)
+8
+6X (0.55)
+1
+7
+4X (0.25)
+SYMM
+(1.3)
+4X (0.5)
+2X (0.2)
+5
+3
+4
+2X
+(0.3)
+(1.35)
+SOLDER PASTE EXAMPLE
+BASED ON 0.1 mm THICKNESS
+SCALE: 30X
+4220323/B 03/2018
+NOTES: (continued)
+5. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+design recommendations.
+www.ti.com
+===== page 35 =====
+YZP0008
+PACKAGE OUTLINE
+DSBGA - 0.5 mm max height
+SCALE 8.000
+DIE SIZE BALL GRID ARRAY
+B E A
+BALL A1
+CORNER
+D
+C
+0.5 MAX
+SEATING PLANE
+0.19
+0.15
+0.05 C
+BALL TYP
+0.5 TYP
+1.5
+TYP
+0.5
+D
+C
+B
+A
+SYMM
+D: Max =
+E: Max =
+1.918 mm, Min =
+1.858 mm
+0.918 mm, Min =
+0.858 mm
+TYP
+8X 0.25
+0.21
+0.015 C A B
+1 2
+SYMM
+4223082/A 07/2016
+NOTES:
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+www.ti.com
+===== page 36 =====
+EXAMPLE BOARD LAYOUT
+YZP0008
+DSBGA - 0.5 mm max height
+DIE SIZE BALL GRID ARRAY
+8X ( 0.23)
+(0.5) TYP
+1 2
+A
+(0.5) TYP
+B
+SYMM
+C
+D
+SYMM
+LAND PATTERN EXAMPLE
+SCALE:40X
+SOLDER MASK
+OPENING
+0.05 MAX ( 0.23)
+0.05 MIN
+SOLDER MASK
+OPENING
+( 0.23)
+METAL
+METAL UNDER
+SOLDER MASK
+NON-SOLDER MASK
+DEFINED
+(PREFERRED)
+SOLDER MASK
+DEFINED
+SOLDER MASK DETAILS
+NOT TO SCALE
+4223082/A 07/2016
+NOTES: (continued)
+3. Final dimensions may vary due to manufacturing tolerance considerations and also routing constraints.
+For more information, see Texas Instruments literature number SNVA009 (www.ti.com/lit/snva009).
+www.ti.com
+===== page 37 =====
+EXAMPLE STENCIL DESIGN
+YZP0008
+DSBGA - 0.5 mm max height
+DIE SIZE BALL GRID ARRAY
+(0.5) TYP
+8X ( 0.25) (R0.05) TYP
+1 2
+A
+(0.5)
+TYP
+B
+SYMM
+C
+METAL
+TYP
+D
+SYMM
+SOLDER PASTE EXAMPLE
+BASED ON 0.1 mm THICK STENCIL
+SCALE:40X
+4223082/A 07/2016
+NOTES: (continued)
+4. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release.
+www.ti.com
+===== page 38 =====
+IMPORTANT NOTICE AND DISCLAIMER
+TI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATASHEETS), DESIGN RESOURCES (INCLUDING REFERENCE
+DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES “AS IS”
+AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY
+IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD
+PARTY INTELLECTUAL PROPERTY RIGHTS.
+These resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate
+TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable
+standards, and any other safety, security, regulatory or other requirements.
+These resources are subject to change without notice. TI grants you permission to use these resources only for development of an
+application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license
+is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you fully
+indemnify TI and its representatives against any claims, damages, costs, losses, and liabilities arising out of your use of these resources.
+TI’s products are provided subject to TI’s Terms of Sale, TI’s General Quality Guidelines, or other applicable terms available either on
+ti.com or provided in conjunction with such TI products. TI’s provision of these resources does not expand or otherwise alter TI’s applicable
+warranties or warranty disclaimers for TI products. Unless TI explicitly designates a product as custom or customer-specified, TI products
+are standard, catalog, general purpose devices.
+TI objects to and rejects any additional or different terms you may propose.
+IMPORTANT NOTICE
+Copyright © 2025, Texas Instruments Incorporated
+Last updated 10/2025

@@ -1,0 +1,30 @@
+* Input-stage ceramic capacitors: stand-in models, written for BR-02-46. Pins: 1 2 (symbol pins).
+* Each is a capacitance times a global parameter in series with an ESR.
+*   kc    the fraction of nominal capacitance left under DC bias, set by every scenario for C2, C3, C4.
+*   kc21  the same for the damper C21; 1e-9 stands for "C21 not fitted"; twice kc for two capacitors
+*         in parallel behind the one R49.
+* Nominal values: the MPN and the schematic value (C2 1 uF GCJ21BC72A105KE02L, C3 4.7 uF
+* GCJ32DC72A475KE01L, C4 100 nF GCJ188R72A104KA01D, C21 10 uF GRM32EC72A106KE05L; hardware/obd2_dongle.net).
+* DC bias: no per-part DC-bias curve is in datasheets/ (the Murata catalogues in C3_GCJ32DC72A475KE01.txt
+* and Cbulk_Murata_C02E_GRM-catalog.txt show only example curves). The derated fractions the scenarios
+* use are assumed, from memory, not verified.
+* ESR 10 mohm each: assumed, from memory, not verified (no ESR is printed for these parts in the files).
+* What they leave out: ESL and self-resonance (above about 10 MHz); the +/-10 % tolerance; temperature
+* (X7R/X7S); the change of capacitance with voltage during a run (each run uses one fixed fraction);
+* AC-voltage dependence; ageing.
+.subckt C_GCJ21BC72A105KE02L_SI 1 2
+C1 1 a {1u*kc}
+R1 a 2 10m
+.ends C_GCJ21BC72A105KE02L_SI
+.subckt C_GCJ32DC72A475KE01L_SI 1 2
+C1 1 a {4.7u*kc}
+R1 a 2 10m
+.ends C_GCJ32DC72A475KE01L_SI
+.subckt C_GCJ188R72A104KA01D_SI 1 2
+C1 1 a {100n*kc}
+R1 a 2 10m
+.ends C_GCJ188R72A104KA01D_SI
+.subckt C_GRM32EC72A106KE05L_SI 1 2
+C1 1 a {10u*kc21}
+R1 a 2 10m
+.ends C_GRM32EC72A106KE05L_SI

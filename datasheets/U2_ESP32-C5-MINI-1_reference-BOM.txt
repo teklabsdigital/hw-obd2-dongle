@@ -1,0 +1,33 @@
+Cell text of 05_Bom/BOM_ESP32-C5-MINI-1-N4.xlsx, inside datasheets/U2_ESP32-C5-MINI-1_reference-design/esp32-c5-mini-1-n4_reference_design.zip (zip date 2025-12-03). Dumped by BR-02-37 on 2026-11-27 with a standard-library script (sheet1 only; one row per line, cells separated by tabs).
+BOM_ESP32-C5-MINI-1-N4
+Item	Quantity	Reference	Value	Package	ICs	Description	Notes
+1	1	C1	TBD	C0201	Capacitor	Ceramic Capacitor	Defined by RF Test
+2	1	C2	TBD	C0201	Capacitor	Ceramic Capacitor	Defined by RF Test
+3	3	C19, C20, C26	1 uF / 6.3 V (20%)	C0201	Capacitor	Ceramic Capacitor
+4	4	C4, C8, C12, C15	0.1 uF / 6.3 V (10%)	C0201	Capacitor	Ceramic Capacitor
+5	3	C6, C21, C29	10 uF / 6.3 V (20%)	C0402	Capacitor	Ceramic Capacitor
+6	1	C10	2.7 pF / 50 V (0.1 pF)	C0201	Capacitor	Ceramic Capacitor
+7	1	C7	2.7 pF / 50 V (0.1 pF)	C0201	Capacitor	Ceramic Capacitor
+8	1	C14	10 nF / 10 V (10%)	C0201	Capacitor	Ceramic Capacitor
+9	1	C16	0.6 pF / 50 V (0.1 pF)	C0201	Capacitor	Ceramic Capacitor
+10	1	C17	1.0 pF / 50 V (0.1 pF)	C0201	Capacitor	Ceramic Capacitor
+11	1	C23	TBD	C0201	Capacitor	Ceramic Capacitor	Defined by RF Test
+12	1	L2	TBD	L0201	Inductor	SMD Inductor	Defined by RF Test
+13	1	C22	TBD	C0201	Capacitor	Ceramic Capacitor	Defined by RF Test
+14	1	C24	TBD	C0201	Capacitor	Ceramic Capacitor	Defined by RF Test
+15	1	L3	TBD	L0201	Inductor	SMD Inductor	Defined by RF Test
+16	1	C25	TBD	C0201	Capacitor	Ceramic Capacitor	Defined by RF Test
+17	1	L5	TBD	L0201	Inductor	SMD Inductor	Defined by RF Test
+18	1	D1	3.3 V TVS Diode	SOD882	ESD / TVS	TVS Diode, Bi-Direction, 3.3V
+19	1	L7	2.4 nH (0.1 nH), 500 mA	L0201	Inductor	SMD Inductor
+20	1	R1	24 nH (3%), 140 mA	R0201	Inductor	SMD Inductor	Defined by RF Test
+21	1	R2	499 ohm (1%), 1/20 W	R0201	Resistor	Chip Resistor
+22	1	U1	ESP32-C5HF4	QFN48_0P4_6_E4P7	Chip	MCU + 2.4 & 5 GHz dual band Wi-Fi 6 + Bluetooth 5 + Zigbee + Thread + 4 MB Flash
+23	1	U3	Dual Band Diplexer	DIPLEXER8_0P5_1P6X0P8	Dual Band Diplexer	Dual Band Diplexer, f1=4900~5950 MHz, f2=2400~2500 MHz, Insertion Loss 1.1 dB max in f1, 0.5 dB max in f2, 1W max
+24	1	Y1	48 MHz Cystal	XTAL2016	Crystal	48 MHz, +/- 8 ppm at 25 C, 11.1 pF, Typ. Drive Level 10 uW
+25	1	Shield Box	ESP32-C5-MINI-1 Shield Box	-	-	V1.0, Shield Box Size: 13.55 mm * 14 mm * 1.6 mm, Material: C7701R-H
+26	1	PCB	ESP32-C5-MINI-1 PCB	-	-	ESP32-C5-MINI-1, V1.3, 4L, 13.2 mm * 16.6 mm * 0.8 mm, Halogen-free, Matte black for Solder mask and white for silkscreen, immersion gold and 50 ohm impedance control
+
+*Please be noted that C22, C23, C24, C25, L2, L3 and L5 are recommended to use Murata for good quality and accuracy. Those values should be obtained after real RF tuning.
+*Please see this link for RF tuning process: https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c5/schematic-checklist.html#rf-tuning.
+*Please note that C1 and C2 varies with the actual PCB board. Please see this link for crystal tuning process: https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c5/schematic-checklist.html#external-crystal-clock-source-compulsory.

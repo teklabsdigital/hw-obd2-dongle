@@ -1,0 +1,36 @@
+JLCPCB order form, "Layer Stackup" dialog, read from JLCPCB_order-form_stackup-dialog_1.0mm.png
+Source: screenshot of the JLCPCB PCB order form's stack-up dialog given by the user, 2026-11-27 (DC-094). Image 1708 x 1158 pixels. Transcribed by BR-02-11, 2026-11-27, by eye from the image; every value below is as printed on it.
+
+Title: Layer Stackup
+Settings line: Layers: 4 | Thickness: 1.0 | Outer Copper Weight: 1 | Inner Copper Weight: 0.5
+
+Buttons, in screen order (left to right, row by row), 13 in all; JLC04101H-7628 is selected (blue outline and tick):
+1 No requirement
+2 JLC04101H-7628   [selected]
+3 JLC04101H-3313
+4 JLC04101H-1080
+5 JLC04101H-7628A
+6 JLC04101H-1080A
+7 JLC04101H-3313A
+8 JLC04101H-2116
+9 JLC04101H-2116A
+10 JLC04101H-1080B
+11 JLC04101H-2116C
+12 JLC04101H-7628B
+13 JLC04101H-7628C
+No finished thickness, price or "Standard" / "Special" mark is shown on the buttons.
+
+Layer table of the selected stack-up:
+Layer | Material Type | Thickness | (side cell)
+Top Layer | Copper | 0.035mm |
+Prepreg | 7628*1 | 0.21040mm |
+Inner Layer L2 | Copper | 0.0152mm | 0.5mm H/HOZ without copper (one cell beside L2, Core and L3)
+Core | Core | 0.5mm |
+Inner Layer L3 | Copper | 0.0152mm |
+Prepreg | 7628*1 | 0.21040mm |
+Bottom Layer | Copper | 0.035mm |
+Buttons at the bottom: Close, Confirm.
+
+Comparison of the names (BR-02-11):
+- With the saved page datasheets/JLCPCB_controlled-impedance-stackup.pdf (BR-02-06, design/fab-capabilities.csv row stackup_4layer_1.0mm): the same 13 entries in the same order, No requirement included. No difference.
+- With the calculator's list as DC-088 records it (13 named stack-ups with finished thickness): the calculator names JLC04101H-2116B, which this dialog does not offer; this dialog offers No requirement, which is not a named stack-up. The calculator's whole list is not in the project, so any other difference cannot be told.

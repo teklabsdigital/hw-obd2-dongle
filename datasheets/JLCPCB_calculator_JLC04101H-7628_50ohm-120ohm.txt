@@ -1,0 +1,25 @@
+JLCPCB impedance calculator (https://jlcpcb.com/pcb-impedance-calculator), screenshot given by the user, 2026-11-29.
+Values read from JLCPCB_calculator_JLC04101H-7628_50ohm-120ohm.png. In force: this is the stack-up the user settled on ("this is where we landed"); it replaces JLC04101H-3313A.
+
+Stack-up (selected tab): JLC04101H-7628 (Standard/Finished thickness 1.02mm±10%), marked recommended. 4 layers, 1 oz outer, 0.5 oz inner.
+Impedance Tolerance (±): 0.5 %
+
+Impedance table:
+Impedance (ohm) | Type                             | Signal Layer | Top Ref | Bottom Ref | Trace Width (mil) | Trace Spacing (mil) | Impedance trace to copper (mil)
+50              | Coplanar Single Ended            | L1           | /       | L2         | 13.7300           | /                   | 20.0000
+120             | Differential Pair (Non coplanar) | L1           | /       | L2         | 7.7500            | 15.7000             | /
+
+In mm (1 mil = 0.0254 mm, conversion not printed): 13.73 mil = 0.3487 mm; 20.0 mil = 0.508 mm; 7.75 mil = 0.1969 mm; 15.7 mil = 0.3988 mm.
+
+Stack-up table:
+Layer   | Material                     | Thickness (mil) | Thickness (mm)
+L1      | Outer Copper Weight1oz       | 1.38            | 0.0350
+Prepreg | 7628, RC 49%, 8.6 mil        | 8.28            | 0.2104
+L2      | Inner Copper Weight          | 0.60            | 0.0152
+Core    | 0.5mm H/HOZ without copper   | 19.68           | 0.5000
+L3      | Inner Copper Weight          | 0.60            | 0.0152
+Prepreg | 7628, RC 49%, 8.6 mil        | 8.28            | 0.2104
+L4      | Outer Copper Weight1oz       | 1.38            | 0.0350
+
+Sum of the mm column (by hand, not printed): 1.0212 mm.
+Other tabs visible: ...4101H-1080B (Special, finished 1.02mm±10%), JLC04101H-3313 (Finished thickness 1.00mm±10%).

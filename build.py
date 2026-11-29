@@ -1,11 +1,13 @@
 """Build everything from the generator scripts (scripts/), in order.  All output goes into
 the KiCad project folder hardware/:
 
-    sch      gen_obd.py   -> obd2_dongle.kicad_sch (+ overview, qc_report pages, symbol library,
-                             library tables, project file)
+    sch      gen_obd.py   -> obd2_dongle.kicad_sch (+ overview, qc_report and firmware pages, symbol
+                             library, library tables, project file; the firmware page is read from
+                             firmware/README.md)
     erc      kicad-cli    electrical rule check; stops on any violation
     netlist  kicad-cli    -> obd2_dongle.net (its absolute source path made relative)
-    bom      kicad-cli    -> obd2_dongle_bom.csv (grouped, with manufacturer and supplier numbers)
+    bom      kicad-cli    -> obd2_dongle_bom.csv (grouped, with manufacturer and supplier numbers
+                             and a DNP column for not-fitted parts)
     board    gen_pcb.py   -> obd2_dongle.kicad_pcb, placed and routed, then KiCad's DRC (DRC.json)
     fab      gen_fab.py   -> jlcpcb/ (Gerber zip, JLCPCB BOM and placement files)
 
@@ -33,10 +35,13 @@ import kicad_env  # noqa: E402
 NAME = "obd2_dongle"
 SCH, NET, PCB, BOM = NAME + ".kicad_sch", NAME + ".net", NAME + ".kicad_pcb", NAME + "_bom.csv"
 STAGES = ("sch", "erc", "netlist", "bom", "board", "fab")
+# ${DNP} is KiCad's do-not-populate attribute of each symbol ("DNP" or empty).  It is a column and a
+# grouping key, so fitted and not-fitted parts of the same value never share a line (DC-165).
 BOM_FIELDS = ("Reference", "${QUANTITY}", "Value", "Manufacturer", "MPN", "Supplier", "Supplier PN",
-              "Footprint", "Datasheet")
+              "Footprint", "Datasheet", "${DNP}")
 BOM_LABELS = ("Reference", "Qty", "Value", "Manufacturer", "MPN", "Supplier", "Supplier PN",
-              "Footprint", "Datasheet")
+              "Footprint", "Datasheet", "DNP")
+BOM_GROUP = ("Value", "Footprint", "MPN", "${DNP}")
 
 
 def run(cmd, what):
@@ -103,7 +108,7 @@ def sanitise_netlist(path):
 
 def stage_bom():
     cli("sch", "export", "bom", "--fields", ",".join(BOM_FIELDS), "--labels", ",".join(BOM_LABELS),
-        "--group-by", "Value,Footprint,MPN", "--ref-range-delimiter", "", "-o", BOM, SCH)
+        "--group-by", ",".join(BOM_GROUP), "--ref-range-delimiter", "", "-o", BOM, SCH)
 
 
 def stage_board():

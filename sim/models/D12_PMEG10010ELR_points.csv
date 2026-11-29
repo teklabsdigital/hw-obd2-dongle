@@ -1,0 +1,7 @@
+id,scenario,corner,setup,measure,limit_low,limit_high,source
+P1,VF at 0.1 A,25C,D1 a 0 PMEG10010ELR_SI;I1 0 a DC 0.1;.op,final v(a),,0.565,Table 7 p5 (VF 505 mV typ 565 mV max at IF 0.1 A 25 C)
+P2,VF at 0.5 A,25C,D1 a 0 PMEG10010ELR_SI;I1 0 a DC 0.5;.op,final v(a),,0.71,Table 7 p5 (VF 640 mV typ 710 mV max at IF 0.5 A 25 C)
+P3,VF at 1 A,25C,D1 a 0 PMEG10010ELR_SI;I1 0 a DC 1;.op,final v(a),,0.77,Table 7 p5 (VF 710 mV typ 770 mV max at IF 1 A 25 C)
+P4,VF at 0.1 mA,25C,D1 a 0 PMEG10010ELR_SI;I1 0 a DC 100u;.op,final v(a),0.25,0.33,Fig. 4 p6 curve (5) 25 C typical: about 0.29 V at 0.1 mA (read from graph)
+P5,reverse current at 100 V,25C,D1 0 a PMEG10010ELR_SI;V1 a 0 DC 100;.op,final i(v1) scale -1,,150n,Table 7 p5 (IR 40 nA typ 150 nA max at VR 100 V 25 C)
+P6,reverse current at 110 V (breakdown shown),25C,D1 0 a PMEG10010ELR_SI;V1 a 0 DC 110;.op,final i(v1) scale -1,1m,,Table 7 p5 (V(BR)R 100 V min at IR 1 mA: above it the model must conduct)

@@ -1,0 +1,15 @@
+* L2 Murata LQH3NPZ4R7MMEL (4.7 uH): stand-in model, written for BR-02-46.
+* Pins: 1 2 (symbol pins 1 and 2).
+* Figures and where they come from (datasheets/L2alt_LQH3NPZ4R7MMEL.pdf):
+*   L1 4.7 uH times the global parameter kl2: "Inductance Nominal value (uH) 4.7 Tolerance (%) +/-20"
+*   (3 Part Number and Rating; 7.1, p1, DS-1197). Every scenario sets kl2: 1 nominal; 0.7 for
+*   "inductance will be within +/-30% of initial inductance value" at the rated current (DS-1200);
+*   lower values are bounding cases for saturation, assumed (no saturation curve is in the file).
+*   R1 0.10 ohm: "DC resistance (ohm) 0.10+/-20%" (7.2, p1, DS-1198).
+* What it leaves out: saturation (the inductance does not fall with current here; scenarios bound it
+* with kl2); core loss and the rise of resistance with frequency; self-resonance (40 MHz minimum,
+* DS-1199) and the winding capacitance; the +/-20 % tolerances as corners; heating.
+.subckt LQH3NPZ4R7MMEL_SI 1 2
+L1 1 a {4.7u*kl2}
+R1 a 2 0.10
+.ends LQH3NPZ4R7MMEL_SI

@@ -1,0 +1,507 @@
+
+===== page 1 =====
+Application Report
+SNVA166A–September 2006–Revised April 2013
+AN-1481 Controlling Output Ripple and Achieving ESR
+Independence in Constant On-Time (COT) Regulator
+Designs
+.....................................................................................................................................................
+ABSTRACT
+Of all the voltage regulator control strategies ever devised, the hysteretic regulator is probably about the
+simplest. This control methodology simply turns a switch on when the output voltage is below a reference
+and turns the switch off when the output rises to a slightly higher reference. The output ripple is therefore
+a direct function of the difference between the upper and lower reference threshold, the hysteresis
+amplitude. It’s hard to imagine something much simpler and, as usual, with simplicity comes performance
+shortcomings.
+Contents
+1 Introduction.................................................................................................................. 2
+2 Conclusion................................................................................................................... 9
+List of Figures
+1 Typical LM5010A Application Circuit..................................................................................... 2
+2 Output Ripple and Switch Node Voltage With 22 µF Output Cap and 1.5 Ω ESR................................. 3
+3 Output Ripple and Switch Node Voltage With 22 µF Output Cap and Zero ESR.................................. 3
+4 375 mΩ ESR Design. Note the Addition of C7.......................................................................... 4
+5 Output Ripple and Switch Node With ESR = 375 mΩ and C7 Added............................................... 4
+6 Adding a 10 µF Tantalum Capacitor at the Load....................................................................... 5
+7 Ripple Voltage and Switch Node With a 2.2 µF Ceramic Capacitor at the Load................................... 5
+8 Adding 375 mΩ in Series With the DC Current Path................................................................... 6
+9 Ripple Voltage and Switch Node With 375 mΩ in Series With the DC Current Path.............................. 6
+10 Ripple Voltage With Feedback Ripple Synthetically Generated...................................................... 7
+11 Artificial Ripple Generation................................................................................................ 7
+12 DCM Operation.............................................................................................................. 9
+All trademarks are the property of their respective owners.
+SNVA166A–September 2006–Revised April 2013 Submit Documentation Feedback
+AN-1481 Controlling Output Ripple and Achieving ESR Independence in
+Constant On-Time (COT) Regulator Designs
+Copyright © 2006–2013, Texas Instruments Incorporated
+1
+===== page 2 =====
+Introduction www.ti.com
+1 Introduction
+A major disadvantage of the hysteretic architecture is a very large variation in switching frequency as the
+input voltage varies. An attempt to improve this situation called constant on-time control (COT) provides
+dramatically better frequency control while only adding a very modest increase in complexity. A one-shot
+timer is inserted into the signal path. The period of the one-shot is an inverse function of the input voltage.
+The on-time programming requires only a single resistor to VIN. Deep down underneath it all, it’s still a
+hysteretic control circuit however, and it therefore still has a need for some ripple voltage at its feedback
+pin. The upper threshold is eliminated, being replaced by the programmed on-time. But the lower
+threshold still requires the output voltage to have enough ripple to be able to distinguish the falling output
+turn-on point.
+Unfortunately, this required ripple component can get larger than desired in some cases and, if using all
+ceramic output capacitors, will be phase shifted by 90 degrees to the desired timing relationship to the
+main switch. What follows is a collection of circuits that address these problems and can allow
+dramatically lower output ripple in addition to complete ESR independence in some cases, with only a
+very slight increase in circuit complexity.
+The LM5010A is shown throughout the examples below, but the same circuit tricks will work with any of
+TI’s COT regulators including the LM5007, LM5008, and LM5009 and should, at least in principle, work
+with pure hysteretic designs as well. Some of the more recently introduced parts like the LM3100
+incorporate the kinds of methodologies outlined here internally, in order to achieve ESR independence.
+The circuits that follow were configured for a nominal 10 V out at 1.25A with an input range of 15 to 75 V.
+Most of the testing was done with 30 V in.
+15V - 75V
+VIN VCC
+C4
+0.1 PF
+C5
+0.022 PF
+Input
+7V START-UP
+REGULATOR
+LM5010A
+C1
+2.2 PF
+C2
+Vcc
+UVLO
+THERMAL
+SHUTDOWN
+GND
+2.2 PF
+R3
+150k
+VIN
+Sense
+Bypass Switch
+Q2
+ON TIMER
+Ron
+START
+COMPLETE
+265 ns
+OFF TIMER
+START
+COMPLETE
+0.65V
+Shutdown
+Input
+C3
+0.022 PF
+RON/SD
+SS
+BST
+Gate Drive
+UVLO
+SD
+VIN
+2.5V
+11.5 PA
+Q1
+LOGIC
+DRIVER
+LEVEL
+SHIFT
+Driver
+L1
+47 PH
+VOUT
+FB
+REGULATION
+COMPARATOR
+2.9V
+OVER-VOLTAGE
+COMPARATOR
+CURRENT LIMIT
+COMPARATOR
+SW
+I SEN
+D1
++
+-
+62.5 mV
+RTN
+-
++
+SGND
+R1
+3k
+R2
+1k
+C6
+22 PF
+RSENSE
+50 m:
+GND
+Figure 1. Typical LM5010A Application Circuit
+Figure 1 shows an LM5010A block diagram and typical application circuit. Note the On-Timer block with its
+programming resistor, R3. This resistor sets the operating frequency by determining the on-time based on
+the input voltage. The regulation comparator looks at the output voltage through the feedback divider
+consisting of R1and R2. This circuit will function correctly as long as the output capacitor, C6 has sufficient
+ESR to look resistive at the switching frequency. An aluminum electrolytic capacitor with roughly 1.5 Ω of
+ESR will work nicely.
+2 AN-1481 Controlling Output Ripple and Achieving ESR Independence in Constant On-Time (COT) Regulator Designs SNVA166A–September 2006–Revised April 2013
+Submit Documentation Feedback
+Copyright © 2006–2013, Texas Instruments Incorporated
+===== page 3 =====
+www.ti.com Introduction
+The LM5010A regulates the bottom of the output ripple triangle as seen at the feedback divider at 2.5 V
+nominally. When VOUT decays below this levelm a programmed on-time is initiated that forces the output
+higher and the FB pin voltage a bit above 2.5 V. This process repeats. The switching frequency and
+output ripple are therefore controlled by the programmed on-time. Programming a longer on-time will
+reduce the switching frequency and increase the output ripple, all other things being equal. If the output
+capacitor is made extremely large with proportionally lower ESR there will be very little signal in the form
+of output ripple and the circuit will become rather noise sensitive due to the feedback signal’s low signal to
+noise ratio. A similar problem arises if a very low ESR ceramic capacitor is used due to the low signal
+amplitude and the fact that the desired information will get phase shifted by 90°
+.
+Figure 2 was shot with a 22 µF ceramic output capacitor in series with a 1.5 Ω resistor. This provides for a
+finite and well controlled ESR. The switcher is quite stable and well behaved but the output ripple is
+approximately 500 mV pk-pk on a 10 V output.
+1.00V
+20.0V
+1Ps
+Figure 2. Output Ripple and Switch Node Voltage With 22 µF Output Cap and 1.5 Ω ESR
+In many cases, this can be a perfectly acceptable result and the design can be considered completed. But
+what happens if the 1.5 Ω is eliminated in an effort to reduce the ripple? Figure 3 shows the disappointing
+results of doing this.
+0.50V
+20.0V
+5 Ps
+Figure 3. Output Ripple and Switch Node Voltage With 22 µF Output Cap and Zero ESR
+SNVA166A–September 2006–Revised April 2013 Submit Documentation Feedback
+AN-1481 Controlling Output Ripple and Achieving ESR Independence in
+Constant On-Time (COT) Regulator Designs
+Copyright © 2006–2013, Texas Instruments Incorporated
+3
+===== page 4 =====
+Introduction www.ti.com
+Notice that the switching pulses come in bunches and the ripple looks nearly sinusoidal. The ripple
+amplitude has been cut approximately in half, but at the expense of proper operation. A look at the circuit
+design provides the first clue as to where to start the improvement process. Note that the R1/R2 divider is
+used to provide feedback to the regulator and set the desired output voltage. The reference voltage for the
+regulator depicted here is 2.5 V so there’s a 4:1 divider for a 10 V output. This divider attenuates the ripple
+voltage as well as the DC level and therefore reduces the available AC signal to the control circuit. If the
+top divider resistor, R1, is bypassed with a capacitor that’s a low impedance relative to R1 at the switching
+frequency, a significant improvement in AC signal is obtained while having no effect on the DC regulation.
+Setting the break frequency at roughly 1/10 of the switching frequency is a good place to start. With a 500
+kHz switching frequency, that implies a 50 kHz cutoff frequency for the RC, so C = 1/2πRF. With R1 at 3
+kΩ the capacitor value calculates to approximately 1000 pF. Since this will gives a 4X increase in the AC
+feedback signal you should in theory be able to reduce the ESR by a factor of 4 and get proper operation
+again. That translates to an ESR of 375 mΩ. The revised circuit is shown in Figure 4:
+VCC
+Input
+15 V - 75V
+VIN
+C4
+0.1 PF
+C5
+0.022 PF
+C1
+2.2 PF
+C2
+2.2 PF
+BST
+GND
+R3
+150k
+RON/SD
+LM5010A
+L1
+47 PH
+Shutdown
+Input
+SW
+VOUT
+SS
+D1
+C3
+0.022 PF
+I SEN
+C7
+1000 pF
+R4
+0.375
+C6
+22 PF
+RTN SGND
+FB
+R1
+3k
+R2
+1k
+GND
+Figure 4. 375 mΩ ESR Design. Note the Addition of C7.
+Figure 5 shows the results are about as predicted. Ripple is down to approximately 150 mV pk-pk and the
+switching frequency is nearly the same as in the prior example.
+200 mV
+20.0V
+2 Ps
+Figure 5. Output Ripple and Switch Node With ESR = 375 mΩ and C7 Added
+4 AN-1481 Controlling Output Ripple and Achieving ESR Independence in Constant On-Time (COT) Regulator Designs SNVA166A–September 2006–Revised April 2013
+Submit Documentation Feedback
+Copyright © 2006–2013, Texas Instruments Incorporated
+===== page 5 =====
+www.ti.com Introduction
+Something to pay close attention to on designs that depend on the filter cap’s ESR for proper operation is
+the effect of additional capacitance located at the load. In general, as long as the additional capacitance is
+a few inches from the regulator’s output capacitor, there will be sufficient lead inductance isolating the two
+parts that operation will not be adversely effected. Here’s an example of adding a 10 µF, 35 V, 125 mΩ
+ESR tantalum capacitor approximately 1 inch from the main output capacitor. As you can see, the ripple is
+now down to approximately 35 mV pk-pk.
+Figure 6. Adding a 10 µF Tantalum Capacitor at the Load
+Adding a fairly large ceramic capacitor close to the output capacitor does have the potential to cause
+problems. Here’s what happened to the circuit when a 2.2 µF ceramic was connected close to the output:
+The switching pulses are starting to bunch up again. Placing the additional filter capacitor effectively in
+parallel with the ESR of the main output capacitor is causing the problem. If the corner frequency of the
+added capacitor and the main output capacitor’s ESR is near the switching frequency of the regulator, the
+effective ESR starts to get reduced and the ripple the control circuit “sees” becomes attenuated. Only if
+you can guarantee sufficient trace inductance to effectively isolate the additional capacitance from the
+main output capacitor, will normal operation be ensured. Of course, it’s difficult to know for sure that this
+will be the case. Another possible solution to the problem is to configure the circuit as shown in Figure 8.
+Figure 7. Ripple Voltage and Switch Node With a 2.2 µF Ceramic Capacitor at the Load
+SNVA166A–September 2006–Revised April 2013 Submit Documentation Feedback
+AN-1481 Controlling Output Ripple and Achieving ESR Independence in
+Constant On-Time (COT) Regulator Designs
+Copyright © 2006–2013, Texas Instruments Incorporated
+5
+===== page 6 =====
+Introduction www.ti.com
+VCC
+Input
+15 V - 75V
+VIN
+C4
+0.1 PF
+C1
+2.2 PF
+C2
+2.2 PF
+BST
+GND
+R3
+150k
+RON/SD
+LM5010A
+C5
+0.022 PF
+L1
+47 PH
+Shutdown
+Input
+SW
+SS
+D1
+R4
+0.375
+C3
+0.022 PF
+I SEN
+VOUT
+C7
+1000 pF
+RTN SGND
+FB
+R1
+3k
+R2
+1k
+C6
+22 PF
+GND
+Figure 8. Adding 375 mΩ in Series With the DC Current Path
+In this case, the 375 mΩ resistor, R4, is in series with the DC output current path. The ripple on C6 will be
+very small and in fact can be made arbitrarily small by making C6 larger, if desired. The downside is that
+the feedback is now taken up stream of R4 so the load regulation is substantially degraded and significant
+power is dissipated in R4. When used in conjunction with C7, however, the magnitude of these issues can
+be kept reasonably small for relatively high output voltage designs. In the example shown here for a load
+change from zero to 1.0A the output voltage droops roughly 400 mV. But the ripple is now down to a little
+over 10 mV pk-pk. This circuit is completely immune to adding more filter capacitance at the load,
+regardless of the trace inductance of the interconnect.
+200 mV
+20.0V
+1 Ps
+Figure 9. Ripple Voltage and Switch Node With 375 mΩ in Series With the DC Current Path
+6 AN-1481 Controlling Output Ripple and Achieving ESR Independence in Constant On-Time (COT) Regulator Designs SNVA166A–September 2006–Revised April 2013
+Submit Documentation Feedback
+Copyright © 2006–2013, Texas Instruments Incorporated
+===== page 7 =====
+www.ti.com Introduction
+The resulting ripple waveform is shown in Figure 10.
+Figure 10. Ripple Voltage With Feedback Ripple Synthetically Generated
+VIN
+VCC
+C4
+0.1 PF
+Input
+15 V - 75V
+C1
+2.2 PF C2
+2.2 PF
+BST
+GND
+R3
+150k
+RON/SD
+LM5010A
+Shadow
+Input
+SW
+SS
+D1
+C3
+0.022 PF
+I SEN
+C8
+2.2 PF
+RTN SGND
+FB
+C5
+0.022 PF
+L1
+47 PH
+R4
+3300 pF
+75k
+C7
+R1
+3k
+R2
+1k
+VOUT
+C6
+22 PF
+GND
+Figure 11. Artificial Ripple Generation
+SNVA166A–September 2006–Revised April 2013 Submit Documentation Feedback
+AN-1481 Controlling Output Ripple and Achieving ESR Independence in
+Constant On-Time (COT) Regulator Designs
+Copyright © 2006–2013, Texas Instruments Incorporated
+7
+===== page 8 =====
+Introduction www.ti.com
+Artificially generating the desired ripple information and feeding it to the controller to fool it into seeing
+what it expects to see is probably the best solution. This allows the output ripple to be made arbitrarily
+small and still have the circuit function correctly. There’s no degradation of the load regulation and no
+additional resistance in the power path. The R4, C7, and C8 network in Figure 11 form a triangle wave
+generator that provides the desired information to the FB pin. It does this by integrating the voltage across
+the inductor with R4 and C7, and AC coupling the resulting signal to the Feedback pin through C8. One
+way to think of this is that the inductor integrates the voltage impressed across it to produce a triangular
+current waveform. The resulting current flows through the ESR of the output capacitor producing a
+triangular voltage waveform for the feedback. The RC circuit shown here does a very similar thing. The
+capacitor, C7, integrates the current through R4, which is proportional to the voltage across it. This is the
+same voltage that appears across the inductor. As far as the feedback circuit is concerned, these are
+exactly the same thing. The ESR resistor from the previous circuits has been completely eliminated so the
+only ESR in the circuit is that of the 22 µF ceramic capacitor. This would leave a total ESR on the order of
+10 mΩ or so.
+The ripple is now on the order of 15 mV pk-pk. Notice too that the measured spike level is also somewhat
+reduced compared to the previous measurements. This is merely due to the fact that the switch node
+measurement has been removed. The additional scope probe connected to a noisy signal source was
+radiating energy that had been subsequently picked up by the ripple measurement probe. It’s a good
+practice to use a single probe when trying to make very accurate ripple measurements. Line regulation
+over an input range of 15 V to 50 V is measured at approximately 20 mV. This design is completely
+impervious to additions of large amounts of output capacitance. It requires zero ESR and will always
+remain well behaved. If the environment is noisy or the layout sub-optimal you simply reduce the time
+constant of the integrator and produce a bit more signal. Note that this will cause a slight change in the
+nominal output voltage due to the fact that the bottom, not the average of the ripple triangle is being
+regulated. If desired, the feedback divider ratio can be adjusted slightly to compensate.
+The design procedure for this technique is fairly simple. The impedance of the integrator capacitor should
+be small compared to the feedback divider impedance at the desired switching frequency. Since the
+divider in this case is a bit under 1000 Ω (1000 Ω in parallel with 3000 Ω) the impedance for C7 was
+chosen to be roughly 100 Ω at 500 kHz. That calculates to around 3300 pF. Since VIN- VOUT is very large
+compared to the ripple voltage being produced you can think of the resistor R4 as being a current source.
+The current is simply (VIN- VOUT)/R4. The desired ripple voltage was somewhat arbitrarily chosen to be 50
+mV pk-pk. A charging capacitor obeys the following: I/C = dV/dt. At 30V in the on time is roughly 650 ns.
+The dV term is the 50 mV ripple, and C is 3300 pF. Solving for I yields approximately 250 µA. R = (30 V-
+10 V)/250 µA so use R = 75 kΩ. The AC coupling cap should be 3 to 4 times larger than the integrator so
+a 0.01 µF was chosen. None of these values are very critical.
+One thing to observe is that the ripple can grow somewhat when the load gets light enough to force
+discontinuous conduction mode operation (DCM). In this case the pk-pk ripple approximately doubles at
+40 mA out and will increase to about 25 mV pk-pk at zero load. The upper trace is the switch node in
+DCM. The relatively high frequency ringing is the inductor resonating with the parasitic capacitance on the
+switch node. This capacitance consists of the diode capacitance, the high-side switch output capacitance,
+and any stray capacitance associated with the PCB layout. It is completely normal and expected in any
+regulator operating in DCM.
+8 AN-1481 Controlling Output Ripple and Achieving ESR Independence in Constant On-Time (COT) Regulator Designs SNVA166A–September 2006–Revised April 2013
+Submit Documentation Feedback
+Copyright © 2006–2013, Texas Instruments Incorporated
+===== page 9 =====
+www.ti.com Conclusion
+Figure 12. DCM Operation
+2 Conclusion
+It has been shown that a constant-on-time based regulator design is capable of delivering low output
+ripple while still maintaining much of the original simplicity. COT based regulators with no requirement for
+output capacitor ESR are quite practical, and the resulting designs are completely free of stability
+concerns due to large capacitive loads. Performance similar to much more complex clocked PWM
+systems is attained with none of the added design effort associated with feedback loop stabilization.
+SNVA166A–September 2006–Revised April 2013 Submit Documentation Feedback
+AN-1481 Controlling Output Ripple and Achieving ESR Independence in
+Constant On-Time (COT) Regulator Designs
+Copyright © 2006–2013, Texas Instruments Incorporated
+9
+===== page 10 =====
+IMPORTANT NOTICE
+Texas Instruments Incorporated and its subsidiaries (TI) reserve the right to make corrections, enhancements, improvements and other
+changes to its semiconductor products and services per JESD46, latest issue, and to discontinue any product or service per JESD48, latest
+issue. Buyers should obtain the latest relevant information before placing orders and should verify that such information is current and
+complete. All semiconductor products (also referred to herein as “components”) are sold subject to TI’s terms and conditions of sale
+supplied at the time of order acknowledgment.
+TI warrants performance of its components to the specifications applicable at the time of sale, in accordance with the warranty in TI’s terms
+and conditions of sale of semiconductor products. Testing and other quality control techniques are used to the extent TI deems necessary
+to support this warranty. Except where mandated by applicable law, testing of all parameters of each component is not necessarily
+performed.
+TI assumes no liability for applications assistance or the design of Buyers’ products. Buyers are responsible for their products and
+applications using TI components. To minimize the risks associated with Buyers’ products and applications, Buyers should provide
+adequate design and operating safeguards.
+TI does not warrant or represent that any license, either express or implied, is granted under any patent right, copyright, mask work right, or
+other intellectual property right relating to any combination, machine, or process in which TI components or services are used. Information
+published by TI regarding third-party products or services does not constitute a license to use such products or services or a warranty or
+endorsement thereof. Use of such information may require a license from a third party under the patents or other intellectual property of the
+third party, or a license from TI under the patents or other intellectual property of TI.
+Reproduction of significant portions of TI information in TI data books or data sheets is permissible only if reproduction is without alteration
+and is accompanied by all associated warranties, conditions, limitations, and notices. TI is not responsible or liable for such altered
+documentation. Information of third parties may be subject to additional restrictions.
+Resale of TI components or services with statements different from or beyond the parameters stated by TI for that component or service
+voids all express and any implied warranties for the associated TI component or service and is an unfair and deceptive business practice.
+TI is not responsible or liable for any such statements.
+Buyer acknowledges and agrees that it is solely responsible for compliance with all legal, regulatory and safety-related requirements
+concerning its products, and any use of TI components in its applications, notwithstanding any applications-related information or support
+that may be provided by TI. Buyer represents and agrees that it has all the necessary expertise to create and implement safeguards which
+anticipate dangerous consequences of failures, monitor failures and their consequences, lessen the likelihood of failures that might cause
+harm and take appropriate remedial actions. Buyer will fully indemnify TI and its representatives against any damages arising out of the use
+of any TI components in safety-critical applications.
+In some cases, TI components may be promoted specifically to facilitate safety-related applications. With such components, TI’s goal is to
+help enable customers to design and create their own end-product solutions that meet applicable functional safety standards and
+requirements. Nonetheless, such components are subject to these terms.
+No TI components are authorized for use in FDA Class III (or similar life-critical medical equipment) unless authorized officers of the parties
+have executed a special agreement specifically governing such use.
+Only those TI components which TI has specifically designated as military grade or “enhanced plastic” are designed and intended for use in
+military/aerospace applications or environments. Buyer acknowledges and agrees that any military or aerospace use of TI components
+which have not been so designated is solely at the Buyer's risk, and that Buyer is solely responsible for compliance with all legal and
+regulatory requirements in connection with such use.
+TI has specifically designated certain components as meeting ISO/TS16949 requirements, mainly for automotive use. In any case of use of
+non-designated products, TI will not be responsible for any failure to meet ISO/TS16949.
+Products Applications
+Audio www.ti.com/audio Automotive and Transportation www.ti.com/automotive
+Amplifiers amplifier.ti.com Communications and Telecom www.ti.com/communications
+Data Converters dataconverter.ti.com Computers and Peripherals www.ti.com/computers
+DLP® Products www.dlp.com Consumer Electronics www.ti.com/consumer-apps
+DSP dsp.ti.com Energy and Lighting www.ti.com/energy
+Clocks and Timers www.ti.com/clocks Industrial www.ti.com/industrial
+Interface interface.ti.com Medical www.ti.com/medical
+Logic logic.ti.com Security www.ti.com/security
+Power Mgmt power.ti.com Space, Avionics and Defense www.ti.com/space-avionics-defense
+Microcontrollers microcontroller.ti.com Video and Imaging www.ti.com/video
+RFID www.ti-rfid.com
+OMAP Applications Processors www.ti.com/omap TI E2E Community e2e.ti.com
+Wireless Connectivity www.ti.com/wirelessconnectivity
+Mailing Address: Texas Instruments, Post Office Box 655303, Dallas, Texas 75265
+Copyright © 2013, Texas Instruments Incorporated

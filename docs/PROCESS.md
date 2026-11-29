@@ -2,6 +2,8 @@
 
 > **Status: design only. Never built, simulated or tested.** See the [README](../README.md).
 
+> **Note (2026-11-28).** This page records how the **first board** was made: the ESP32-MINI-1-H4 module with an MCP2518FD CAN FD controller, on a 50 x 36 mm bench board. That board is in the git history under the tag `v1-esp32-mini`. The board in this repository now is a redesign around the ESP32-C5 chip with a printed antenna; the [README](../README.md) describes it. The history below stays as it happened. Its part names, designators, figures and expected check results are the first board's, not the current board's.
+
 This page describes how the dongle went from a written brief to JLCPCB files. It records what actually happened, including the parts that were repeated or went wrong. It is not an ideal process. Lesson IDs (L01, L02, ...) refer to the table in [AI_EVALUATION.md](AI_EVALUATION.md#lessons-and-what-could-be-improved).
 
 The sources are the session logs, the scripts and the quality-control (QC) report, page 3 of the schematic (text in `scripts/qc_report.py`). The session logs are not published, so the numbers taken from them cannot be checked from this repository. Where we infer something rather than read it, we say "we think".
@@ -186,7 +188,7 @@ At the end of every board run, `gen_pcb.py`:
    - the buck converter's ground island: the right pads, no stray ground vias.
 3. Prints the result.
 
-**Expected.**
+**Expected** (first board; the current board's expected results are in [CLAUDE.md](../CLAUDE.md#what-verified-means)).
 
 - DRC: 0 violations, 0 unconnected items.
 - 11 schematic-parity notes for J1. They are expected: bench header J1 has no pads for the J1962 pins it does not carry.
@@ -241,6 +243,8 @@ The process above is not complete. None of these happened:
 - **Windows or Linux.** The scripts have only been run on macOS.
 
 ## Hand-off to the build
+
+> **Note (2026-11-28).** This list is for the first board. Most items (U4, Y1's OSC_EN, TX_INH, J2, the SPI lines) do not exist on the current ESP32-C5 board. For the current board, start from sections 5 and 6 of its QC report (page 3 of the schematic) and the known limits in the [README](../README.md#known-limits-and-what-to-check-on-the-first-boards).
 
 The design stage ends here. The next stage is to build boards and test them. This list is where that stage should start. It is carried over from sections 5 and 6 of the QC report (`scripts/qc_report.py`). The QC report is the master copy, so check it for later changes.
 

@@ -2,7 +2,7 @@
 	(version 20260206)
 	(generator "gen_pcb")
 	(layer "F.Cu")
-	(descr "Murata LQH3NPN inductor, 3.0 x 3.0 x 1.4 mm, datasheet land pattern")
+	(descr "Murata LQH3NPN / LQH3NPZ inductor, 3.0 x 3.0 x 1.4 mm, datasheet land pattern")
 	(property "Reference" "REF**"
 		(at 0 -2.75 0)
 		(layer "F.SilkS")

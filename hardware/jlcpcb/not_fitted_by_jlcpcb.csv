@@ -1,4 +1,12 @@
 Designator,Value,Footprint,Manufacturer,MPN,Supplier,Supplier PN,Reason
-J1,OBD-II J1962,J1_Bench_PinHeader_1x05_P2.54mm,SparkFun,09911,DigiKey,1568-09911-ND,through-hole
-J2,JTAG 10p 1.27mm THT,PinHeader_2x05_P1.27mm_Vertical,Samtec,FTSH-105-01-L-D-K,Mouser,200-FTSH10501LDK,through-hole
-J3,UART0 / PROG,PinHeader_1x05_P1.27mm_Vertical,Harwin,M52-040023V0545,DigiKey,952-3510-ND,through-hole
+AE1,PCB antenna,PCB_Antenna_ESP32-C5-MINI-1_Mirrored,none: PCB copper,printed antenna (maker's MINI-1 shape),none,none,not a part: excluded from BOM and position files (board copper)
+C38,2.7p,C_0402_1005Metric,Murata,GJM1555C1H2R7WB01D,LCSC,C88890,do not populate (DNP)
+C44,tune,C_0402_1005Metric,to be chosen,to be chosen,to be chosen,to be chosen,do not populate (DNP)
+C45,tune,C_0402_1005Metric,to be chosen,to be chosen,to be chosen,to be chosen,do not populate (DNP)
+C46,C dnp,C_0402_1005Metric,to be chosen,to be chosen,to be chosen,to be chosen,do not populate (DNP)
+C47,C dnp,C_0402_1005Metric,to be chosen,to be chosen,to be chosen,to be chosen,do not populate (DNP)
+D9,TPD1E0B04,Texas_DPY0002A_0.6x1mm_P0.65mm,Texas Instruments,TPD1E0B04DPYR,LCSC,C1976014,do not populate (DNP)
+D10,TPD2E2U06,SOT-553,Texas Instruments,TPD2E2U06DRLR,LCSC,C1972959,do not populate (DNP)
+J1,OBD header 1x8,PinHeader_1x08_P2.54mm_Horizontal_NoPin4,XFCN,PZ254R-11-08P,LCSC,C492416,"through-hole, fitted by hand"
+J3,UART 1x5 1.27,PinHeader_1x05_P1.27mm_Vertical,Harwin,M52-040023V0545,DigiKey,952-3510-ND,"through-hole, fitted by hand"
+J4,USB 1x3 1.27,PinHeader_1x03_P1.27mm_Vertical,Harwin,M52-040023V0345,DigiKey,952-3508-ND,"through-hole, fitted by hand"
