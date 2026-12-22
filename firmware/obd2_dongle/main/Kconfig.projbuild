@@ -1,0 +1,3 @@
+config OBD_BENCH
+    bool "Test profile: simulated car, never for a vehicle"
+    default n

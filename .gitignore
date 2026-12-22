@@ -38,3 +38,9 @@ sim/*/results/
 # design/ has its own local git repository.
 /design/
 /hwskills/
+
+# firmware build output (sdkconfig is generated from sdkconfig.defaults)
+firmware/*/build/
+firmware/*/build-*/
+firmware/*/sdkconfig
+firmware/*/sdkconfig.old

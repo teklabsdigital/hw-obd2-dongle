@@ -1,0 +1,331 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+"""The checks that need no board: host tests of elm.c and policy.c, and rules about the source.
+DESIGN.md section 3 has the invariants (FW-n).
+
+  check               run them all; fw.sh does this before every build
+  check --plant       prove that every rule can fail: break a copy in each way, expect a failure
+  check --built DIR   rules about the finished program: settings and what is inside it
+"""
+import os
+import re
+import shutil
+import struct
+import subprocess
+import sys
+import tempfile
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def source(root):
+    files = {}
+    for name in sorted(os.listdir(os.path.join(root, "main"))):
+        if name.endswith((".c", ".h")):
+            with open(os.path.join(root, "main", name)) as f:
+                text = f.read()
+            # Comments and strings hold no code. Keep the line numbers.
+            text = re.sub(r"/\*.*?\*/", lambda m: "\n" * m[0].count("\n"), text, flags=re.S)
+            text = re.sub(r"//[^\n]*", "", text)
+            files[name] = re.sub(r'"(\\.|[^"\\\n])*"', '""', text)
+    return files
+
+
+# (invariant, what must not appear, files where it may)
+FORBIDDEN = [
+    ("FW-3 only can.c transmits on CAN", r"\btwai_(node_)?transmit\b", {"can.c", "bench.c"}),
+    ("FW-3 only can.c drives the transceiver", r"gpio_set_\w+\(\s*CAN_(TX|STB|SHDN)\s*,\s*0", {"can.c"}),
+    ("FW-5 every wait has a deadline", r"\bportMAX_DELAY\b|wait_all_done\([^)]*-1\)|while\s*\(\s*(1|true)\s*\)", set()),
+    ("FW-7 our code never allocates", r"\b(malloc|calloc|realloc|strdup|asprintf|heap_caps_\w*alloc|"
+     r"x(Task|Queue|StreamBuffer)Create|xSemaphoreCreate(Binary|Mutex|Counting))\s*\(", set()),
+    ("FW-14 no eFuse is ever written", r"\besp_efuse_(write|batch|set|disable|burn)|\bets_efuse|\befuse_ll", set()),
+    ("FW-14 no Wi-Fi", r"\besp_wifi|\besp_netif", set()),
+    ("FW-14 the USB pins are left alone", r"GPIO_NUM_1[34]\b|\bgpio_\w+\(\s*1[34]\b", set()),
+    ("FW-17 the phones are forgotten only on purpose", r"\bnvs_flash_erase\b", {"main.c"}),
+    ("FW-12 no phone address or key is printed", r"printf\([^;]*(peer_id_addr|peer_ota_addr|\bltk\b|->data|\.data\b)", set()),
+]
+
+
+def check_source(root):
+    bad = []
+    files = source(root)
+    for rule, pattern, allowed in FORBIDDEN:
+        for name, text in files.items():
+            for m in re.finditer(pattern, text):
+                if name not in allowed:
+                    bad.append("%s: main/%s:%d %s" % (rule, name, text[:m.start()].count("\n") + 1, m[0]))
+    # A send is reached in one place, and only through can_open(), which listens first
+    if len(re.findall(r"\btwai_node_transmit\s*\(", files["can.c"])) != 1:
+        bad.append("FW-3 can.c has more than one place that transmits")
+    if sum(len(re.findall(r"\btwai_node_delete\s*\(", t)) for t in files.values()) != 1:
+        bad.append("FW-7 a controller is deleted other than through can_delete()")
+    joins = re.findall(r"\bjoin\s*\(\s*kbps\s*,\s*(\w+)\s*\)", files["can.c"])
+    if joins != ["true", "false"]:
+        bad.append("FW-3 can.c: the bus is joined other than listening first, then normally: %s" % joins)
+    # The parked dongle asks nothing: the interpreter can only open the bus through this gate
+    opens = re.findall(r"\bcan_open\b[^;,\n]*", files["main.c"])
+    if opens != ["can_open(kbps)"] or "return !quiet && can_open(kbps);" not in files["main.c"]:
+        bad.append("FW-18 main.c opens the bus other than through the quiet gate: %s" % opens)
+    if not re.search(r"if \(quiet\) \{\s*can_close\(\);", files["main.c"]):
+        bad.append("FW-18 main.c does not leave the bus when quiet")
+    if not re.search(r"static bool interrupted\(void\).*?return [^;]*\bquiet;\n}", files["main.c"], re.S):
+        bad.append("FW-18 main.c: a request in progress does not end when quiet")
+    # Every loop without a condition, with what ends it
+    loops = {name: len(re.findall(r"for \([^;]*;;[^)]*\)", text)) for name, text in files.items() if name != "bench.c"}
+    expected = {"elm.c": 1,   # exchange(): ELM_REQUEST_MS
+                "can.c": 1,   # can_send(): CAN_SEND_MS
+                "main.c": 1}  # the main loop, under the watchdog
+    if {n: c for n, c in loops.items() if c} != expected:
+        bad.append("FW-5 a loop without a condition that nobody has looked at: %s" % loops)
+    for isr in ("on_received", "on_error", "on_sent", "on_edge"):
+        if not re.search(r"IRAM_ATTR\s+\w+\s+%s\(" % isr, files["can.c"]):
+            bad.append("FW-4 can.c: %s is not in RAM" % isr)
+    for name in ("sim.h", "bench.c"):
+        for other in ("main.c", "ble.c", "can.c", "elm.c", "policy.c"):
+            if re.search(r'#include\s+"%s"' % re.escape(name), open(os.path.join(root, "main", other)).read()):
+                bad.append("FW-9 %s includes %s" % (other, name))
+    for folder, _, names in os.walk(root):
+        if "build" not in folder and "idf_component.yml" in names:
+            bad.append("FW-15 a component download: %s/idf_component.yml" % folder)
+    return bad
+
+
+COMPILER = ["xcrun", "clang"] if sys.platform == "darwin" else ["cc"]
+STRICT = ["-std=c17", "-funsigned-char",  # as on the chip
+          "-Wall", "-Wextra", "-Werror", "-Wconversion", "-Wno-sign-conversion"]
+# (test program, its sources in main/, its arguments)
+HOST_TESTS = [
+    ("host_test", ("elm.c", "policy.c", "sim.c"), ["test/dialogues.txt"]),
+    ("hostile", ("elm.c", "policy.c"), []),
+    ("fuzz", ("elm.c", "policy.c"), ["1", "1500"]),
+    ("power_model", ("policy.c",), []),
+]
+
+
+def check_host(root):
+    main = os.path.join(root, "main")
+
+    def one(test):
+        name, sources, args = test
+        with tempfile.TemporaryDirectory() as tmp:
+            program = os.path.join(tmp, name)
+            build = subprocess.run(
+                COMPILER + STRICT + ["-O1", "-g", "-fsanitize=address,undefined", "-fno-sanitize-recover=all",
+                                     "-I" + main, os.path.join(root, "test", name + ".c")]
+                + [os.path.join(main, f) for f in sources] + ["-o", program], capture_output=True, text=True)
+            if build.returncode:
+                return ["host tests do not compile:\n" + build.stderr]
+            try:
+                run = subprocess.run([program] + args, cwd=root, capture_output=True, text=True, timeout=60)
+            except subprocess.TimeoutExpired:
+                return ["host tests: %s does not end" % name]
+            lines = (run.stdout + run.stderr).strip().splitlines()
+            return ["host tests: %s\n%s" % (name, "\n".join(lines[:40]))] if run.returncode else []
+
+    def analyse(name):
+        run = subprocess.run(["xcrun", "clang", "--analyze", "-std=c17", "-funsigned-char", "-I" + main, "-Xclang",
+                              "-analyzer-werror", "--analyzer-output", "text", os.path.join(main, name)],
+                             cwd=tempfile.gettempdir(), capture_output=True, text=True)
+        return ["static analysis: " + run.stderr] if run.returncode or run.stderr else []
+
+    with ThreadPoolExecutor(4) as pool:
+        jobs = [pool.submit(one, t) for t in HOST_TESTS]
+        if sys.platform == "darwin":
+            jobs += [pool.submit(analyse, f) for f in ("elm.c", "policy.c", "sim.c")]
+        return [b for job in jobs for b in job.result()]
+
+
+# (setting, value, invariant)
+SETTINGS = [
+    ("CONFIG_IDF_TARGET", '"esp32c5"', "FW-15"),
+    ("CONFIG_ESP_SYSTEM_HW_STACK_GUARD", "y", "FW-10"), ("CONFIG_FREERTOS_CHECK_STACKOVERFLOW_CANARY", "y", "FW-10"),
+    ("CONFIG_COMPILER_OPTIMIZATION_ASSERTIONS_ENABLE", "y", "FW-10"), ("CONFIG_ESP_INT_WDT", "y", "FW-10"),
+    ("CONFIG_ESP_TASK_WDT_PANIC", "y", "FW-10"), ("CONFIG_ESP_TASK_WDT_TIMEOUT_S", "5", "FW-10"),
+    ("CONFIG_TWAI_ISR_CACHE_SAFE", "y", "FW-4"), ("CONFIG_GPIO_CTRL_FUNC_IN_IRAM", "y", "FW-4"),
+    ("CONFIG_BT_NIMBLE_NVS_PERSIST", "y", "FW-1"), ("CONFIG_BT_NIMBLE_SM_SC", "y", "FW-1"),
+    ("CONFIG_BT_NIMBLE_SM_LEGACY", None, "FW-1"), ("CONFIG_BT_NIMBLE_MAX_BONDS", "3", "FW-1"),
+    ("CONFIG_BT_LE_LL_RESOLV_LIST_SIZE", "5", "FW-1"), ("CONFIG_BT_LE_DFT_TX_POWER_LEVEL_DBM_EFF", "9", "D-008"),
+    ("CONFIG_BT_NIMBLE_MAX_CCCDS", "9", "FW-1"), ("CONFIG_BT_NIMBLE_MAX_CONNECTIONS", "1", "FW-1"),
+    ("CONFIG_BT_NIMBLE_LOG_LEVEL_WARNING", "y", "FW-12"),
+    ("CONFIG_SECURE_BOOT", None, "FW-14"), ("CONFIG_SECURE_FLASH_ENC_ENABLED", None, "FW-14"),
+    ("CONFIG_NVS_ENCRYPTION", None, "FW-14"),
+]
+
+
+def symbols(path):
+    """The functions and variables in a 32-bit little-endian ELF file, by address."""
+    with open(path, "rb") as f:
+        elf = f.read()
+    shoff, = struct.unpack_from("<I", elf, 32)
+    size, count = struct.unpack_from("<HH", elf, 46)
+    heads = [struct.unpack_from("<10I", elf, shoff + i * size) for i in range(count)]
+    found = {}
+    for head in heads:
+        if head[1] == 2:  # the symbol table; head[6] names its strings
+            names = heads[head[6]][4]
+            for at in range(head[4], head[4] + head[5], 16):
+                name, value, _, info, _, section = struct.unpack_from("<IIIBBH", elf, at)
+                if info & 15 in (1, 2) and section:
+                    start = names + name
+                    found[elf[start:elf.index(b"\0", start)].decode()] = value
+    return found
+
+
+def check_built(folder, shipping=None, change=lambda text: text):
+    """`shipping` and `change` are for plant(): judge a build by the other rules, or with other settings."""
+    bad = []
+    with open(os.path.join(folder, "sdkconfig") if folder.endswith("bench") else
+              os.path.join(os.path.dirname(folder), "sdkconfig")) as f:
+        settings = change(f.read())
+    values = dict(re.findall(r"^(CONFIG_\w+)=(.*)$", settings, re.M))
+    for name, want, rule in SETTINGS:
+        if values.get(name) != want:
+            bad.append("%s setting %s is %s, not %s" % (rule, name, values.get(name), want))
+    bench = folder.rstrip("/").endswith("bench") if shipping is None else not shipping
+    if ("CONFIG_OBD_BENCH" in values) != bench:
+        bad.append("FW-9 the test profile is %s in %s" % ("on" if not bench else "off", folder))
+    inside = symbols(os.path.join(folder, "obd2_dongle.elf"))
+    if "app_main" not in inside or "esp_efuse_read_field_blob" not in inside:
+        bad.append("cannot read the symbols of the finished program")
+    # A bench build must have these, which shows that the check looks for the right thing
+    for name in ("sim_command", "sim_sent", "bench_command", "bench_start"):
+        if (name in inside) != bench:
+            bad.append("FW-9 %s is %s %s" % (name, "not in" if bench else "in", folder))
+    for name in sorted(inside):
+        if re.match(r"esp_efuse_(write|batch_write|utility_burn)|esp_wifi_start", name):
+            bad.append("FW-14 %s is linked into %s" % (name, folder))
+    # Whatever the interrupt handlers are, they must sit in RAM (0x4080....), not flash (0x42......)
+    for name in ("on_received", "on_error", "on_sent", "on_edge", "can_standby", "__wrap_esp_panic_handler"):
+        if inside.get(name, 0) >> 20 != 0x408:
+            bad.append("FW-4 %s is at 0x%x, not in RAM" % (name, inside.get(name, 0)))
+    return bad
+
+
+# (what to break, start of the failure it must cause, file, old text, new text)
+FAULTS = [
+    ("transmit outside can.c", "FW-3", "ble.c", "static uint32_t now_ms(void)", "void twai_transmit(void);\nstatic uint32_t now_ms(void)"),
+    ("wake the transceiver outside can.c", "FW-3", "main.c", "can_standby();", "gpio_set_level(CAN_STB, 0);"),
+    ("wait for ever", "FW-5", "ble.c", "pdMS_TO_TICKS(wait_ms)", "portMAX_DELAY"),
+    ("allocate", "FW-7", "elm.c", "static bool extended(", "void *leak(void) { return malloc(1); }\nstatic bool extended("),
+    ("write an eFuse", "FW-14 no eFuse", "main.c", "bench_start();", "esp_efuse_write_field_bit(0);"),
+    ("Wi-Fi", "FW-14 no Wi-Fi", "main.c", "bench_start();", "esp_wifi_start();"),
+    ("take the USB pins", "FW-14 the USB", "main.c", "{GPIO_NUM_2,", "{GPIO_NUM_13,"),
+    ("delete a controller too early", "FW-7 a controller", "can.c", "can_delete(node);", "twai_node_delete(node);"),
+    ("a second place that transmits", "FW-3 can.c has more", "can.c", "static void pins_idle(void)\n{", "static void pins_idle(void)\n{\n    twai_node_transmit(node, NULL, 0);"),
+    ("join without listening", "FW-3", "can.c", "join(kbps, true)", "join(kbps, false)"),
+    ("breaker in flash", "FW-4", "can.c", "static IRAM_ATTR bool on_error(", "static bool on_error("),
+    ("test code in the product", "FW-9", "main.c", '#include "bench.h"', '#include "bench.h"\n#include "sim.h"'),
+    ("print an address", "FW-12", "ble.c", 'printf("Bluetooth: connected\\n");', 'printf("%p", &d.peer_id_addr);'),
+    ("erase the store", "FW-17", "ble.c", "ble_store_clear()", "nvs_flash_erase()"),
+    ("policy: accept a wrong speed", "host tests:", "policy.c", ": BUS_WRONG;\n}", ": BUS_SILENT;\n}"),
+    ("policy: ignore errors among good frames", "host tests:", "policy.c", "? BUS_UNCLEAR", "? BUS_PROVEN"),
+    ("breaker: forgive on every good frame", "host tests:", "policy.h", "b->score = b->score - 1;", "b->score = 0;"),
+    ("breaker: unproven bus gets a second chance", "host tests:", "policy.h", "return !b->proven || ", "return "),
+    ("window: never closes", "host tests:", "policy.c", "w->open = false;", ""),
+    ("button: the wake-up press pairs", "host tests:", "policy.c", "if (!b->ready) {", "if (false) {"),
+    ("sleep with USB or the button held", "host tests:", "policy.c", "if (s->hold || ", "if ("),
+    ("the app keeps the car awake", "host tests:", "policy.c", "if (passed < ENGINE_OFF_MS) {", "if (passed < ENGINE_OFF_MS || policy_since(s->last_bus, now) < ENGINE_OFF_MS) {"),
+    ("sleep with the engine turning", "host tests:", "policy.c", "turning = s->turned &&", "turning = !s->turned &&"),
+    ("sleep while charging", "host tests:", "policy.c", "charging = policy_charging(s->battery_mv)", "charging = policy_charging(0)"),
+    ("believe the voltage for ever", "host tests:", "policy.c", " && policy_since(s->last_bus, now) < CHARGING_ALONE_MS", ""),
+    ("sleep on a busy bus", "host tests:", "policy.c", "    if (passed >= QUIET_SILENT_MS && policy_since(s->last_bus, now) >= QUIET_SILENT_MS", "    if (passed >= QUIET_SILENT_MS"),
+    ("never listen longer", "host tests:", "policy.c", "QUIET_FIRST_MS << p->rounds", "QUIET_FIRST_MS"),
+    ("no 24 V", "host tests:", "policy.c", "? CHARGING_24V_MV", "? CHARGING_12V_MV"),
+    ("elm: a standing engine turns", "host tests:", "elm.c", "(a[2] || a[3])", "true"),
+    ("elm: a request without end", "host tests:", "elm.c", " || clock - start >= ELM_REQUEST_MS", ""),
+    ("elm: show bytes that did not come", "host tests:", "elm.c", "f->len - 1u", "7"),
+    ("elm: flow control to everybody", "host tests:", "elm.c", "f.id == 0x7DF", "false"),
+    ("elm: never look for more modules", "host tests:", "elm.c", "return e->quick ?", "return true ?"),
+    ("elm: wait 50 ms after every answer", "host tests:", "elm.c", "count = enough(e, data, length, request);", "count = 0 * enough(e, data, length, request);"),
+    ("25 days ago is now", "host tests:", "policy.c", "UINT32_MAX - 1000", "INT32_MAX"),
+    ("figures that do not fit together", "host tests do not compile", "config.h", "#define QUIET_FIRST_MS 10000", "#define QUIET_FIRST_MS 4000"),
+    ("3 minutes awake for every frame", "host tests:", "policy.c", "if (p->woken &&", "if (false &&"),
+    ("elm: our own question eats a command", "host tests:", "elm.c", "int got = port->receive(&f, ELM_SLICE_MS);", "int got = port->interrupted() ? 0 : port->receive(&f, ELM_SLICE_MS);"),
+    ("elm: our own question opens the bus", "host tests:", "elm.c", "if (!port->engine_turning || !port->is_open()) {", "if (!port->engine_turning || (!port->is_open() && !port->open(500))) {"),
+    ("ask the car while quiet", "host tests:", "policy.c", "return !p->quiet && policy_since(p->since, now) >= ENGINE", "return policy_since(p->since, now) >= ENGINE"),
+    ("quiet does not end a request", "FW-18", "main.c", "|| stop || quiet;", "|| stop;"),
+    ("a loop nobody has looked at", "FW-5", "ble.c", "static uint32_t now_ms(void)\n{", "static uint32_t now_ms(void)\n{\n    for (;;) {}"),
+    ("read a value that was never set", "static analysis", "policy.c", "uint32_t ago = now - then;", "uint32_t ago; if (now) ago = now - then;"),
+    ("the quiet dongle still opens the bus", "FW-18", "main.c", "!quiet && can_open(kbps)", "can_open(kbps)"),
+    ("the quiet dongle stays on the bus", "FW-18", "main.c", "if (quiet) {\n            can_close();", "if (quiet) {"),
+    ("sleep when a command has just come", "host tests:", "policy.c", "ago > UINT32_MAX - 1000 ? 0 : ago", "ago"),
+    ("stranger may stay", "host tests:", "policy.c", "? PAIR_WINDOW_MS : STRANGER_MS", "? PAIR_WINDOW_MS : PAIR_WINDOW_MS"),
+    ("elm: no limit on a line", "host tests:", "elm.c", "e->length < ELM_LINE", "e->length < 4 * ELM_LINE"),
+    ("elm: a lost byte is ignored", "host tests:", "elm.c", "} else if (c == ELM_LOST) {\n        e->bad_line = true;",
+     "} else if (c == ELM_LOST) {"),
+    ("elm: late answers are shown", "host tests:", "elm.c", "return !one_pid ||", "return one_pid ||"),
+    ("elm: answers to another service are shown", "host tests:", "elm.c", "if (n < 1 || answer[0] != (uint8_t)(request[0] + 0x40)) {", "if (n < 1) {"),
+    ("elm: no flow control", "host tests:", "elm.c", "? from - 8 : request;", "? from - 7 : request;"),
+    ("elm: impossible protocol accepted", "host tests:", "elm.c", "digit >= '6' && digit <= '9'", "digit >= '1' && digit <= '9'"),
+]
+
+
+def plant():
+    # A check that fails on the healthy source would "catch" everything
+    for b in check_source(ROOT) + check_host(ROOT):
+        print("FAIL  the source is not clean, nothing planted: " + b)
+        return 1
+
+    def one(fault):
+        """Break a copy in one way. Returns (caught, what to print)."""
+        what, expected, name, old, new = fault
+        with tempfile.TemporaryDirectory() as tmp:
+            for part in ("main", "test"):
+                shutil.copytree(os.path.join(ROOT, part), os.path.join(tmp, part))
+            path = os.path.join(tmp, "main", name)
+            with open(path) as f:
+                text = f.read()
+            if text.count(old) != 1:
+                return False, "  STALE   %s: the text to break is there %d times" % (what, text.count(old))
+            with open(path, "w") as f:
+                f.write(text.replace(old, new))
+            bad = check_source(tmp) or check_host(tmp)
+            hit = [b for b in bad if b.startswith(expected)]
+            return bool(hit), "  %s  %s: %s" % ("caught " if hit else "MISSED ", what, " | ".join(
+                (hit or bad or ["nothing"])[0].splitlines()[:2])[:120])
+
+    missed = 0
+    with ThreadPoolExecutor(4) as pool:  # each in its own copy
+        for caught, line in pool.map(one, FAULTS):
+            print(line)
+            missed += not caught
+    total = len(FAULTS)
+
+    def judge(what, expected, bad):
+        nonlocal missed, total
+        total += 1
+        hit = [b for b in bad if b.startswith(expected)]
+        missed += not hit
+        print("  %s  %s: %s" % ("caught " if hit else "MISSED ", what, (hit or bad or ["nothing"])[0][:120]))
+
+    with tempfile.TemporaryDirectory() as tmp:
+        shutil.copytree(os.path.join(ROOT, "main"), os.path.join(tmp, "main"))
+        open(os.path.join(tmp, "main", "idf_component.yml"), "w").close()
+        judge("a component download", "FW-15", check_source(tmp))
+    shipping, bench = os.path.join(ROOT, "build"), os.path.join(ROOT, "build-bench")
+    if not (os.path.exists(shipping + "/checked") and os.path.exists(bench + "/checked")):
+        print("  not planted: faults in the finished program (build both profiles first)")
+    else:
+        judge("ship the test build", "FW-9 sim_command is in", check_built(bench, shipping=True))
+        for name, want, rule in SETTINGS:
+            judge("setting " + name, rule + " setting " + name, check_built(shipping, change=lambda text: (
+                text + "\n%s=n\n" % name)))
+    print("%d faults planted, %d caught" % (total, total - missed))
+    return missed
+
+
+def main():
+    if "--plant" in sys.argv:
+        return 1 if plant() else 0
+    if "--built" in sys.argv:
+        bad = check_built(os.path.abspath(sys.argv[-1]))
+    else:
+        bad = check_source(ROOT) + check_host(ROOT)
+    for b in bad:
+        print("FAIL  " + b)
+    print("checks: " + ("%d FAILED" % len(bad) if bad else "all passed"))
+    return 1 if bad else 0
+
+
+sys.exit(main())

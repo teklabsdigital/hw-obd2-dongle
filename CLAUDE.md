@@ -33,7 +33,8 @@ The board is 45.7 x 31.6 mm, the user's measured enclosure outline, with two loc
 State:
 
 - Schematic (4 pages), board and JLCPCB files are complete and pass KiCad's checks, with the accepted items listed under "What verified means".
-- **Nothing has been built or bench-tested.** Only the input stage was simulated (`sim/input/`). There is no firmware; its duties are listed in `firmware/README.md`.
+- **The first board is built and works** (December 2026), on the bench and on a real vehicle. Only the input stage was simulated (`sim/input/`). The firmware is in `firmware/obd2_dongle/`: read its `README.md`, `DESIGN.md` and `EXIT_REPORT.md`. The duties it was built from are in `firmware/README.md`.
+- The schematic's and the board's own texts still say "not built". The board file holds the user's move of the OSHW logo and its caption, which is **not yet read back** into `gen_pcb.py`: a board build now would undo it (golden rule 1).
 - The last layout review (BR-02-74) found no point of severity 1 or 2. Its buck converter points were fixed by the re-layout BR-02-81 (DC-227); the rest of its severity 3 points are listed under "Open questions".
 - The user's two rounds of KiCad edits (DC-231) are read back into `gen_pcb.py`; the board in `hardware/` is the generator's.
 - The project is an experiment in AI-driven hardware design. A human engineer makes the decisions.
@@ -57,7 +58,7 @@ State:
    The title-block text (title, revision "A (not built)", company and copyright line) is also kept in `project_settings.py` as constants. `gen_obd.py` uses them for the schematic and `gen_pcb.py` for the board.
 2. **Never save from the KiCad editor.** If KiCad has the schematic or board open while you regenerate, tell the user to close it and reopen without saving. KiCad rewrites the project file and can change the rules (L08). Look for KiCad lock files (`~*.lck`) in `hardware/` before every build.
 3. **Verify after every change** (see "What verified means" below) before you tell the user a change is done. Make checks assert in code where you can. Looking at a render is not a check (L01).
-4. **Say plainly what is unverified.** Nothing gets bench-tested. Apart from the input-stage simulation, every number is a hand calculation from datasheet values.
+4. **Say plainly what is unverified.** What was measured on the first board is in `firmware/obd2_dongle/EXIT_REPORT.md`. Every other number is a hand calculation from datasheet values, apart from the input-stage simulation.
 5. **Datasheet values from `datasheets/`, never from memory.** The same goes for web links. If a value cannot be traced to a file or a fetched page, mark it as unverified in the code or in the text of the overview page (page 2) or the quality-control (QC) report (page 3) (L04).
 6. **Cost matters at all times.** Get the user's approval before choosing a more expensive part.
 7. **Parts policy:**
@@ -134,7 +135,7 @@ For example, R5 (249k, part of the under-voltage lockout):
 3. Resistors are 0603 unless their value is in `RES_FP`: 1206 or 0805 for parts on the battery side, 0402 for the listed 3.3 V side values (for example `"100k"`). A new footprint changes the board too.
 4. Search `scripts/gen_obd.py` for the old value. It may also appear in `text(...)` notes on the sheet (for example "UVLO 1M / 249k ..."). Search `scripts/qc_report.py` and `scripts/overview.py` too, and redo any calculation that uses the value.
 5. Run `python3 build.py sch erc netlist bom`. Check ERC and the changed nets. When the user agrees, run `python3 build.py` for the board and the JLCPCB files.
-6. Expect `git diff` to show `hardware/obd2_dongle.kicad_sch`, `hardware/obd2_dongle.net` and `hardware/obd2_dongle_bom.csv`, plus `hardware/qc_report.kicad_sch` or `hardware/overview.kicad_sch` if their text changed. After the full build, also `hardware/obd2_dongle.kicad_pcb` (value and part-number fields), `hardware/jlcpcb/bom_jlcpcb.csv` and the assembly drawing. With the same footprint, placement and routing should not change. If tracks, `cpl_jlcpcb.csv` or the Gerber zip change, find out why before you go on.
+6. Expect `git diff` to show `hardware/obd2_dongle.kicad_sch`, `hardware/obd2_dongle.net`, `hardware/obd2_dongle_bom.csv` and `hardware/obd2_dongle_bom_lcsc.csv`, plus `hardware/qc_report.kicad_sch` or `hardware/overview.kicad_sch` if their text changed. After the full build, also `hardware/obd2_dongle.kicad_pcb` (value and part-number fields), `hardware/jlcpcb/bom_jlcpcb.csv` and the assembly drawing. With the same footprint, placement and routing should not change. If tracks, `cpl_jlcpcb.csv` or the Gerber zip change, find out why before you go on.
 
 Last known figures (board as built by BR-02-86, 2026-11-29): 98 parts in the schematic (AE1 is copper), 97 in the BOM in 61 lines, 7 not fitted; 73 nets; 602 mm of track in 723 segments, 122 vias, no tracks on the inner layers; CANH, CANL and CAN_TX have no vias, CAN_RX has 2. A full `build.py` run has not been timed on this board. Large changes in these numbers deserve a look.
 
@@ -142,7 +143,7 @@ Last known figures (board as built by BR-02-86, 2026-11-29): 98 parts in the sch
 
 | File | Role |
 |---|---|
-| `build.py` | Runs every stage in order; strips the machine path and export time from the netlist; exports the full BOM `hardware/obd2_dongle_bom.csv` |
+| `build.py` | Runs every stage in order; strips the machine path and export time from the netlist; exports the full BOM `hardware/obd2_dongle_bom.csv` and, from it, the LCSC parts order `hardware/obd2_dongle_bom_lcsc.csv` (quantity per board, fitted parts with an LCSC number only; `write_lcsc_bom()`) |
 | `scripts/gen_obd.py` | Schematic generator. Uses 2.54 mm grid units. It has a PARTS table (manufacturer, MPN, links, supplier), custom symbols (`make_symbol`) and the on-sheet notes. |
 | `scripts/symlib.py` | Copies symbols and pin positions out of KiCad's symbol libraries |
 | `scripts/project_settings.py` | Plain Python, no `pcbnew`. Holds `RULES` (JLCPCB limits), `CLEAR` / `CLEAR_PWR` (0.127 / 0.40 mm), `TRACK` / `TRACK_PWR` (0.127 / 0.5 mm), `TRACK_SUPPLY`, `TRACK_BUS` / `BUS_GAP` (0.1969 / 0.3988 mm), `RF_TRACK` / `RF_CLEAR` (0.3487 / 0.508 mm), `VIA_DIA` / `VIA_DRILL`, `POWER_NETS`, `BUS_NETS`, `RF_NETS`, `SUPPLY_NETS`, the ERC severities and pin map, the title-block constants (`TITLE`, `REVISION`, `COMPANY`, `COPYRIGHT`), and `write_project()`, which writes the whole `.kicad_pro`. |
@@ -265,7 +266,7 @@ Other open points:
 
 Unverified:
 
-- Nothing built or bench-tested; only the input stage simulated.
+- Only the input stage was simulated. On the first board only function was tested: no current in sleep, ripple, heat, EMC or RF measurement.
 - Footprints of U2, AE1, J1, F1, L1, L2 and Y1 against real parts.
 - The impedance of the routed RF and CAN lines (no field solver, no coupon).
 - Antenna performance and the RF match values (maker's starting values, to be tuned).

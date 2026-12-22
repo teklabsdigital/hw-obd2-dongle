@@ -1,0 +1,9 @@
+CONFIG_IDF_TARGET="esp32c5"
+# ESP32-C5HF4: 4 MB flash in the chip package
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+# Console on J4 (USB Serial/JTAG)
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+CONFIG_BT_ENABLED=y
+CONFIG_BT_NIMBLE_ENABLED=y
+# Transmit power cap: 0.253 A calculated at +9 dBm, against the regulator's 0.5 A (DC-113)
+CONFIG_BT_LE_DFT_TX_POWER_LEVEL_P9=y

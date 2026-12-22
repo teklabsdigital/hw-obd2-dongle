@@ -1,0 +1,391 @@
+# What the dongle says, byte for byte. This one file is run against the interpreter on the Mac
+# (host_test.c) and against the board over Bluetooth (ble_replay.swift).
+#
+# [name]     a new link: every setting back to its default
+# > text     sent, followed by a carriage return
+# < text     the whole answer, up to and including the prompt; \r and \n are written out
+# AT!...     chooses the simulated car and the traffic on the bus (sim.c); test profile only
+
+[start-up of a typical app]
+> ATZ
+< ATZ\r\r\rELM327 v1.4b\r\r>
+> ATE0
+< ATE0\rOK\r\r>
+> ATL0
+< OK\r\r>
+> ATS0
+< OK\r\r>
+> ATH1
+< OK\r\r>
+> ATAT1
+< OK\r\r>
+> ATSP0
+< OK\r\r>
+> AT!OBD
+< OK\r\r>
+> 0100
+< SEARCHING...\r7E8064100BE3EB81100\r7E90641008010800000\r\r>
+> ATDPN
+< A6\r\r>
+> ATDP
+< AUTO, ISO 15765-4 (CAN 11/500)\r\r>
+> 010C1
+< 7E804410C1AF8000000\r\r>
+> 0902
+< 7E81014490201314434\r7E82147503030523535\r7E82242313233343536\r\r>
+
+[a terminal, defaults]
+> at z
+< at z\r\r\rELM327 v1.4b\r\r>
+> AT!OBD
+< AT!OBD\rOK\r\r>
+> 01 00
+< 01 00\rSEARCHING...\r41 00 BE 3E B8 11 \r41 00 80 10 80 00 \r\r>
+> 01 05
+< 01 05\r41 05 7B \r\r>
+>
+< \r41 05 7B \r\r>
+> 09 02
+< 09 02\r014 \r0: 49 02 01 31 44 34 \r1: 47 50 30 30 52 35 35 \r2: 42 31 32 33 34 35 36 \r\r>
+> 03
+< 03\r43 01 01 33 \r\r>
+> ATL1
+< ATL1\rOK\r\n\r\n>
+> 010C
+< 010C\r\n41 0C 1A F8 \r\n\r\n>
+
+[headers, DLC, spaces, raw data]
+> ATE0
+< ATE0\rOK\r\r>
+> AT!OBD
+< OK\r\r>
+> ATSP6
+< OK\r\r>
+> ATH1
+< OK\r\r>
+> 0105
+< 7E8 03 41 05 7B 00 00 00 00 \r\r>
+> ATD1
+< OK\r\r>
+> 0105
+< 7E8 8 03 41 05 7B 00 00 00 00 \r\r>
+> ATH0
+< OK\r\r>
+> ATCAF0
+< OK\r\r>
+> 020105
+< 03 41 05 7B 00 00 00 00 \r\r>
+> 0201050000000000
+< 03 41 05 7B 00 00 00 00 \r\r>
+> ATCAF1
+< OK\r\r>
+> ATS0
+< OK\r\r>
+> 0902
+< 014\r0:490201314434\r1:47503030523535\r2:42313233343536\r\r>
+> ATDP
+< ISO 15765-4 (CAN 11/500)\r\r>
+> ATDPN
+< 6\r\r>
+
+[29-bit car]
+> ATE0
+< ATE0\rOK\r\r>
+> AT!OBD29
+< OK\r\r>
+> ATH1
+< OK\r\r>
+> 0100
+< SEARCHING...\r18 DA F1 10 06 41 00 BE 3E B8 11 00 \r18 DA F1 18 06 41 00 80 10 80 00 00 \r\r>
+> ATDPN
+< A7\r\r>
+> ATSHDA10F1
+< OK\r\r>
+> 0902
+< 18 DA F1 10 10 14 49 02 01 31 44 34 \r18 DA F1 10 21 47 50 30 30 52 35 35 \r18 DA F1 10 22 42 31 32 33 34 35 36 \r\r>
+
+[250 kbit/s car, with traffic: the wrong speed is never talked to]
+> ATE0
+< ATE0\rOK\r\r>
+> AT!OBD250
+< OK\r\r>
+> AT!T250
+< OK\r\r>
+> ATSP6
+< OK\r\r>
+> 0100
+< CAN ERROR\r\r>
+> ATSP0
+< OK\r\r>
+> 0100
+< SEARCHING...\r41 00 BE 3E B8 11 \r41 00 80 10 80 00 \r\r>
+> ATDPN
+< A8\r\r>
+
+[250 kbit/s 29-bit car, silent until asked]
+> ATE0
+< ATE0\rOK\r\r>
+> AT!OBD29250
+< OK\r\r>
+> 0100
+< SEARCHING...\r41 00 BE 3E B8 11 \r41 00 80 10 80 00 \r\r>
+> ATDPN
+< A9\r\r>
+
+[other traffic on the bus, classical and CAN FD]
+> ATE0
+< ATE0\rOK\r\r>
+> AT!OBD
+< OK\r\r>
+> AT!T500
+< OK\r\r>
+> 0105
+< SEARCHING...\r41 05 7B \r\r>
+> ATPC
+< OK\r\r>
+> AT!TFD
+< OK\r\r>
+> 0105
+< 41 05 7B \r\r>
+> ATPC
+< OK\r\r>
+> AT!TMIX
+< OK\r\r>
+> 0105
+< 41 05 7B \r\r>
+
+[a bus at a speed we do not have]
+> ATE0
+< ATE0\rOK\r\r>
+> AT!NOCAR
+< OK\r\r>
+> AT!T125
+< OK\r\r>
+> 0100
+< SEARCHING...\rUNABLE TO CONNECT\r\r>
+> ATSP6
+< OK\r\r>
+> 0100
+< CAN ERROR\r\r>
+
+[nobody there]
+> ATE0
+< ATE0\rOK\r\r>
+> AT!NOCAR
+< OK\r\r>
+> 0100
+< SEARCHING...\rUNABLE TO CONNECT\r\r>
+> ATSP6
+< OK\r\r>
+> 0100
+< CAN ERROR\r\r>
+
+[a car that hears but does not answer]
+> ATE0
+< ATE0\rOK\r\r>
+> AT!MUTE
+< OK\r\r>
+> 0100
+< SEARCHING...\rUNABLE TO CONNECT\r\r>
+> ATSP6
+< OK\r\r>
+> 0100
+< NO DATA\r\r>
+> ATR0
+< OK\r\r>
+> 0100
+< \r>
+
+[a late answer is not taken for the next one]
+> ATE0
+< ATE0\rOK\r\r>
+> AT!OBD
+< OK\r\r>
+> ATSP6
+< OK\r\r>
+> 010D
+< NO DATA\r\r>
+> 010C
+< 41 0C 1A F8 \r\r>
+> 0105
+< 41 05 7B \r\r>
+
+[response pending]
+> ATE0
+< ATE0\rOK\r\r>
+> AT!OBD
+< OK\r\r>
+> ATSP6
+< OK\r\r>
+> 04
+< 7F 04 78 \r44 \r\r>
+> 22F190
+< 7F 22 31 \r\r>
+
+[another module, by header]
+> ATE0
+< ATE0\rOK\r\r>
+> AT!OBD
+< OK\r\r>
+> ATSP6
+< OK\r\r>
+> ATSH7C0
+< OK\r\r>
+> 2101
+< 61 01 02 \r\r>
+> ATCRA7E8
+< OK\r\r>
+> 2101
+< NO DATA\r\r>
+> ATCRA 7C8
+< OK\r\r>
+> 2101
+< 61 01 02 \r\r>
+> ATAR
+< OK\r\r>
+> ATSH 7E0
+< OK\r\r>
+> 0100
+< 41 00 BE 3E B8 11 \r\r>
+> ATCF 7C0
+< OK\r\r>
+> ATCM 7F0
+< OK\r\r>
+> 0105
+< NO DATA\r\r>
+
+[flow control]
+> ATE0
+< ATE0\rOK\r\r>
+> AT!OBD
+< OK\r\r>
+> ATSP6
+< OK\r\r>
+> ATCFC0
+< OK\r\r>
+> 0902
+< 014 \r0: 49 02 01 31 44 34 \r\r>
+> ATCFC1
+< OK\r\r>
+> ATFCSM1
+< ?\r\r>
+> ATFCSM2
+< ?\r\r>
+> ATFCSH7E0
+< OK\r\r>
+> ATFCSD300000
+< OK\r\r>
+> ATFCSM1
+< OK\r\r>
+> 0902
+< 014 \r0: 49 02 01 31 44 34 \r1: 47 50 30 30 52 35 35 \r2: 42 31 32 33 34 35 36 \r\r>
+> ATFCSM2
+< OK\r\r>
+> 09021
+< 014 \r0: 49 02 01 31 44 34 \r1: 47 50 30 30 52 35 35 \r2: 42 31 32 33 34 35 36 \r\r>
+
+[refused, never guessed]
+> ATE0
+< ATE0\rOK\r\r>
+> ATSP1
+< ?\r\r>
+> ATSPB
+< ?\r\r>
+> ATTPA1
+< ?\r\r>
+> ATE2
+< ?\r\r>
+> ATSH
+< ?\r\r>
+> ATSH7
+< ?\r\r>
+> ATSH7DG
+< ?\r\r>
+> ATST
+< ?\r\r>
+> ATPPS
+< ?\r\r>
+> ATCSM0
+< ?\r\r>
+> ATCEA04
+< ?\r\r>
+> ATMA
+< ?\r\r>
+> ATLP
+< ?\r\r>
+> ATFCSD
+< ?\r\r>
+> ATFCSD112233445566
+< ?\r\r>
+> ATFCSM3
+< ?\r\r>
+> ATNONSENSE
+< ?\r\r>
+> 0
+< ?\r\r>
+> 01XX
+< ?\r\r>
+> HELLO
+< ?\r\r>
+> 0102030405060708
+< ?\r\r>
+> 01020304050607080910111213141516171819202122232425262728293031323334
+< ?\r\r>
+
+[accepted, no effect]
+> ATE0
+< ATE0\rOK\r\r>
+> ATM0
+< OK\r\r>
+> ATAL
+< OK\r\r>
+> ATNL
+< OK\r\r>
+> ATBI
+< OK\r\r>
+> ATKW0
+< OK\r\r>
+> ATIB10
+< OK\r\r>
+> ATSW00
+< OK\r\r>
+> ATIIA33
+< OK\r\r>
+> ATWM8111F13E
+< OK\r\r>
+> ATCEA
+< OK\r\r>
+> ATV0
+< OK\r\r>
+> ATCSM1
+< OK\r\r>
+> ATI
+< ELM327 v1.4b\r\r>
+> AT@1
+< OBDII to RS232 Interpreter\r\r>
+> ATTPA6
+< OK\r\r>
+> ATDPN
+< A6\r\r>
+> ATSP7A
+< OK\r\r>
+> ATDPN
+< A7\r\r>
+> ATSP00
+< OK\r\r>
+> ATDPN
+< A0\r\r>
+> ATDP
+< AUTO\r\r>
+> ATST32
+< OK\r\r>
+> ATST00
+< OK\r\r>
+> ATCP18
+< OK\r\r>
+> ATD
+< OK\r\r>
+> ATWS
+< ATWS\r\r\rELM327 v1.4b\r\r>
+> ATI
+< ATI\rELM327 v1.4b\r\r>

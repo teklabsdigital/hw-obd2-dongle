@@ -1,15 +1,17 @@
 # Bluetooth LE OBD-II dongle (CAN / CAN FD)
 
-This is an open hardware design for a small dongle that connects a vehicle's CAN bus to a phone app over Bluetooth LE. It is built around one Espressif ESP32-C5 chip, which holds the processor, the Bluetooth LE radio and the CAN FD controller, with a printed antenna on the board. A TI TCAN3414 transceiver drives the bus, and a buck converter built around the TI LM5163 regulator runs the board from 12 V or 24 V vehicle power. An AI assistant (Claude Code) generated the schematic, the 4-layer board and the manufacturing files with Python scripts. A human engineer directed it, made the decisions and adjusted the layout by hand where needed.
+This is an open hardware design, with firmware, for a small dongle that connects a vehicle's CAN bus to a phone app over Bluetooth LE. It is built around one Espressif ESP32-C5 chip, which holds the processor, the Bluetooth LE radio and the CAN FD controller, with a printed antenna on the board. A TI TCAN3414 transceiver drives the bus, and a buck converter built around the TI LM5163 regulator runs the board from 12 V or 24 V vehicle power. An AI assistant (Claude Code) generated the schematic, the 4-layer board and the manufacturing files with Python scripts. A human engineer directed it, made the decisions and adjusted the layout by hand where needed.
 
-> **Status: design only. Never built. Not simulated end to end. Not tested.**
+> **Status: built, and it works. It is still being tested.**
 >
-> - An AI assistant drew this design. A human engineer directed it and made the key decisions.
-> - No board has been made. Only the input stage (fuse, protection and filter) was simulated. Nothing has been measured on a bench.
-> - Every other number in the design is a hand calculation from datasheet values.
+> - The first board of this design works. With the firmware in this repository, a phone app reads a real vehicle through it.
+> - On the bench it answered 40,000 requests in a row over Bluetooth LE and CAN without a wrong answer. The first board held its Bluetooth link at 25 m.
+> - **One board and one vehicle so far.** Not measured yet: current in sleep, waking on a real vehicle's traffic, 24 V, heat, EMC, transients, and CAN FD with another device. The firmware's test record is in [firmware/obd2_dongle/EXIT_REPORT.md](firmware/obd2_dongle/EXIT_REPORT.md).
+> - An AI assistant drew the design and wrote the firmware. A human engineer directed it and made the key decisions. Most numbers in the design are still hand calculations from datasheet values; only the input stage was simulated.
 > - The last layout review left points open (see [Known limits](#known-limits-and-what-to-check-on-the-first-boards)).
-> - There is no firmware in this repository. What the firmware must and can do with this hardware is listed in [firmware/README.md](firmware/README.md).
-> - **Do not plug a board made from these files into a vehicle only because this repository says the design is correct.** A fault on the CAN bus or the battery line can affect a vehicle's systems. Build it, test it on a bench supply and a test CAN bus, and check it yourself first.
+> - **Do not plug a board made from these files into a vehicle only because ours worked.** A fault on the CAN bus or the battery line can affect a vehicle's systems. Test your board on a bench supply and a test CAN bus first.
+
+**To use it:** the firmware is on the [Releases page](https://github.com/teklabsdigital/hw-obd2-dongle/releases), and [firmware/obd2_dongle/README.md](firmware/obd2_dongle/README.md) says how to install it, pair a phone and read a car.
 
 ![3D render of the board, angled view](docs/images/3d_angled.png)
 
@@ -17,15 +19,16 @@ The first version of this board (an ESP32-MINI-1 module with an external CAN FD 
 
 ## Why this project exists
 
-The main goal was to find out how well an AI assistant can do schematic and PCB design. We wanted to see a real design taken from a written brief to files a factory could make. The dongle is a useful, realistic test case: it has a buck converter, automotive protection, a 2.4 GHz radio with a printed antenna and a fast data bus.
+The main goal was to find out how well an AI assistant can do schematic and PCB design. We wanted to see a real design taken from a written brief to files a factory could make, and then to a working device. It is open source so that others can study it, build it and change it. The dongle is a useful, realistic test case: it has a buck converter, automotive protection, a 2.4 GHz radio with a printed antenna and a fast data bus.
 
 The write-up of the first version is in [docs/AI_EVALUATION.md](docs/AI_EVALUATION.md): what went well, what the AI did poorly, what the human had to supply. [docs/PROCESS.md](docs/PROCESS.md) describes the process followed for that version, stage by stage. Both are history: they describe the first board, not this one.
 
 ## What it does
 
-- **Vehicle side:** CAN and CAN FD (ISO 15765-4). Classical CAN at 250 and 500 kbit/s, CAN FD at 500 kbit/s nominal with data up to 5 Mbit/s. No K-line, no J1850.
-- **Phone side:** Bluetooth LE only. There is no Bluetooth Classic serial port (SPP), so apps that speak only SPP will not connect. Wi-Fi does not fit the power budget and is not used.
+- **Vehicle side:** CAN (ISO 15765-4) at 250 and 500 kbit/s, with 11-bit and 29-bit IDs; the firmware finds the right one by itself. The hardware is designed for CAN FD too, with data up to 5 Mbit/s; the firmware tolerates CAN FD traffic but does not send it yet. No K-line, no J1850.
+- **Phone side:** Bluetooth LE only. The dongle speaks the ELM327 commands that many car apps use. A phone must be paired with the PAIR button, and the link is encrypted. There is no Bluetooth Classic serial port (SPP), so apps that speak only SPP will not connect. Wi-Fi does not fit the power budget and is not used.
 - **Supply:** 12 V and 24 V vehicles that have central load-dump suppression (the vehicle limits the voltage spike that happens when the battery is disconnected while the engine runs).
+- **Sleep:** it sleeps within about 3 minutes of the engine stopping, even if an app keeps asking.
 - **User interface:** four LEDs along the top edge (power, CAN, link, pairing) and a PAIR button pressed from the top face.
 - **Debug:** the chip's built-in USB serial and JTAG port on a 3-pin 1.27 mm header, and a 5-pin 1.27 mm UART header.
 
@@ -194,8 +197,14 @@ If KiCad has the schematic or board open while you rebuild, close it and reopen 
 | `hardware/obd2_dongle.kicad_sym`, `hardware/obd2_dongle.pretty/`, `hardware/obd2_dongle.3dshapes/` | Project symbols, footprints (ESP32-C5, antenna, J1, fuse, inductors) and the inductors' block 3D models |
 | `hardware/fp-lib-table`, `hardware/sym-lib-table` | KiCad library tables for the project symbols and footprints |
 | `hardware/obd2_dongle_bom.csv` | Full bill of materials with manufacturer and supplier part numbers |
+| `hardware/obd2_dongle_bom_lcsc.csv` | The parts order for LCSC, for one board |
+| `hardware/bom/ibom.html` | Interactive parts list and placement map, for assembly by hand. Open it in a browser |
 | `hardware/jlcpcb/` | Gerber zip, BOM, placement and not-fitted files, assembly drawing and order notes for JLCPCB |
-| **`firmware/`** | [firmware/README.md](firmware/README.md): the firmware duties, the one live list of what firmware must and can do with this hardware. Schematic page 4 is built from it. Firmware work starts here. |
+| **`firmware/`** | **The firmware** |
+| `firmware/obd2_dongle/` | The dongle's firmware, its tests, design and test record. Start with its [README](firmware/obd2_dongle/README.md) |
+| `firmware/board_diagnostics/`, `firmware/bluetooth_diagnostics/`, `firmware/can_diagnostics/` | Small programs to test a new board |
+| `firmware/fw.sh` | Builds and flashes any of them |
+| `firmware/README.md` | [The firmware duties](firmware/README.md): what this hardware asks of any firmware, written before there was one. Schematic page 4 is built from it |
 | **`sim/`** | The input-stage simulation: circuit, stand-in part models, scenarios and plots |
 | **`tools/`** | `pdftext.swift` and `pdfpage.swift` (macOS only: PDF to text and PDF page to PNG); `render_images.py` (makes the pictures in `docs/images/`) |
 | **`datasheets/`** | Manufacturer datasheets, JLCPCB pages and text extracts. See [datasheets/README.md](datasheets/README.md). |
@@ -209,9 +218,9 @@ The full list is in the QC report (page 3 of the schematic). The main points:
 
 - **Load dump.** The design relies on the vehicle's central load-dump suppression. An unsuppressed load dump destroys D2.
 - **Small TVS margin.** D2 clamps at 93.6 V and U1 is rated 100 V.
-- **Power budget.** The regulator gives 0.5 A. The hand-calculated load is 0.404 A with Bluetooth LE at 20 dBm, so firmware must cap the transmit power. Wi-Fi does not fit.
-- **No ride-through.** The dongle restarts on a cold crank and on any short power loss.
-- **Antenna and RF match.** The printed antenna is copied from Espressif's module, and the match values are the maker's starting values. Nothing was simulated. Range must be tested on the first boards and the match tuned. Espressif asks for 15 mm of clearance round the antenna inside a housing; an OBD-II dongle shell cannot give that.
+- **Power budget.** The regulator gives 0.5 A. The hand-calculated load is 0.404 A with Bluetooth LE at 20 dBm, so firmware must cap the transmit power. Wi-Fi does not fit. Our firmware caps it at 9 dBm.
+- **No ride-through.** The dongle restarts when the engine is started and on any short power loss. This was seen on a real vehicle.
+- **Antenna and RF match.** The printed antenna is copied from Espressif's module, and the match values are the maker's starting values. Nothing was simulated. The first board, with the match not tuned, held its link to a phone at 25 m. The match itself has not been measured. Espressif asks for 15 mm of clearance round the antenna inside a housing; an OBD-II dongle shell cannot give that.
 - **Crystal.** Its stability over -40 to 85 C is wider than the chip asks for. The carrier frequency must be measured hot and cold.
 - **Open points from the last layout review.** No finding was rated as stopping the board working or likely to fail in the field. The buck converter points it raised were fixed afterwards (the converter was laid out again to the LM5163 layout guide). These points were not yet fixed or accepted when the files were made:
   - the crystal and one of its capacitors sit close to the antenna copper (about 2.5 mm and 1.3 mm), and the clock tracks are not fully guarded by ground;
@@ -241,12 +250,13 @@ The full list is in the QC report (page 3 of the schematic). The main points:
 
 The repository uses three licences. Each covers only the files listed here.
 
-- **MIT** ([LICENSE](LICENSE)): `build.py`, everything in `scripts/` and `tools/`, and the repository settings files (`.gitignore`, `.gitattributes`).
+- **MIT** ([LICENSE](LICENSE)): `build.py`, everything in `scripts/` and `tools/`, the programs in `firmware/`, and the repository settings files (`.gitignore`, `.gitattributes`).
 - **CERN-OHL-P-2.0** ([LICENSE-HARDWARE](LICENSE-HARDWARE)): everything in `hardware/`, the images in `docs/images/`, and everything in `sim/` (the simulation is part of the hardware design), unless a file says otherwise. The board's bottom silkscreen names this licence.
-- **CC BY 4.0** ([LICENSE-DOCS](LICENSE-DOCS)): the written documents: `README.md`, `CLAUDE.md`, `docs/*.md`, `firmware/README.md` and `datasheets/README.md`.
+- **CC BY 4.0** ([LICENSE-DOCS](LICENSE-DOCS)): the written documents: `README.md`, `CLAUDE.md`, `docs/*.md`, the `.md` files in `firmware/` and `datasheets/README.md`.
+- The compiled firmware on the Releases page also holds Espressif's ESP-IDF, Apache NimBLE, FreeRTOS and Espressif's closed radio libraries, each under its own licence. The texts come with each release.
 - **No licence** for the datasheets in `datasheets/`. They belong to their manufacturers. See [datasheets/README.md](datasheets/README.md).
 
-The schematic and board title blocks give the revision as "A (not built)" and read: "Circuit design copyright 2026 Trevor Attema, Teklabs Digital".
+The schematic and the board files still say "not built": they were made before the first board was. Their title blocks read: "Circuit design copyright 2026 Trevor Attema, Teklabs Digital".
 
 ## AI assistants
 

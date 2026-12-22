@@ -1,0 +1,34 @@
+CONFIG_IDF_TARGET="esp32c5"
+# ESP32-C5HF4: 4 MB flash in the chip package
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+# Console on J4 (USB Serial/JTAG)
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+CONFIG_FREERTOS_HZ=1000
+
+# A hung loop restarts the chip
+CONFIG_ESP_TASK_WDT_TIMEOUT_S=5
+CONFIG_ESP_TASK_WDT_PANIC=y
+
+# The CAN circuit breaker must work while flash is being written
+CONFIG_TWAI_ISR_CACHE_SAFE=y
+CONFIG_GPIO_CTRL_FUNC_IN_IRAM=y
+
+CONFIG_BT_ENABLED=y
+CONFIG_BT_NIMBLE_ENABLED=y
+CONFIG_BT_NIMBLE_MAX_CONNECTIONS=1
+CONFIG_BT_NIMBLE_ROLE_CENTRAL=n
+CONFIG_BT_NIMBLE_ROLE_OBSERVER=n
+# Transmit power cap: 0.253 A calculated at +9 dBm, against the regulator's 0.5 A (DC-113)
+CONFIG_BT_LE_DFT_TX_POWER_LEVEL_P9=y
+# Pairing: keep the keys over a restart, Secure Connections only
+CONFIG_BT_NIMBLE_NVS_PERSIST=y
+CONFIG_BT_NIMBLE_SM_LEGACY=n
+CONFIG_BT_NIMBLE_SM_SC=y
+# The radio can recognise the changing address of 5 at most, one of which NimBLE takes for itself. A phone
+# beyond that would be locked out, so stay below
+CONFIG_BT_LE_LL_RESOLV_LIST_SIZE=5
+CONFIG_BT_NIMBLE_MAX_BONDS=3
+# Three subscriptions for each phone, so that they never push out a bond
+CONFIG_BT_NIMBLE_MAX_CCCDS=9
+# Its information messages hold phone addresses
+CONFIG_BT_NIMBLE_LOG_LEVEL_WARNING=y

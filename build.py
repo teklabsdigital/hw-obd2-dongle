@@ -8,6 +8,8 @@ the KiCad project folder hardware/:
     netlist  kicad-cli    -> obd2_dongle.net (its absolute source path made relative)
     bom      kicad-cli    -> obd2_dongle_bom.csv (grouped, with manufacturer and supplier numbers
                              and a DNP column for not-fitted parts)
+                          -> obd2_dongle_bom_lcsc.csv (parts order for LCSC: quantity per board,
+                             fitted parts with an LCSC number only)
     board    gen_pcb.py   -> obd2_dongle.kicad_pcb, placed and routed, then KiCad's DRC (DRC.json)
     fab      gen_fab.py   -> jlcpcb/ (Gerber zip, JLCPCB BOM and placement files)
 
@@ -19,6 +21,7 @@ cannot import it, they are run with KiCad's own Python (set KICAD_PYTHON to choo
 `python3 scripts/kicad_env.py` shows the default).  KiCad's locations come from
 scripts/kicad_env.py.
 """
+import csv
 import json
 import os
 import re
@@ -42,6 +45,9 @@ BOM_FIELDS = ("Reference", "${QUANTITY}", "Value", "Manufacturer", "MPN", "Suppl
 BOM_LABELS = ("Reference", "Qty", "Value", "Manufacturer", "MPN", "Supplier", "Supplier PN",
               "Footprint", "Datasheet", "DNP")
 BOM_GROUP = ("Value", "Footprint", "MPN", "${DNP}")
+# The parts order for LCSC (write_lcsc_bom): counts for one board, fitted LCSC parts only.
+BOM_LCSC = NAME + "_bom_lcsc.csv"
+BOM_LCSC_LABELS = ("Quantity", "LCSC Part #", "MPN", "Manufacturer", "Value", "Package", "Designator")
 
 
 def run(cmd, what):
@@ -109,6 +115,43 @@ def sanitise_netlist(path):
 def stage_bom():
     cli("sch", "export", "bom", "--fields", ",".join(BOM_FIELDS), "--labels", ",".join(BOM_LABELS),
         "--group-by", ",".join(BOM_GROUP), "--ref-range-delimiter", "", "-o", BOM, SCH)
+    write_lcsc_bom(os.path.join(HW, BOM), os.path.join(HW, BOM_LCSC))
+
+
+def write_lcsc_bom(src, dst):
+    """A parts order for LCSC, from the grouped BOM: one line per LCSC part number with the count
+    for one board.  Only fitted parts whose supplier is LCSC; the rest are printed, not ordered."""
+    with open(src, encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    lines, skipped = {}, []
+    for r in rows:
+        refs, qty = r["Reference"].split(","), int(r["Qty"])
+        if len(refs) != qty:
+            sys.exit(f"LCSC BOM: {r['Reference']} has Qty {qty}, not {len(refs)}")
+        if r["DNP"]:
+            skipped.append((r["Reference"], "not fitted"))
+        elif r["Supplier"] != "LCSC" or not re.fullmatch(r"C\d+", r["Supplier PN"]):
+            skipped.append((r["Reference"], f"supplier {r['Supplier']} {r['Supplier PN']}"))
+        else:
+            line = lines.setdefault(r["Supplier PN"], {"refs": [], "rows": []})
+            line["refs"] += refs
+            line["rows"].append(r)
+    with open(dst, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(BOM_LCSC_LABELS)
+        for pn, line in lines.items():
+            r = line["rows"][0]
+            if any(o["MPN"] != r["MPN"] for o in line["rows"]):
+                sys.exit(f"LCSC BOM: {pn} is listed with more than one MPN")
+            w.writerow([len(line["refs"]), pn, r["MPN"], r["Manufacturer"], r["Value"],
+                        r["Footprint"].split(":")[-1], ",".join(line["refs"])])
+    total = sum(len(line["refs"]) for line in lines.values())
+    left = sum(len(refs.split(",")) for refs, _ in skipped)
+    if total + left != sum(int(r["Qty"]) for r in rows):
+        sys.exit("LCSC BOM: part counts do not add up")
+    print(f"LCSC BOM: {total} parts in {len(lines)} lines -> {BOM_LCSC}")
+    for refs, why in skipped:
+        print(f"    not in the LCSC BOM: {refs} ({why})")
 
 
 def stage_board():
